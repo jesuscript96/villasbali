@@ -8,18 +8,15 @@
           "recSrLEQl98UsA3MR",
           "recMscMN82RcrYQFQ",
           "rec2U3SHd62A5HxiW",
-          "recrqsMKavzAumtg1",
-          "recNPW4fohQ7gLqW8",
-          "recPy9wMoALOJgLTX",
-          "rec12z5KBM7M8jOxt",
-          "rec4QIR8Rq8JtZQDU",
-          "recd24LW9boNppvXf"
+          "recNPW4fohQ7gLqW8"
         ],
         "Nombre": "2 Dormitorios",
-        "Uds. Totales": 10,
-        "Zonas Comunes": "Piscina, gimnasio y sala polivalente.",
+        "Uds. Totales": 4,
+        "Zonas Comunes": "Private Swimming Pool, Sunken lounge, Outdoor lounge",
         "Id": 7,
-        "Rango Tamaño": "79-105 m2"
+        "Rango Tamaño": "100-112m2",
+        "Descripción Comercial": "The 2 Bedroom Villa offers double suites, master bath with bathtub, private swimming pool, sunken lounge, outdoor seating, and private parking. Fully furnished with organic finishes.",
+        "Rango de m²": "112m2"
       }
     },
     {
@@ -27,29 +24,22 @@
       "fields": {
         "UNIDADES": [
           "recutFjieElLIPn8n",
-          "recwg6g1GVs2nVM8x",
-          "recPynQfMD681uJpf",
-          "recqoZPLquFlU0mcI"
+          "recwg6g1GVs2nVM8x"
         ],
         "Nombre": "3 Dormitorios",
-        "Uds. Totales": 4,
-        "Zonas Comunes": "Piscina, gimnasio y sala polivalente.",
+        "Uds. Totales": 2,
+        "Zonas Comunes": "Private Swimming Pool, Sunken lounge, Large terrace",
         "Id": 8,
-        "Rango Tamaño": "104-115 m2"
+        "Rango Tamaño": "130-150m2",
+        "Descripción Comercial": "Our flagship 3 Bedroom Villa boasts massive bedrooms, expansive terraces, triple en-suite bathrooms, an aquarium pool window, and spacious outdoor lounges. Truly the peak of luxury.",
+        "Rango de m²": "150m2"
       }
     },
     {
       "id": "reco6Yw0pITtTxfCR",
       "fields": {
-        "UNIDADES": [
-          "recqoZPLquFlU0mcI",
-          "recaVsFLvTL7WmF4l",
-          "recz84n8Tv7jYDwdH",
-          "recUcp5Mj96gpkerj",
-          "recd24LW9boNppvXf"
-        ],
         "Nombre": "Aticos",
-        "Uds. Totales": 5,
+        "Uds. Totales": 0,
         "Zonas Comunes": "Piscina, gimnasio y sala polivalente.",
         "Id": 9,
         "Rango Tamaño": "47-104 m2"
@@ -58,12 +48,8 @@
     {
       "id": "recrL5Cq2vezLMmms",
       "fields": {
-        "UNIDADES": [
-          "recOIeybkB2lEOxaa",
-          "recaVsFLvTL7WmF4l"
-        ],
         "Nombre": "Estudio",
-        "Uds. Totales": 2,
+        "Uds. Totales": 0,
         "Zonas Comunes": "Piscina, gimnasio y sala polivalente.",
         "Id": 5,
         "Rango Tamaño": "47-50 m2"
@@ -78,17 +64,15 @@
           "recA7iyr1RQiuwEG4",
           "recptBUn9QuxGENRT",
           "recSrAv8cofZ9mHe7",
-          "recEBIsBBsv9PF63N",
-          "rectUC5JxlZQiZYGR",
-          "rec27r2d1UFynfhax",
-          "recz84n8Tv7jYDwdH",
-          "recUcp5Mj96gpkerj"
+          "recEBIsBBsv9PF63N"
         ],
         "Nombre": "1 Dormitorio",
-        "Uds. Totales": 10,
-        "Zonas Comunes": "Piscina, gimnasio y sala polivalente.",
+        "Uds. Totales": 6,
+        "Zonas Comunes": "Private Swimming Pool, Sunken lounge",
         "Id": 6,
-        "Rango Tamaño": "50-65 m2"
+        "Rango Tamaño": "75m2",
+        "Descripción Comercial": "Designed for those who appreciate functional luxury, the 1 Bedroom Villa features a sunken lounge, an aquarium-style pool window, and private parking. Completely furnished with high-end appliances.",
+        "Rango de m²": "75m2"
       }
     }
   ],
@@ -97,75 +81,66 @@
       "id": "rec12z5KBM7M8jOxt",
       "fields": {
         "Planta": "P3",
-        "Tipología": [
-          "rec45Hrn3Q2bKFzEW"
-        ],
-        "Estado": "Disponible",
-        "Precio de Venta (PVP)": 276000,
+        "Estado": "Vendido",
+        "Precio de Venta (PVP)": 0,
         "Habitaciones": 2,
         "m² Construidos": 80,
         "m² Terraza": 4,
-        "Referencia": "VIV. 20"
+        "Referencia": "VILLA Sold 13"
       }
     },
     {
       "id": "rec27r2d1UFynfhax",
       "fields": {
         "Planta": "P3",
-        "Tipología": [
-          "recvFyCoZ8iwAwp6r"
-        ],
-        "Estado": "Reservado",
-        "Precio de Venta (PVP)": 228000,
+        "Estado": "Vendido",
+        "Precio de Venta (PVP)": 0,
         "Habitaciones": 1,
         "m² Construidos": 65,
         "m² Terraza": 5,
-        "Referencia": "VIV. 19"
+        "Referencia": "VILLA Sold 14"
       }
     },
     {
       "id": "rec2U3SHd62A5HxiW",
       "fields": {
-        "Planta": "P2",
+        "Planta": "PB",
         "Tipología": [
           "rec45Hrn3Q2bKFzEW"
         ],
-        "Estado": "Reservado",
-        "Precio de Venta (PVP)": 270000,
+        "Estado": "Vendido",
+        "Precio de Venta (PVP)": 199000,
         "Habitaciones": 2,
-        "m² Construidos": 79,
-        "m² Terraza": 4,
-        "Referencia": "VIV. 13"
+        "m² Construidos": 112,
+        "m² Terraza": 25,
+        "Referencia": "VILLA 10"
       }
     },
     {
       "id": "rec3yazb36bJc0kSJ",
       "fields": {
-        "Planta": "P1",
+        "Planta": "PB",
         "Tipología": [
           "rec45Hrn3Q2bKFzEW"
         ],
-        "Estado": "Reservado",
-        "Precio de Venta (PVP)": 258000,
+        "Estado": "Disponible",
+        "Precio de Venta (PVP)": 199000,
         "Habitaciones": 2,
-        "m² Construidos": 79,
-        "m² Terraza": 4,
-        "Referencia": "VIV. 8"
+        "m² Construidos": 112,
+        "m² Terraza": 25,
+        "Referencia": "VILLA 7"
       }
     },
     {
       "id": "rec4QIR8Rq8JtZQDU",
       "fields": {
         "Planta": "P3",
-        "Tipología": [
-          "rec45Hrn3Q2bKFzEW"
-        ],
-        "Estado": "Reservado",
-        "Precio de Venta (PVP)": 318000,
+        "Estado": "Vendido",
+        "Precio de Venta (PVP)": 0,
         "Habitaciones": 2,
         "m² Construidos": 105,
         "m² Terraza": 10,
-        "Referencia": "VIV. 21"
+        "Referencia": "VILLA Sold 15"
       }
     },
     {
@@ -176,26 +151,26 @@
           "recvFyCoZ8iwAwp6r"
         ],
         "Estado": "Reservado",
-        "Precio de Venta (PVP)": 206000,
+        "Precio de Venta (PVP)": 162000,
         "Habitaciones": 1,
-        "m² Construidos": 59,
-        "m² Terraza": 8,
-        "Referencia": "VIV. 3"
+        "m² Construidos": 75,
+        "m² Terraza": 15,
+        "Referencia": "VILLA 3"
       }
     },
     {
       "id": "recEBIsBBsv9PF63N",
       "fields": {
-        "Planta": "P1",
+        "Planta": "PB",
         "Tipología": [
           "recvFyCoZ8iwAwp6r"
         ],
-        "Estado": "Reservado",
-        "Precio de Venta (PVP)": 223000,
+        "Estado": "Disponible",
+        "Precio de Venta (PVP)": 159000,
         "Habitaciones": 1,
-        "m² Construidos": 65,
-        "m² Terraza": 5,
-        "Referencia": "VIV. 9"
+        "m² Construidos": 75,
+        "m² Terraza": 15,
+        "Referencia": "VILLA 6"
       }
     },
     {
@@ -206,48 +181,48 @@
           "recvFyCoZ8iwAwp6r"
         ],
         "Estado": "Disponible",
-        "Precio de Venta (PVP)": 216000,
+        "Precio de Venta (PVP)": 159000,
         "Habitaciones": 1,
-        "m² Construidos": 63,
-        "m² Terraza": 9,
+        "m² Construidos": 75,
+        "m² Terraza": 15,
         "Documentación": [
           {
             "id": "att7TxRN1CSlLOsbH",
-            "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/nUV6ygnZP2qVhmyfm9UEeQ/dLbMhqK0k37cjobOie8v7kxqCguXjVoiETuVl56lIdp2kLqDgVmNbsD7_1mU0--u_ck4ZAfp9aDlA-vVy96zx-fdkoprvT_jUCdJqKGnecg7K5zR7oR4RA14AQf0CPnTfAFv1IQNQV1sGfxOC1owO-8mXhPCapNEgXU_9XY6UJI/XyXasLFb8AV5SHZGu8ewuOdIvUGYCz0c0LEvQpCdCz8",
+            "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779746400000/odU5OaRAZlQe_LANieOdSQ/y3zqW3lSRLwyYXrXUdi0syvoZjY6B7Hkmv0TmyWRarG6HAXJEpmkKsnOQEr_pxVW0IpEplFxAgWXJIikb6_bzKDgZ8YIHHMZATJ4gzfe30WZzJKCzkqmHlDJXKnLDxPt9SWLvkMDaL5YR0eStOhbPIqx3ii7WfG5_SMrvtHCtHM/3AAeMR52PQxLxjHvjiR1F5GeuXaoizP6vdK5kTzq0C4",
             "filename": "Planos comercialización.pdf",
             "size": 5749546,
             "type": "application/pdf",
             "thumbnails": {
               "small": {
-                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/vp9s5kuHtALoIkXJiQBM3w/WLiV5J1IL3tXkhXYVImjP2ehjJPooY1B6DbS4s0KqstacnPNk2P--fLKdSjYq-nu4Il7bMa5KISvPWUibJlZ_uXkuLSluAbqZISUh_MqF_Ut449a8VJKCAcP9PaYQTQVt_fwBpitRkwjgNRS3GxH4A/GuEleaV5__nAQ-XGRcw7T-ZihkOEZlP2wAO7fsjb-Yk",
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779746400000/nxEXsbKJKgxYQTTZ1Nxdig/KNPpWiJXJoXlxNU2X8B9tBfsaMV1jE3jwGopGQQxpzvtNIfBYBY9TjUT-zG9Mws6eVXMf5xLx_FfWfv56MLPvLCNNXRMuY0r43Cam0T5ENPonj0IbA_rDvLzLKQ45p4xM4ddXay1BaVVsXdRYQouUw/_G5g1G9JOF79zb2RQ-eAyfM3lNx7yA-lUhdzBcrlPQo",
                 "width": 25,
                 "height": 35
               },
               "large": {
-                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/RJsExXhncblQVJduhasX5w/nutEiUvdPbhVFsa6fTjq-K7TVdxouzxKYVnHWPgsSH4ItQMI5rBJfsKK0-WLgwnvZZgNK_4bC8XWEjVKGYM2ph00sh6BMofwAZw6mV4-UcRg2l5HI_8EX2RLQZwgvgzAuxCokME_AepdvhVBFCxsfw/lrFg9uEpUvwE6YhZ0bOxy2qv-7SnbrJujclkLovcoGM",
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779746400000/igUKihZ5-MqulbaH45neDg/Lxs_zBsylb6d1fal7lGHEvMg3fiOpDqqwfRJQQk7D6rKxHCKKzQ1ucOxJRRJjiel4Cj44vLo2YgrPIZZL5VuQqleZjY-gBOQ-LIryRdQc4n5zBR4GaeTKzmulZxnxpDrBeGpha33SO3JKfobRQZoXw/XGKMWVkpixTlyS6oe2h2rXWtfvcP-aTaWzmZWfJ-Oac",
                 "width": 512,
                 "height": 725
               }
             }
           }
         ],
-        "Referencia": "VIV. 1 "
+        "Referencia": "VILLA 1"
       }
     },
     {
       "id": "recMscMN82RcrYQFQ",
       "fields": {
-        "Planta": "P1",
+        "Planta": "PB",
         "Tipología": [
           "rec45Hrn3Q2bKFzEW"
         ],
         "Estado": "Reservado",
-        "Precio de Venta (PVP)": 300000,
+        "Precio de Venta (PVP)": 205000,
         "Habitaciones": 2,
         "Reservado": true,
-        "m² Construidos": 105,
-        "m² Terraza": 35,
-        "Referencia": "VIV. 11"
+        "m² Construidos": 112,
+        "m² Terraza": 30,
+        "Referencia": "VILLA 9"
       }
     },
     {
@@ -269,45 +244,36 @@
       "id": "recOIeybkB2lEOxaa",
       "fields": {
         "Planta": "PB",
-        "Tipología": [
-          "recrL5Cq2vezLMmms"
-        ],
-        "Estado": "Reservado",
-        "Precio de Venta (PVP)": 177000,
+        "Estado": "Vendido",
+        "Precio de Venta (PVP)": 0,
         "Habitaciones": 1,
         "m² Construidos": 50,
         "m² Terraza": 4,
-        "Referencia": "VIV. 4"
+        "Referencia": "VILLA Sold 16"
       }
     },
     {
       "id": "recPy9wMoALOJgLTX",
       "fields": {
         "Planta": "P3",
-        "Tipología": [
-          "rec45Hrn3Q2bKFzEW"
-        ],
-        "Estado": "Reservado",
-        "Precio de Venta (PVP)": 288000,
+        "Estado": "Vendido",
+        "Precio de Venta (PVP)": 0,
         "Habitaciones": 2,
         "m² Construidos": 79,
         "m² Terraza": 4,
-        "Referencia": "VIV. 18"
+        "Referencia": "VILLA Sold 17"
       }
     },
     {
       "id": "recPynQfMD681uJpf",
       "fields": {
         "Planta": "P3",
-        "Tipología": [
-          "rec4lNhyXOPvYxJY4"
-        ],
-        "Estado": "Reservado",
-        "Precio de Venta (PVP)": 387000,
+        "Estado": "Vendido",
+        "Precio de Venta (PVP)": 0,
         "Habitaciones": 3,
         "m² Construidos": 115,
         "m² Terraza": 7,
-        "Referencia": "VIV. 17"
+        "Referencia": "VILLA Sold 18"
       }
     },
     {
@@ -317,59 +283,51 @@
         "Tipología": [
           "recvFyCoZ8iwAwp6r"
         ],
-        "Estado": "Reservado",
-        "Precio de Venta (PVP)": 219000,
+        "Estado": "Vendido",
+        "Precio de Venta (PVP)": 159000,
         "Habitaciones": 1,
-        "m² Construidos": 64,
-        "m² Terraza": 8,
-        "Referencia": "VIV. 6"
+        "m² Construidos": 75,
+        "m² Terraza": 15,
+        "Referencia": "VILLA 5"
       }
     },
     {
       "id": "recSrLEQl98UsA3MR",
       "fields": {
-        "Planta": "P1",
+        "Planta": "PB",
         "Tipología": [
           "rec45Hrn3Q2bKFzEW"
         ],
         "Estado": "Disponible",
-        "Precio de Venta (PVP)": 260000,
+        "Precio de Venta (PVP)": 199000,
         "Habitaciones": 2,
-        "m² Construidos": 80,
-        "m² Terraza": 4,
-        "Referencia": "VIV. 10"
+        "m² Construidos": 112,
+        "m² Terraza": 25,
+        "Referencia": "VILLA 8"
       }
     },
     {
       "id": "recUcp5Mj96gpkerj",
       "fields": {
         "Planta": "Ático",
-        "Tipología": [
-          "recvFyCoZ8iwAwp6r",
-          "reco6Yw0pITtTxfCR"
-        ],
-        "Estado": "Reservado",
-        "Precio de Venta (PVP)": 242000,
+        "Estado": "Vendido",
+        "Precio de Venta (PVP)": 0,
         "Habitaciones": 1,
         "m² Construidos": 48,
         "m² Terraza": 9,
-        "Referencia": "VIV. 25"
+        "Referencia": "VILLA Sold 19"
       }
     },
     {
       "id": "recaVsFLvTL7WmF4l",
       "fields": {
         "Planta": "Ático",
-        "Tipología": [
-          "recrL5Cq2vezLMmms",
-          "reco6Yw0pITtTxfCR"
-        ],
-        "Estado": "Disponible",
-        "Precio de Venta (PVP)": 220000,
+        "Estado": "Vendido",
+        "Precio de Venta (PVP)": 0,
         "Habitaciones": 1,
         "m² Construidos": 47,
         "m² Terraza": 8,
-        "Referencia": "VIV. 23"
+        "Referencia": "VILLA Sold 20"
       }
     },
     {
@@ -380,27 +338,23 @@
           "recvFyCoZ8iwAwp6r"
         ],
         "Estado": "Disponible",
-        "Precio de Venta (PVP)": 206000,
+        "Precio de Venta (PVP)": 159000,
         "Habitaciones": 1,
-        "m² Construidos": 59,
-        "m² Terraza": 8,
-        "Referencia": "VIV. 2"
+        "m² Construidos": 75,
+        "m² Terraza": 15,
+        "Referencia": "VILLA 2"
       }
     },
     {
       "id": "recd24LW9boNppvXf",
       "fields": {
         "Planta": "Ático",
-        "Tipología": [
-          "rec45Hrn3Q2bKFzEW",
-          "reco6Yw0pITtTxfCR"
-        ],
-        "Estado": "Reservado",
-        "Precio de Venta (PVP)": 365000,
+        "Estado": "Vendido",
+        "Precio de Venta (PVP)": 0,
         "Habitaciones": 2,
         "m² Construidos": 91,
         "m² Terraza": 20,
-        "Referencia": "VIV. 26"
+        "Referencia": "VILLA Sold 21"
       }
     },
     {
@@ -410,104 +364,90 @@
         "Tipología": [
           "recvFyCoZ8iwAwp6r"
         ],
-        "Estado": "Reservado",
-        "Precio de Venta (PVP)": 198000,
+        "Estado": "Disponible",
+        "Precio de Venta (PVP)": 165000,
         "Habitaciones": 1,
-        "m² Construidos": 56,
-        "m² Terraza": 8,
-        "Referencia": "VIV. 5"
+        "m² Construidos": 75,
+        "m² Terraza": 20,
+        "Referencia": "VILLA 4"
       }
     },
     {
       "id": "recqoZPLquFlU0mcI",
       "fields": {
         "Planta": "Ático",
-        "Tipología": [
-          "rec4lNhyXOPvYxJY4",
-          "reco6Yw0pITtTxfCR"
-        ],
-        "Estado": "Disponible",
-        "Precio de Venta (PVP)": 394000,
+        "Estado": "Vendido",
+        "Precio de Venta (PVP)": 0,
         "Habitaciones": 3,
         "m² Construidos": 104,
         "m² Terraza": 17,
-        "Referencia": "VIV. 22"
+        "Referencia": "VILLA Sold 22"
       }
     },
     {
       "id": "recrqsMKavzAumtg1",
       "fields": {
         "Planta": "P2",
-        "Tipología": [
-          "rec45Hrn3Q2bKFzEW"
-        ],
-        "Estado": "Reservado",
-        "Precio de Venta (PVP)": 272000,
+        "Estado": "Vendido",
+        "Precio de Venta (PVP)": 0,
         "Habitaciones": 2,
         "m² Construidos": 80,
         "m² Terraza": 4,
-        "Referencia": "VIV. 15"
+        "Referencia": "VILLA Sold 23"
       }
     },
     {
       "id": "rectUC5JxlZQiZYGR",
       "fields": {
         "Planta": "P2",
-        "Tipología": [
-          "recvFyCoZ8iwAwp6r"
-        ],
-        "Estado": "Disponible",
-        "Precio de Venta (PVP)": 231000,
+        "Estado": "Vendido",
+        "Precio de Venta (PVP)": 0,
         "Habitaciones": 1,
         "m² Construidos": 65,
         "m² Terraza": 5,
-        "Referencia": "VIV. 14"
+        "Referencia": "VILLA Sold 24"
       }
     },
     {
       "id": "recutFjieElLIPn8n",
       "fields": {
-        "Planta": "P1",
+        "Planta": "PB",
         "Tipología": [
           "rec4lNhyXOPvYxJY4"
         ],
-        "Estado": "Reservado",
-        "Precio de Venta (PVP)": 336000,
+        "Estado": "Disponible",
+        "Precio de Venta (PVP)": 249000,
         "Habitaciones": 3,
-        "m² Construidos": 115,
-        "m² Terraza": 7,
-        "Referencia": "VIV. 7"
+        "m² Construidos": 150,
+        "m² Terraza": 35,
+        "Referencia": "VILLA 11"
       }
     },
     {
       "id": "recwg6g1GVs2nVM8x",
       "fields": {
-        "Planta": "P2",
+        "Planta": "PB",
         "Tipología": [
           "rec4lNhyXOPvYxJY4"
         ],
         "Estado": "Disponible",
-        "Precio de Venta (PVP)": 342000,
+        "Precio de Venta (PVP)": 249000,
         "Habitaciones": 3,
-        "m² Construidos": 115,
-        "m² Terraza": 7,
-        "Referencia": "VIV. 12"
+        "m² Construidos": 150,
+        "m² Terraza": 35,
+        "Referencia": "VILLA 12"
       }
     },
     {
       "id": "recz84n8Tv7jYDwdH",
       "fields": {
         "Planta": "Ático",
-        "Tipología": [
-          "recvFyCoZ8iwAwp6r",
-          "reco6Yw0pITtTxfCR"
-        ],
-        "Estado": "Reservado",
-        "Precio de Venta (PVP)": 252000,
+        "Estado": "Vendido",
+        "Precio de Venta (PVP)": 0,
         "Habitaciones": 1,
         "m² Construidos": 54,
         "m² Terraza": 11,
-        "Referencia": "VIV. 24"
+        "Referencia": "VILLA Sold 25"
       }
     }
   ],
@@ -524,58 +464,105 @@
     {
       "id": "recMIHqS7etuURIyN",
       "fields": {
-        "Ciudad Promoción": "Moncada, Valencia",
-        "Horario L-V": "10:00h - 14:00h | 16:30h - 20:00h",
-        "Tagline Hero": "Vanguardia y Diseño en el eje norte de Valencia",
+        "Ciudad Promoción": "Uluwatu, Bali",
+        "Horario L-V": "09:00h - 18:00h",
+        "Tagline Hero": "Uluwatu",
         "CP Oficina": "46015",
-        "Subtítulo Hero": "26 Viviendas de 1, 2, 3 dormitorios y Áticos",
-        "geolocalizacion": "39°32'35.5\"N 0°23'57.5\"W",
+        "Subtítulo Hero": "A Sanctuary of Modern Tropical Design",
+        "geolocalizacion": "8°49'41.2\"S 115°05'12.4\"E",
         "Crédito Footer": "by NARA Capital & GOOR.STUDIO",
         "Horario Domingo": "Cerrado",
-        "Precio Desde": "185.000€",
+        "Precio Desde": "$159,000 USD",
         "Horario Sábado": "10:00h - 14:00h",
-        "Teléfono": "+34 900 123 456",
-        "URL_maps": "https://maps.app.goo.gl/uet3nmXbis68w5GY6",
-        "Localización": "9 C. Callizo de Masarrochos Moncada, Comunidad Valenciana",
+        "Teléfono": "+598 9620 2240",
+        "URL_maps": "https://maps.google.com/?q=Uluwatu+Temple",
+        "Localización": "Uluwatu, Bali",
         "Estado Comercialización": "EN COMERCIALIZACIÓN",
-        "Descripción Hero": "A un paso del CEU y a 20 minutos de Valencia",
+        "Descripción Hero": "Exclusive Villa Collection",
         "Ciudad Oficina": "Valencia",
-        "Copyright": "NARA Capital. Todos los derechos reservados.",
-        "Dirección Oficina": "Avenida de las Cortes Valencianas 58",
-        "CP Promoción": "46113",
-        "Dirección Promoción": "9 C. Callizo de Masarrochos Moncada, Comunidad Valenciana",
-        "Nombre Promoción": "NARA Moncada",
-        "Nombre Marca": "NARA MONCADA"
+        "Copyright": "Luma Villas Uluwatu. All rights reserved.",
+        "Dirección Oficina": "Uluwatu Main Office, Bali",
+        "CP Promoción": "80361",
+        "Dirección Promoción": "Uluwatu Beach Road, Uluwatu, Bali",
+        "Nombre Promoción": "Luma Villas",
+        "Nombre Marca": "LUMA VILLAS ULUWATU"
       }
     }
   ],
   "SECCIONES": [
     {
+      "id": "rec0SCZ2LrDdzhaVd",
+      "fields": {
+        "Clave": "faq_1",
+        "Párrafo 1": "We offer a flexible payment structure tied to construction milestones. Typically, this involves an initial deposit, followed by staged payments as the foundation, walls, and roof are completed, with the final payment due upon handover.",
+        "Activo": true,
+        "Título": "What is the payment structure?"
+      }
+    },
+    {
+      "id": "rec0iDsxQob4dkcoj",
+      "fields": {
+        "Clave": "ownership",
+        "Activo": true,
+        "Título": "Leasehold 25 years + 25 years extension at market rate"
+      }
+    },
+    {
       "id": "rec1EmaH4wnschvlL",
       "fields": {
         "Clave": "proyecto",
-        "Párrafo 3": "El residencial comparte un diseño arquitectónico exclusivo, garantizando luz natural en los ~2,160 m² de superficie construida.",
+        "Párrafo 3": "A boutique enclave designed for premium living, high-end guest rentals, and peaceful sanctuary.",
         "IMAGENES": [
           "recTDyQXOq3sQibk0"
         ],
-        "Párrafo 2": "Ubicado a 20 minutos de Valencia y a 12 minutos a pie del Metro, el edificio cuenta con 25 viviendas de 1, 2 dormitorios y Áticos junto a 25 trasteros y garajes.",
-        "Párrafo 1": "NARA Moncada es un proyecto residencial de obra nueva donde la sostenibilidad y la vanguardia se unen con las mejores calidades para ofrecer una nueva forma de vivir y una rentabilidad inmejorable.",
+        "Párrafo 2": "This project offers not only an exceptional lifestyle but also a prime opportunity for high returns on investment.",
+        "Párrafo 1": "Discover a unique investment opportunity in one of Bali's most exclusive locations. Luma Villas Uluwatu blends sleek modern design with the beauty of its surroundings just minutes from Bali's most stunning sandy beaches and top venues.",
         "Activo": true,
-        "Título": "Diseño y Exclusividad"
+        "Título": "The Project",
+        "Etiqueta Superior": "About"
+      }
+    },
+    {
+      "id": "rec7bsOETXLXEhlGE",
+      "fields": {
+        "Clave": "faq_4",
+        "Párrafo 1": "Based on current market data in Uluwatu and the premium nature of our villas, we project a conservative ROI of 12-15% per annum. However, actual returns may vary depending on market conditions and your personal usage of the villa.",
+        "Activo": true,
+        "Título": "What is the expected ROI for rentals?"
+      }
+    },
+    {
+      "id": "rec8iEMSXdqVspmKN",
+      "fields": {
+        "Clave": "payment_3",
+        "Subtítulo": "20% at 50% progress",
+        "Activo": true,
+        "Título": "3"
+      }
+    },
+    {
+      "id": "recBfQKJcwpX4ki0K",
+      "fields": {
+        "Clave": "timeline_3",
+        "Párrafo 1": "Villas are handed over to owners, ready for living or rental management.",
+        "Subtítulo": "AT AUG 2026",
+        "Activo": true,
+        "Título": "HANDOVER & OPERATIONS"
       }
     },
     {
       "id": "recFff5bWxSz0Te81",
       "fields": {
         "Clave": "nosotros",
+        "Párrafo 3": "Among the top 3 most searched global destinations on Airbnb.",
         "IMAGENES": [
           "reck8vcifuJfEKVed"
         ],
-        "Párrafo 2": "Con un crecimiento constante del mercado, NARA Moncada no solo ofrece un hogar excepcional de vanguardia y diseño, sino que también representa una inversión sólida con rentabilidad sostenida.",
-        "Párrafo 1": "En NARA Capital, ofrecemos esta oportunidad en una ubicación privilegiada. Moncada es una zona de alta demanda estratégica por su cercanía con la Universidad CEU Cardenal Herrera.",
+        "Párrafo 2": "FitchRatings: BBB. Stable and resilient economic environment, favorable to foreign investment. Ranked TripAdvisor's #2 most popular destination in the world.",
+        "Párrafo 1": "A global tourism hub shaped by tradition, nature, and steady growth. Bali received more than 15 million tourists in 2024.",
         "Activo": true,
-        "Título": "J",
-        "Etiqueta Superior": "La zona"
+        "Título": "BALI",
+        "Etiqueta Superior": "About"
       }
     },
     {
@@ -585,19 +572,37 @@
         "IMAGENES": [
           "recOuGXwPwwp7LMbv"
         ],
-        "Párrafo 1": "NARA Moncada es mucho más que un conjunto de viviendas, es un espacio pensado para elevar el desarrollo personal y la calidad de vida en comunidad. Este residencial incluye servicios y zonas comunes premium que invitan a convivir, relacionarse y relajarse.",
+        "Párrafo 1": "Carefully selected premium materials including limestone walls, Galan wood ceilings, sandstone pavers, and custom feature plaster details.",
         "Activo": true,
-        "Título": "Un lugar donde crecer, conectar y vivir experiencias"
+        "Título": "MATERIAL SELECTION"
+      }
+    },
+    {
+      "id": "recIKbDcw1aPFCsgc",
+      "fields": {
+        "Clave": "payment_5",
+        "Subtítulo": "5% at 90% progress",
+        "Activo": true,
+        "Título": "5"
+      }
+    },
+    {
+      "id": "recKe8AGOXUKpp3IZ",
+      "fields": {
+        "Clave": "faq_2",
+        "Párrafo 1": "While the core architectural design is fixed to maintain the aesthetic integrity of the development, we offer several customization options for interior finishes, fixtures, and furnishings to suit your personal style.",
+        "Activo": true,
+        "Título": "Can I customize the villa design?"
       }
     },
     {
       "id": "recMXU1YXDaJR9eNm",
       "fields": {
         "Clave": "propiedad",
-        "Párrafo 1": "Déjanos tus datos y nos pondremos en contacto contigo lo antes posible.",
-        "Subtítulo": "¿Estás interesado?",
+        "Párrafo 1": "Submit your details and our team will get in touch with you shortly.",
+        "Subtítulo": "We're happy to provide further details or help you take the next step",
         "Activo": true,
-        "Título": "Tipologías de viviendas",
+        "Título": "LET'S STAY IN TOUCH",
         "Etiqueta Superior": "Ubicación de la promoción"
       }
     },
@@ -627,8 +632,63 @@
           "reckYDgjT9nPKcBlK"
         ],
         "Activo": true,
-        "Título": "xx",
-        "Etiqueta Superior": "Promoción"
+        "Título": "LUMA VILLAS",
+        "Etiqueta Superior": "Uluwatu"
+      }
+    },
+    {
+      "id": "rechrItupe6Y9SWOi",
+      "fields": {
+        "Clave": "payment_2",
+        "Subtítulo": "20% at 25% progress",
+        "Activo": true,
+        "Título": "2"
+      }
+    },
+    {
+      "id": "reckBd5Dd67yfKzVm",
+      "fields": {
+        "Clave": "payment_6",
+        "Subtítulo": "5% at the completion of construction",
+        "Activo": true,
+        "Título": "6"
+      }
+    },
+    {
+      "id": "recnrdF3WWipSbFlG",
+      "fields": {
+        "Clave": "payment_1",
+        "Subtítulo": "40% deposit",
+        "Activo": true,
+        "Título": "1"
+      }
+    },
+    {
+      "id": "recoPdhoX5b3pXiGH",
+      "fields": {
+        "Clave": "faq_5",
+        "Párrafo 1": "Foreigners can legally own property in Indonesia through a Leasehold agreement or through a foreign-owned company (PT PMA) under a Right to Build (Hak Guna Bangunan) title. We work with top legal firms to ensure your investment is secure.",
+        "Activo": true,
+        "Título": "Are foreigners allowed to own property in Bali?"
+      }
+    },
+    {
+      "id": "recrFZLYgg42tbQ3V",
+      "fields": {
+        "Clave": "payment_4",
+        "Subtítulo": "10% at 75% progress",
+        "Activo": true,
+        "Título": "4"
+      }
+    },
+    {
+      "id": "recrHMVNUKACcYmvs",
+      "fields": {
+        "Clave": "timeline_1",
+        "Párrafo 1": "Building is underway. Early buyers benefit from pre-sale pricing and priority selection.",
+        "Subtítulo": "AT APR 2025",
+        "Activo": true,
+        "Título": "CONSTRUCTION STARTED"
       }
     },
     {
@@ -638,14 +698,36 @@
       }
     },
     {
+      "id": "recuG5o3tS89YF0wW",
+      "fields": {
+        "Clave": "timeline_2",
+        "Párrafo 1": "Construction will take approximately 15 months and finish in July 2026.",
+        "Subtítulo": "AT JUL 2026",
+        "Activo": true,
+        "Título": "ESTIMATED COMPLETION"
+      }
+    },
+    {
+      "id": "recuZNDD9ueWW33xx",
+      "fields": {
+        "Clave": "faq_3",
+        "Párrafo 1": "Yes, we offer comprehensive, optional property management services. This includes marketing your villa for short-term rentals, handling guest communications, cleaning, maintenance, and providing you with regular financial reports.",
+        "Activo": true,
+        "Título": "Is property management included?"
+      }
+    },
+    {
       "id": "recxViLtHO9ENLbwf",
       "fields": {
         "Clave": "detalles",
         "IMAGENES": [
           "recNfzj9jqyZpxpZ2"
         ],
+        "Párrafo 2": "Surrounded by premium resorts, organic cafes, and wellness studios, Uluwatu represents the peak of Bali's luxury lifestyle.",
+        "Párrafo 1": "Located in Uluwatu, famous for its world-class surf breaks, cliffside beach clubs, and serene sunsets.",
         "Activo": true,
-        "Título": "Espacios comunes Planta Baja"
+        "Título": "THE AREA",
+        "Etiqueta Superior": "About"
       }
     }
   ],
@@ -664,23 +746,23 @@
             "id": "att3bBB2fyF27CZnd",
             "width": 1552,
             "height": 1013,
-            "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/iuFPTwarAkj0-D73vq-kZw/w2R__Y_bYuwf6cWLzSSAnVb-42Tu2O576Xa_ugrw0xR_eWdOsR5vqnEnFduS-XyuQ4qOtHzfBnnisSMkEKcyMfhKQy-cV-Z1hFNgcuiEFzroqXCGdW0IqLRO8aVY7-7ngadPuMUvu2JCXddqNb5nuVT0rhAlpagthb0g4ELoAWk/5M-d7DP6XDdaqlfz6CTvPSf9lo89XiOmXKNJjoW91M4",
+            "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779746400000/WqkUdjXx_enG9PirCjISgg/WE-6-25E3DbUphu2ZhMAFPQ4C77Z0MFCfoxvFly-d49LqA9d7AXdDrJui-xx9zBfJyPmibp8tmUz7FMTsvz-09E56OvwnieaIkk1nmGAPAO_czpeZMJy9d9MtImBl2XDrqEL2UnzOm0ZztuVJD-gY5opqkpLF8IvNyZrERLFaRQ/E_3f6ZHDhvVHAOiE5-H_xKjQuuAQeYY0vUUOznliIp8",
             "filename": "06_Gimnasio.png",
             "size": 2165340,
             "type": "image/png",
             "thumbnails": {
               "small": {
-                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/fqA-3qpxmWgASaeUz54fPg/zddcnF8mM9fwXAEZwAS00v50X03qT79zvcUyu7oFI76Hm6kFUhT7jcLfVBQufVoWFGB3YcJXYuwr5fM9L8FzsfDWv2Xn3QcpqzHMEuXTE9kDufEPzEgXzPGV71MFBca0BaQGkAjTCAwx2XlgQ3_yrQ/pHR4cYWJb_iuuCz8HAgBih3pel8gjTIpZGXmYw2a0uw",
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779746400000/uKJKCOJ5Ibng3atM4Dqmkw/Ibbtk0eFBNGB11bZ6s0dTQWMes3Je5VrRuKNniG-lkxaSy7qSVoAdE6l-Ane1KL-iR09NAofwCETIjT39h3Yd2L1vvaJncDlSf_Exuhc0_hO0_DS6hH6nCNljZXpLsOz33_KNdSJhltjNeLjgVGaGg/uR2TpE9uU6r5hOfSUh3N9mkHXN0LFg_nEJBehAmZWr4",
                 "width": 55,
                 "height": 36
               },
               "large": {
-                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/EOSAVdsR1FXoMSxTUsvlSA/aHsXfgSjejJKI10j_-GcW6t_vAcbuWKWM2mED1n9nCwRJT51IbK2R9-GyywTt1LYzEXzQPjOf8fEA3TiCYzA7Q2xIE0kxVexK5zQKB8zZSo_VPBRQQmOkwSisPAoPpWig7WlALBqer5OeZomoBkQLA/MzGpbsctAa8I4h_YKi-Xf02uYWae_RPzl9zE0JA3W1Y",
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779746400000/OjV3QIoobY9WQy8HWpyPRA/sQUftHuWSwMXEeKJP_FbLLjCq6rhc-xshm4IYivaenO6Ux6P8IF6DX_0HGjNYfNNbVDdKTxWFtW7yLN_WvC9fjyG1ODY5lpNRVyq-BDCZ4DfFiDDIScmwckNDItiVWhok9EOsc2mJcm2sDU8eo4jTQ/A2Djirasq7rFApho_IwhOPfE7PuFmGwKneBaL6hAmbc",
                 "width": 784,
                 "height": 512
               },
               "full": {
-                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/_Krk0aJg26R2TkIuLififw/Ii6BHX26wLLPDlvT-08inY1O76kuREAeTYeCvXTcLyFXCv31kAtmQXLwQ42jNab5azJGCbZS0OKqiX4eDwSvnijOZlwajtNzOjDgYii9J9gmqyyUV4xrVBzMwU9__JpV9ERnx6_QH3HWoPVNm0RJSw/fsbbIHowwK90dbSimPA1288Se4mEv5MJRaDv1lZcQGc",
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779746400000/nXh-_8em--tq15WB2nuKyA/yH-kllHKRAbwM7qVPHBP7M96PQjKA3Fd166bezW_WuNTz7hgAS7oMXVRkNjE0N-8X12CxwvEG7_swsyZGs1ZeFCBTaFCSyyt81CS-2MCOCjhFCqtuZ5rQjxZLODGwlMnZrQDnIInW15sxDv-gN_jPw/tmkHio0Ejxm_d9mCfpjgrMdg_Vx9kGiY3tLNSfjg-V0",
                 "width": 1552,
                 "height": 1013
               }
@@ -704,23 +786,23 @@
             "id": "attsAHceJPjw1ynw1",
             "width": 1537,
             "height": 1023,
-            "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/p4crFghgA2uH3dr1ft1Sgg/91wNfQeBwVgdE24tW1noL46ctFJ7ltS7uUDG6ZwKVJFFivMtvzXUy6xDwiXubXvUheBOkXe1x6mWjoZFpbvG5QKCXawNyIwonWkxHRsYJizhYGABL90oDQnYgfixxRleK4TK8sI4B0EMYrchlRT6azgzEvItdwozjA7GTMxZlMk/fEMVBQ-gR6LIHCIVqOTtzIZt6ABAjJTz8MCsnP54Wfo",
+            "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779746400000/Ke0PRqwMi8db5hQjVVgPEw/YAV1kHlwI0U0qXHDL6L_1II3S1m7cfB1pmSjMj4WzgahY6cP6xvLxPuBWTZRotFonnTmkKg0bjWgMkFLHDUexAxnxa0W5WZhAtwlPi4bEAoEJfXjqtrARgNDzcd6LZNQf2BQh5hZ7VSA8gRuDsrrOQcKmlm4gahc6QXbfURQa64/bGte8hwaDzIyLglB-nx2x21SQ3yX9zcGiyx4MS7hegs",
             "filename": "13_Terraza ático.png",
             "size": 2230502,
             "type": "image/png",
             "thumbnails": {
               "small": {
-                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/9hnzRInQCaD0WVv_QLEGdg/uhixGfxetqxOghIKZuBUKoMntfROCeOATIdbzel2SftjSuuUUwiSgKt6hqe_3Y2jCke_TNuR7tvJKdxqwNjC3Z32Pun3UWeWHs4BnN8pTU1z99rIlYpQkY7rAtj9S9IwuN5O6bgoqKPzFM65Kmtbzg/97GG0KybzIVHzbpt751X1pp-rcVKFYieCY3QJc4LDfc",
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779746400000/6Gex7uVOtsz3nBSFsRHlqQ/dr4GNWzEnK3FCu-BgHi0b91uo1nSAwzMyaXZRQJnDX2GRx_2-mKxV5iIsyO_ZUSMvQt899jk5gZ4yJlinDfgyItO1Rom5FQz9oP3OSNezIdVMoSvwBKL1sWcW-TaauERyPk2H1RbC_I1ySbdds2tBA/EUDGyeDLTyLz_xUMHkdCANFgfFaAC13eHDgOJVCb8TE",
                 "width": 54,
                 "height": 36
               },
               "large": {
-                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/AOJSGpV0HYl8HnC4hCLZ5Q/b0NbwPVCG8Jz4KJht1jCBzPNc8sgAE4JdimbL7YP9msIujGc8zRqe4iTmTOeu97FU-mEC4bVh96V5aLoObvp--bf_8QuRhqWayrtTAzBwY5HmwoPlY6QtrsHxhkShPKwqRKq55kPKUw_XwGnDuEKbg/JLsc6HsvJyn3w2XL8Lv38z6GAOUvV26UKU-Vghbz4YU",
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779746400000/CgQ5FI0zX1sXoLa60Ula3w/bsIcmcbnSGDZ9SUgPELczNE6ckCzLCoQt4WlEZQbXEbfmHXOUSPlMCpmKahDNrnQDC2Aqp1LM3maw3ef9KCJ7YZyWxBNu81rNA6rV8GIZBiKgnAacnHNWgTJbhG5Jn16n3nRU8nApOCJVUot-jDKPQ/xc3iWYWl8yrQy5V0Mi8QE5bwfPLzWz9_e2zz3493Xgk",
                 "width": 769,
                 "height": 512
               },
               "full": {
-                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/FDs8FfMB_ZJo7t3yWNDFGQ/S52md7XVhWfnNDrdqGvw3o2kh0YulZ6kdteluIReUV8W6_y1E1OFpKzFEDm_1dIATh0k-vMwxq3jTbodM2yOiLbJIK4-s3pr1EmzYeopf__c4TlOFqWEH270wR1riz2CNnNclewLLUrA1g-h1IxFDw/RjQ-Wu2ZN3nHNlWZYq0q5t60Joq0Nrq4nTcKmOlB85s",
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779746400000/dMdgSVv0GRykhCkDkF4Ojw/BvYWjg8N2iK9poN5Rxwi96j9vYFN87PM9ubd7uW_J7dF7iKemu053t2sRTKOdliZVmejACWJ8sB-KxsBuNJT7CeIhriOUCl_i7KhrpBoc6xKEUeaQdJUeDL-xUqAZfdGzvJzstaw966XIetw0ZrM0w/q8JifQ8pLHAQwQuQ7dFZervpMnwsl2gyQwYcz9-MiUM",
                 "width": 1537,
                 "height": 1023
               }
@@ -744,23 +826,23 @@
             "id": "attXHx5ATYYHzPKCU",
             "width": 1503,
             "height": 1047,
-            "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/PXtVpW3huS9MLRd420KNzw/F9U6lhdoJn8DYzBpcjqU4wH-idUzjMOD8Wqkb9xcwG-nFE52oFHtodyil22Gev_ag6bvvmsFQv5tA-c-pQ6P8iG34N2GdSNyGzI8uXjcTBF3yd3i4JZdJmAJ2kLZqRIfSRxfMPkk04iCdl8p0BgdzXdjRZyNnQ14U0kfuTVobCA/SnAKySHkC_MYKGzGG6VUa3vO79Atot-KrF5hKfGsx1M",
+            "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779746400000/mOZFN-Dn_PxentK6FuMz-A/t0qEP7tTrWQwWHq1VBF0jbLJJTbNdNGPrdlkLlkK6pmhWvPlZCXrKzRoo8TWEmH2aN__AQ5Ch8xjSzip41vYK7TAH4TxbcxSzCRavbr1S3dX3JzUJWc6sTT-dyhPZOymzzpHfU7UDWZdjepmbsrMn1WvtwNHUMq9FRyu5Md3ke8/7jAgwplqxRBzTpFUmXGuHeTflGylZByt2VzclXnFlv0",
             "filename": "12_Terraza tipo.png",
             "size": 2159838,
             "type": "image/png",
             "thumbnails": {
               "small": {
-                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/XlwIh9MXS6WZcvyUs3TzCQ/jzyCt1Qh8wwGXmzEtYmZTcjw0kbzvXUyFla8UCEjxXbYcSr0hPs3gMjeD_pu9tKzGg32ChlUaUd9tkemupXLxx7x4Y--0syXvUE-7WMK-rRO1TNuC-NDybD4DfCYz78rQNb8ucALJGR89tXiyTYZeg/F5uQZ2fsNPw52DwCMIGmdwB00MYEGVXbRgHm3nMUfYY",
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779746400000/-fEKMbEL5ZqMhNAW6x0ztQ/Ng4ZwyhUsm8y13Q8O0Eq1S2-2f2e9bH8zqHULLTMcZkQKw1DusLEvotouCidyR6muniyPMcAhaHGlM7jPqsY2lxQNYYoYTPN79rL9OaPPF-O8PKohwjA7Y4lHbOnjYh_UpNNdenikc6OK69_lTiiwQ/Dc6JHxY9dhZeanysv4z9AmhTDD91bl8_-1VGv_VevPQ",
                 "width": 52,
                 "height": 36
               },
               "large": {
-                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/AK7rNxzFTPvU38p-iZjxXQ/1a6nf-OTBc6rq9FLZfxLK1_ox9swFkGC-NqGT84gcIFR50cZdmufQT2qfIo6-cqmYjJcMuqJiFRxNNegq8GNVHLdyw6Jfa6Jcg4-lOTrM5s1dkE5ei4JKj70FZZN7kF_A61wus8IcoAvW-1SnBJ5sw/SPbzJI8I7Ee1SVVd2_D2-QmnNX9C5bD3s4tailw8WIo",
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779746400000/hQE4oOvJZcczt2jOOg3Ldg/-lQciNdP5w28gQZ-oyXl5V-wjyvlLMbWmBXMIlRm3_4fy81OJG3VPPGaOrAVdA6FzncJkzZ-9GjW7IwkpFKzA6Yq2c5YtpBTiTDlS6Glwib-Ux0KfSTjeTUQow_rjU97u_Q4qdkZff-o4xYUfZPjrg/kWaWnVfZYqxpRdSt2z2im7WKcqaOJ8Oc_7XGxo2WelE",
                 "width": 735,
                 "height": 512
               },
               "full": {
-                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/D0YmbjbdVloLBUacpY3sgA/-WzCc9LyYNkrQMEtWWr80JkGuGQ5E0FEGgTEE00RMnQ-69UAyBfIopcEKgt0YoPZjFLiSekI_uyDLjl1Q7bl19NR8ok3pOzmikAB4H8O6-S_8VhowcTyYhgUOEL8ENNfuvwu7vDrhrXioO0Jr3Gbeg/2SL2GC0NS-FaKigTeffB0QeAikmkSJhOGNAM9bmz06o",
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779746400000/9uQIqXw_RXwfO-ErDtxFqA/u4dCtQIzx3Z5HayOf3dkXI3jiNKaTSpqlV-X2bJL6R8wtZuiJ7UzRiCjjNkgc37Ezskhw4FKDOTMBtaRs_d7UfBv1UosAEomvXSxv5nTx4d4ljk4AYxl7OS2bE10OzwhYx46Lx5mfP80-Gly5ZdvpQ/8ovKJHstSYOtybb2YeDyTUUbLG_f8rY9KHefGER4UrU",
                 "width": 1503,
                 "height": 1047
               }
@@ -784,23 +866,23 @@
             "id": "attb5LO9PN9lRscZU",
             "width": 1375,
             "height": 1144,
-            "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/-EQ8bO5x6YCI1Z1-6yrq_w/zg3Rx8slygBNL465i1y0XW6Xws0dy8TIkQOeqNwZN_IcxM5t3_GtGiBc8npP9bzFn9TroR-He8wRnjO7WlB_ADPXOnUGi0mPd_9DL3weevUk1jBBvC9eTvEm_P3yr9rZ9pdUrHtwhF6foQGLmNPxHNd24_-QRY2PGAvCXAjnN68/2l7w_srFUUAopSAWk2KwG9w_8V5SRSgDIwPwHd4UnA4",
+            "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779746400000/XnTDIR1XJWwC40fGQJ31Cg/5fu8Pf5_NUe6ZmJzIuZRw0RIcrWa4BnavZ_ADGfz2U_0JNYekCYuZ-Nd0CVCyEdnkirvulaeOLl6kbyF3FPEyT66p1osjCBaedeO0ncTSouROmjoUu_GBrabL6Hs5znBuVmth1dqu7i6gD2wPhFwh_B_Br3NJ_o_-PxQFdQfbYk/oB1Q8l9HZLOJ4mjcLADYYoJI8bn3DT4cXKY5FVB_ez4",
             "filename": "15_Zonas comunes.png",
             "size": 2344150,
             "type": "image/png",
             "thumbnails": {
               "small": {
-                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/5INSD4I6SdD5FMJxN0oWTw/VU_psAuw4I1p_x2ucWwPmgg4nLz3ir1jgMwg9YCwkp6LN9IpbtmTctJppJNuThw2pZ81KK6RqRDJtqQI4X8YFzIvHHzW3Lf0nUKQ8rIeOxXFwHAzJC9tSN96Go-9cgvwVQuymc4C5CpEqXmJxp4C1Q/u5zTLBZkTIZb5iq-hqSr3d7XS3eyJTDn1WqJuVucCUI",
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779746400000/9Dc3Q9TU5jG4YMQLaOZ4Mg/8d_5mBnXozAbbfghGyxAE7ZBcoKZa8ZY6jpg_O63D7QhsWrkx7ve10drE-Rr6_hrABb1-YKOsgkqN8JNBJNAmpJwO5gnUpX15yqZy0AWi7n3z8COQMrMH0AleWFS9dPv8AJqm7ZSUW_Xdgsc-vdBAg/YlkQ6P4CKuO3NpeH4jNs0qXSxDMD3-_p8fumIZ8upEo",
                 "width": 43,
                 "height": 36
               },
               "large": {
-                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/xVikhEvgcvqhdENUjK2RLQ/21JX7ZhP_7R83EgvwFvbZ2AtnFy_Qg3dRelH_4flZI82TOpxH4sPpPeIlMyV0AXhRRwpL2_URjNjEILztYr79565L1zzz4nK1NKpKqYWnCS03ST0SsJY9WbvPUrSm3xzdaRBudn1FiBx2YuffHShDA/tlclwa5uCAYyIT4s75Vy6LdKxTDsD7NB-qT7h_K1WF8",
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779746400000/jlKgcHfQY6SPaxnHL2VuZw/-LoxRzi4DrPQok9sxICTycifzKV7HSQ85Vuzw8M6BW8tjhSIWpGZ2M0vCPtewb8IlZrILwo3yQgKlKEpQ0qdWXDV8DSWwfK0zUaTOxrhlH7PoKTMM1CO896MvCe-ZgnlYnKHh5x5wgOvTJ9X0F1m3w/G_qguVtA2D4lEJjTu7maCB7RTwnt6aZBfpzAkGst0Ts",
                 "width": 615,
                 "height": 512
               },
               "full": {
-                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/x3NkCBJEPfAKtRuK-ZpgvQ/PgpEX-AxkLgqxZd4pHETTtah1AKGk2UPyUn_PdS8SIeS3qXAJXFEx8xc32kshjV6faGEOAm2I7w-3opfQk7EHDvq9Cuq2B6A3N_KAYvtfwHI4meaCyPC2hNIN2x6KdPL8qtwK_AIA2F24Z0twmvybw/-LF0Dt-s2Rj4elY3P5JFaPb1gv8j1BruUD99YnFY310",
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779746400000/3OPh7FhqrRgiHFcDNHJlwQ/8l09yrj_JcUOLpWVzMjOpLIqKTkn8y4tyrkfpdiHgjFS8A3GDobvJB1-QH-M9j5_kah4cndeLs1dvrr3BzpaAITP3NUqM26tPOu2r3tQE9m6Lbqdc-uHPog6wXw8vY1EAkHvdJIkYb05d7ktJ5pqWg/z6DC206hwrlKlaAIOeNdy1jfypbOTY3b9kopb6rs9KE",
                 "width": 1375,
                 "height": 1144
               }
@@ -824,23 +906,23 @@
             "id": "attbbF7n8dD6uUWj1",
             "width": 1537,
             "height": 1023,
-            "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/Qx068g5fIOu2IVNAlnl9Sw/l-bbofxNXuWc6u2N8odyoPbghBfwpvOKHbhC98IvycKQ9lenTd3BuAs4GeN8lsMKCy295abjR-Ml0Wfrc13vhneeefRDDaiJmoT9MzQzoJd37nLIwFSdc0FEj9-qFTjo511uOGgWlqvrQl9F0wS3sX0yEfQRQLwhRehxQOZv9s4/XO-FJEwjG9_j_puaf1nMOCjf3l77GhzDsILn4LAZELc",
+            "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779746400000/t9SktfaiHY5iP5_BJoO96A/PIAXsearMhfVjTlxAJ1PDKXCezc1PXlKxZpsD_58V5NA_bo_I45QnPQ9DRzfcRNUo5RCzGqRWrRqtGkQzEcNXQRuZLC5D0b89aH1tLBYEWav7zlDj83LznHtetDr1yMoFlfYL6RSE8z-JhsT9gMewJ3eozrpwfMAsfFn8_Hjjdw/IgQQDBX_knKMreeTD-zM3FXUi54Zc3lCL0AGpKf2d-Q",
             "filename": "04_Piscina.png",
             "size": 2443940,
             "type": "image/png",
             "thumbnails": {
               "small": {
-                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/rsrvuAclf4RKqI7TIdzlcA/V_K8pC70rI5F5DK2lwOcZXcPKczhCR9yHl5uNlHTtIlqHI5e9HsmE_MPKw9Jzp5RZnluBvZ5lSOakAwvn_vydNOp06my-MNyEbgXO5u4DKOdKjbmBub2zjGAaJOW15iJeijDhyFaRz3Jq7jlFgDQTg/Ar2JRylRqzEacBZM6Hgdd6DpT0g51dDRAUBn3AxHiy0",
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779746400000/xnjunJG3QLieCGtq4KBhOA/cyWMdERnhKzrmxYh3JWbkMSFiyeTbrqDm5hM2ur47F6B5-ax-bY6z6tm78T4NmIQynUlW0kiuSvmS_PGHd_uIKYcpw63taYomO5NELikvBKIqK2ihfinQ_-cQS91UP3oe7FVvngyjahYxN84EaNCnw/q5ci9vEdrK8rcldLcZorAMPxGRdrQX_Ex_SUrVU1C0s",
                 "width": 54,
                 "height": 36
               },
               "large": {
-                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/9hbr0DFTOpM0_QWS2FclRA/n7ymYTYoXVwJd_1oY4We_koz78-Fd1cr2AWJhTwmfBAkVibpafsN3oA__opKUSeNhrvxHdwvLmoaHPZkMkEeFLHWDulU6j_90prK5BughveYa1mmCvJt_n74KPbJgGHBR2NTc0Lgqf2lAZXxaK5MFw/Y3mfgmZ3glddFfssTv_NGIf_w372X9-4B-JpvHAzQnM",
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779746400000/oiCsRE6cbPyEtUyGleLqMQ/TltOWhsC0KRu7rwVBJF261YzWQikpOa3UTBCzAQwhdxM1l0L2gaPbDJaPO3E4OzFlzX1K7lQ0l9pVR87d4nhnvM_iAKFy21kumscFZw2CXkXdDOUKHTRrjbR0VAJSN094g79luypPzXuVnREEab4Yg/kqrK2btLqMv4caYCXjIYFfq_IxFh2Q27IuC_VEnYAGU",
                 "width": 769,
                 "height": 512
               },
               "full": {
-                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/O6rMIn8nIa3EvoHiSfaDZQ/wyzZ80lON5Ek8-y-DpStmjErdDtFyRJE68E63YgsUwoTgVYqbl1SutNc73Ixi2L9PqpE2a43GkaxAcPK11B9qyoIetNT_e9n3oqIQJMgsYjhveGrdDFqFsrmGYVzXFFaLunBkO8LCn_cGFvV8glQJA/ZhW_WsQ45zOXRnxlKtWc7FKlQBDSH8P9YaCaCwetk7A",
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779746400000/GBsd0BoW3_HkklpEeRO6lg/PTfwc3eEIqyULg3oJpLpNMDtUEdMTfvASphmqjpNB22T87LDxSP-avY6jUxIzrBDDV1onCRB5p9h1v71sFM7rO5LfyS5dO4Muqapfo9H_3ST_rts-kbaE8WblxtXatuQOGd9YElInlZJTArh3JhMiw/-PNYzrjAfzVVmUF6LAIktimv8tKsNqMl8wa3N-i_u08",
                 "width": 1537,
                 "height": 1023
               }
@@ -864,23 +946,23 @@
             "id": "att7kWaZyPHJ6ORmc",
             "width": 1537,
             "height": 1023,
-            "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/-Uy9aMq5opUBqlWL5tE3rA/HebZwrWRjfEVeA7lmTBgRKszfonhgorOsyLFQKB3qqAXfpz-VousbCXzbmTyPaoEwLtq3F-HItGEw_DYAZKvjnuq86PV98X3QUyrDOmflW_W1lvlaPkDQSGKUGu7ZjJJYjLPYaq30FOApxCIb3f4bR3KfFurTTnfmG38WM-OQAQ/fzvqNvS38euv-pkQ2XF9QDjEgsmUCRZKrrpGmG4THJs",
+            "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779746400000/zriM5bbe8sPDlE4cICvAVQ/nrI9yoxKlUFBDOmYF31CzTNvN_5pyE2bNi-jqBjNzsJpc2CrV_revY7gIqHTVnKwWXvjU0FRuySVOLLLlx8PDbExwX7pcatyNKAhxd2BTZKsdBy3NfKliaR2juyOpxaJ5LJTHRaTAv-NL1dsU_ljw95S7BPAQh2qwKhiMOUNUrU/C33v4XyoUzG5fEo_YDSIYSC9XmrD8JAJDg9RyPxHweg",
             "filename": "01_Alzado2.png",
             "size": 2023628,
             "type": "image/png",
             "thumbnails": {
               "small": {
-                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/HHdWtLotg6weDH8b1NFfSA/jwLuOGRlTMQ53EYJjfM9LMDEtT5HgMRJzR1Q0tR2YYi39Ks4EJp_vCNN9AmDXBCR55UTkE1syC8R8jkEF5AcB3hoBr0RE8ZMyCajMJ6uahHD3mTsDoywzcSA357iFLs340FynQVIx6V3YSuZweMUXg/9UmUhvsDsRW6ICHGDcGR911NPvzRYYrl54qL_YIz50A",
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779746400000/zjEpIJxK_sFU8JHrfvvjhQ/c13_naxulJhgkxge6MYTWhpJq7weCZANNXgQCwAFxaEZ-69v1SwH5zxCV1GGMEU5tj0JOxj-H-2nyDOpwIWcvbE1GAmapg-VG4ExxmwplolijSrTAZ8i03noQrUVAgOhoKW0kQ8jW02GKPCulrr1IQ/WGg62B4g4ftekU2lEa1FaqDayn0Ye0J7H2-qiqFejk4",
                 "width": 54,
                 "height": 36
               },
               "large": {
-                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/eRY9QqPvkgpJ7c4gE1MI_Q/42mcawR8riud6RUbnc7MAohoOQGV3gKvjKF9DoIYtZD-dthd79UytJc-e2SLyVxv-73JhUJgWaB0-3T_kfFy4bO7T1LPSXS6F_E19GbC2K4Ay6hkzqt14ieiTnu6hZhIuyRO9hOh2wvH9TMezY6ORQ/BBH9EVEXj1YKvyuLbnlgaNkUgLMWjTOp3p5EOcD61dw",
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779746400000/KPsf8PxdL1cKXtSl_bS28g/lPG0xYIJmMSfRmMgeiRJHQzhhkNr4xKZUS4A0V72w9zlyEfKvQ834jrb_NGKrvFaoByOQJG1xynSOoB3JoF8bfmHCwOqoeA-Av3UBD3AuyC7zD6OqmmsBlNE7CAg2VAfvHsFJuHvhCQkexoK3jZ8mA/ADWXre-78UbtP5ZU1EyeEaOXUF5y6qem-bcdsKUaDgY",
                 "width": 769,
                 "height": 512
               },
               "full": {
-                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/fCTPTu2qV2vy8LB2lHQStg/mME-Xsjy4BgOsScCg4QJ2dlZ_4jV7Etf44aOo8u5kNR0IlWIYyJTG9vfhDqTkDXsxDs-rLTPsr89omNb_kpZyEv0b7cW5reGua7QJxiXPCxn4JUcSw9_GH2GIDI__T66E6AWq-EK0l-ydGOaUN8C0A/KddCH7iLCX-Yy2dsXWBUG-ymEEdnGIF698FaQ7n1eOQ",
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779746400000/aeRRwBumMmUuKvudjluZgw/5_3qhWP68ZcBWDvTfXknL8d4OVuvGr0L2x5_hJ3GuQlOy2C2yQNaUS2Up0LO-wRuQu17O6z2pcT1Mztz6mQ0Yy5HM7Pp3hX8c4m-o4YFURtPy3pKt6sForPeTMaNFVfTjChgouns3_zP5CaZbTOhsQ/I8FFcr-5nsqDZEzodTiPUH_Ars-Ziwn_6MpgXvzXmCI",
                 "width": 1537,
                 "height": 1023
               }
@@ -904,23 +986,23 @@
             "id": "attD6Zx0DRosbufep",
             "width": 1537,
             "height": 1023,
-            "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/aAdzs4HtRXI-4nm25td-sg/M2osqyk6DJAx6EICs6uZbnnUyTrUDCMAD8kd8Bpy_5xdWS5QzRRmZ5qbvGNtg7TMn2kK8m-c8UDMBMD7jmjbuw-skBWNycj5vmsmTu7yMsizFnp_Jy4d63pKGJj8RXjStJnPNzj3PzR5KzkSr3tpKHNFnqWxcxA-6-7_9uetj9c/U1Z2W3fbZq2pfDbuXzZ-2kNYTt-LNLPjeKtawsAVq4o",
+            "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779746400000/eGqohsVxamcbHdmHJ6odvQ/dW2bq53ukThuojfSgWHVnwZjCK_Kg1GC0aZSLNZW_26fdRA2nRfxpuiq06PwDSFNFoVQfCcS5dfekUum5g_-FAukgyqbO1eRRCjpSePHmBwSmYojk8mAEYo96bD57UTR8EA1aqwNlX_4WkhubEA2V9UR0NQtuC7cbUT4JuYvYmk/EYl6hBFx2w969YSTEa7R_aPf9O6tIbc4imt1jntE8PU",
             "filename": "02_Alzado posteior.png",
             "size": 2196071,
             "type": "image/png",
             "thumbnails": {
               "small": {
-                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/OAds8ePYSx_2ZPy0Dw3Csg/f8gy3_1eQfV18So_Q8QLaYgjqx17t_FbsZRaFpsV_cTUjj47F1gsYc0Xw5WpCEUY-g0Eu5g71lWJVcgAGBTn8rWL1z8fTVdmcNa4g9GMf1-E5hrZOrw5Z59S7qm6eKtCm0cAyXCijBLOZCLV8ZGegw/AkmYuVI_X750PlprFA_bhgqeihlP9i3NCTMKYKjs5bk",
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779746400000/0_a5PQA0hXpp1MxLpvyilg/h8JckuTKP_o1z7HH8FNI9pND2Zqtfo7SUcj8B76r-XeSP-No9AIlL5c9pmR3wbQ3jNQrCssx4eu6A7gkWYN8Mwkf2vyg4-eeKIRLE0mJi51ZnroBZnJvxZQEDArTjBl3RadtX2Y4UosX5umziooRug/OrcO5whaiuJefybzk6gKqTUdoR2-oibVS9NT7pIPCd4",
                 "width": 54,
                 "height": 36
               },
               "large": {
-                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/IvyvVNS9P-QT-UxlhjI8ug/13wOVz6eOoiNtcMNpz-ehGy1HuTNxGTEDme9Xrx1484N_sHgNhTl471cYf4oDeR_oDKCyZGyvnJrOmA2wEOzzT3Lk7VXMWWXGGVkE3m5QbIgSVPMrpBnzjteAdj_TmS4r46FWnRCVCRst0Fw3VE2xw/UEbOvBWq32rXZi5gSOehX3FM09LWqE2tJwfdcx150gg",
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779746400000/mc3c-WdfAJ4-8QKmKRmu7w/uEomrLXa1oEqtBpLxWx8fpr_0ZcQy9jvVafjYCf9sTigKnN1XN-Ev8Xfgwz2cgJgTg00lC2_DNdkPxC45pSNaGfvtzUTU2ckG0jXuGWuHEnGu4Q2lbshmzXR0MeTsHHGodiksK1iW_C1LTkUCn8NrQ/nIJc0vhzEyQzeZSmAJiGhIxbKWmEf-H-l6mIhtEGeOo",
                 "width": 769,
                 "height": 512
               },
               "full": {
-                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/t_RiMdQ1CdowQilL0U6QZQ/vpat3qnifz3njS0KbQmTUIYL1IlCLeYa2OKWCXEVzdl8M_egf1X9XOaatoT-XbzGLBIb06uku0RwoG41-3qVgPeIdDL7ulQsn5qb8ZUjZieW8Gop_xiSTr8kjteyhnd9e5hMqN3QpCQJ4p_Sd5pOVA/wMk4Cb_5kU6HbxaaXeckm5h5bPRwrOzgkR_I-ecmmFQ",
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779746400000/7yjaKX6Elbf4J-EMaEUf7A/snTVYKbhqontMBuqmcRrg3IHitQR4esKbmAxe1mYO7xlH1fqC1QqECUSTpJwxfKPZYfYQQ6nGzPA-Ycf2BT0_xEn2eXDvDTOaKtKLchIlKHi9f-lE7YzRpTD4ZxIxjEftRFKS4tIa4yiBY269-Cz3A/4_TOIMoSEO1-8A3FCLqw0HNFN6Tma9nJ3ulxUzAe76c",
                 "width": 1537,
                 "height": 1023
               }
@@ -944,23 +1026,23 @@
             "id": "attqkrmbEwZrKuaTx",
             "width": 1537,
             "height": 1023,
-            "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/ueJuZgvr_cH0Er7EBW1sjg/hEW3t2qx6u_PAdpnEXKWKYdJnCE33T1xk7BqwcciBzpJxYHVjkvnmarMEdi3pusL3Eyw-Kor1dXfUkstyxHtRPTDJhwfWvQdRLZr1GIUy2JXkSKKHzjaS0w2UKo3uWVg3_45IUSJg2juMjKH4OxFcRBqEFOLQLpFpNn22FJBnRs/KFD1Y5E7LVTL0Ii5PpysQ9OakHRxMPrW3OVGThQ9Ifc",
+            "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779746400000/QGJ-Mm-3LnvdxV9J06nznA/haxs52qoC03t-5RMVOY-NmNfF9HrGL5RXBTjOq0s8y8LFWE4ZECyCJOFaycClX3NxYUQ-0U-FZThZKfSM0xlXaPi5cbhmcFUUSPAlO3MyoTRIkw7SMwydftjezW3ibWAZ4pOzu6kKYOZWXUAGHtZmm0iWC3pJnn22e1GVPEzPkg/UTtGXQ13ZDa3F-WkjUMSnSvpqBYZWeKp5emMnGbVvAg",
             "filename": "04_Piscina.png",
             "size": 2443940,
             "type": "image/png",
             "thumbnails": {
               "small": {
-                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/3sOpX54hCw_hi526-ZlQWA/kaB6WSs-kuZjEZikmtHomt_HN_8_DtjgFp64xH64BdwsJ9hJXEu8nu1JOYsSG-udLRlXEyoIqR_iPh98rjQDBQY7nWGCDKPju_WccwqGMUyYCIDADa3KXXlWcFbmhByaQ39GQpN7IWmF76OdRuOe1w/tbtgqP-OVYoLJ3xmPC0Hd2LUAkaMmF3_W1X6Tt6b8To",
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779746400000/sutYFRbQESiBO6yh2ZSgEQ/xF8KaPfQrpjWVGDKZm4YQxvHnQ-rhx0C_ZGmuc8YmeAnAWtFMAlIWl8IpxSqzNl6z6CuU6B-PIntbAVpYcn32XljP2LFy2yk0CBrEoUIBiGZkJ0EtqGmHM0vqWrtPzZE03i21GV6uIBlb3leYY4VuQ/zRwEJY0bTCBeOORjmo3otig-0cFTofhDvVxY4JMUXFI",
                 "width": 54,
                 "height": 36
               },
               "large": {
-                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/kBzroBIi5tCDzZwjW_OfbQ/lR8IqCPOs5DvJWzwl-7iuMTWNOLCJDbHmhf-vxuGT-aWj8yCOBS32e3xRT5QZCSdXq2jUgXh6QUJvwogiRGiXn9N4s3nBBuL7o2KDActxzyk6utTixO_GTSRDNwtmcjUlbfvdHFlcUqyRCfF0XFmsA/5Cm6Qt4cFOm_6pqUwjsAkaDlRjJHd2lxf2OrjdtnWGw",
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779746400000/UiVC8gTyY5rg3m5d9Wcezg/xwsAQJA2TIU-T92-cOFKJ6uVDhaq75lkWvy_jH5beAtSG7L3Py3icEiEGtxEI2RYb8WBp53AZZOmfUbfOYPkX57UOSzj-7D90UEGLPgQ8NuuLLKu1fzcxIZiLs2yAvEq66fWuYCEnGsPgihbQDwQhg/7poY_qZ2SSjpnNbPkTy97LjMsvtj9RFnAatuJFEP2vk",
                 "width": 769,
                 "height": 512
               },
               "full": {
-                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/_fSGFY1-C1Hc_WzSdgVnjA/C1049nHieM1uz6nL3xgEy7BuM60XSpj54AWA1Xnic2WGRbyAXGV-tlRLIEYMjfIVm_-T3Q6lj3SlLzJuJEZJai2X4mC6WWaILlwbassLeOA0HBH10V7fLEXc9hnfao7EX8ic-IrytFIgftbHJxFXHg/Gze_j5xQgky9d0zWxvQFAMi15KuC_R3u2wRTjj-pIlc",
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779746400000/jlVvvzYe8jI4TmlhsEcGUw/brduowqLLri1wQdWRAb8WvjsH36j7fWcHLfLmD-uR2q42EUIucZuOriH5sleXapTMO34cF1fIRi8d1lPEPO3jrhpGMF20BkslQS_C_TGsUvtd5ACCWY1MO7rjy4oo3tuLVk352YSGiaFqPn2fW8swQ/kSAxAL8ooNdcMkrL9iMDzYrLbAdzyPfJcCyeRqr_OyE",
                 "width": 1537,
                 "height": 1023
               }
@@ -984,23 +1066,23 @@
             "id": "attbbzK8rUqGSheYf",
             "width": 1537,
             "height": 1023,
-            "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/yrsYbls3EdFZ5IpPsYcqWQ/pduvzl3qGn7miNrFByzJ6DAlM4MEvlRvr7ZoxZ72OaE3v5Mtd-rUUhJPQK5_tYelj01rthRSQKouEvfA7HSMwGiBQN7CssXeF2MhlqZh8ZP3hAJ8CgdOu-wl6keYi6GXM4OIk71lX2w6dLqkJ78Zd77QxgjoU8fRf32TAP-AT_c/CyZJ22ldv-or0zYlYXX2jCzOWvZGe-J57OxVSmoHTJk",
+            "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779746400000/duHdDeDBxtRFvEkZ-O0nxA/IGr8WuMapHuc2x-FrGiP5oIGANnEZO08giQcje-1VxO9YYNBfW6YDGnMunYFYGaBoovS6jGtiMAnHx5qqhAF0HOGMFQQZi9pHdUOX4kKpiiDzuznHKxg3-Erglm-VnW2qUmuNKJz5Wz6LCww6FLg_0uMdT6td0ouv9GT2v7W_B0/nPdXExhSGoH4EimZP9N2pDKhvwUuYWJqYQDlW3oKXsY",
             "filename": "03_Patio 1.png",
             "size": 2670550,
             "type": "image/png",
             "thumbnails": {
               "small": {
-                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/F9jM7HDQhS2XiaaG-6nwww/oycQO_usRkRVxiyxSbIIq_RPzYcuqAymHTcLqToFh4onzR6AH0cGrOKgR30M8oGS3dFNDMdEa_iX13EjMXHbDR7ah-eHfnsBnhGV02hLm38y7-P4-XTcjPBf7M6dP5C1MbfGob6tu95Y02eNrgxgnQ/fjw8YsIjp2Wp4OP5ymgIO8wkP4lT0OMSN8k23ydWbmE",
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779746400000/qGDnOJ6f6IJsP5NxVMYIIw/V3hlTof0oNAAj8eA-_UfBZjADHLNKax1uUlt-oHgal464NvFNYWqdsuQ2a2FEvXW382TrzY2-wKztltpsCinZA09CUUMxSxwiWf8eHa9dm24LNm6qSRWjOKb_HZAu5r-cKNKg4IyyKn68ePgv_NRNQ/xowKSKu7NGFdBd-YnMTLR8sPSFG1FWkPBrDe80R22mc",
                 "width": 54,
                 "height": 36
               },
               "large": {
-                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/k3ZuPz_vfuOkQtdhPTWtUg/rnITQoGQkypP88gYhKsnOv3fN468ia0dwjQCkdHXfqfeWgtX4mkET0eb0QZ1---R3c_TjHnCH3Ohkj1gOJs9WCvg4fn07K-H1ZtJcrPddzbZ7J_CTt-0u5Z1AiKNER0c3YEt0oHAXEacVoCv-S7Ang/8_W7S7oScBGWOq6lXaIh0LPWpBzbRVNpWEBTsfFT8qU",
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779746400000/-O5aA9lbmFjelvOkdHNIgg/YroX1v1vJPdL4K2T11zgIpmtszmIW-SO10w62I53bIcsEpDOCUEqQOzyFRS7yvJv9jRQIylN77yO8lUBnutsVJIXSU6RWVfs_P2P_18pnN-aOKhK-H0VPoUupvg8Y3x6LbABBTd3sDusdKDo4FrLdg/6JohSBXGRZgd0TlTyKAuofAKY909eQPuVS8rTO9uVyg",
                 "width": 769,
                 "height": 512
               },
               "full": {
-                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/5v85QLC15IeQBdxR6MGH3A/3HeL9zKBWEIjiKy3VVeRxP1RGGczXkFvQQaMGroPmqIQNnaGMJHt6dP5Pfot_aNr9OASwMEOG84kQOFQUYYVq7ne5iPJw8R9NXEUg9FNWpEoWNQN2exBAjHuHBqCvsgCzUT0kNKBXW6Z8Ri-TpwApg/bK-biSLtqTrg4Q_7bCDY26r3K91p2jxranXWsbKRH24",
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779746400000/jc9iGNZEpKn7XOmW-JV86A/ysqEX_Z0BljV50zs05n2-e98bZlxRA35_cYnJqQPq9tM71_S2c-4utSaG5sVGSzMhvX8463DYGVpj89ZT94r1BZbQEEeZlXfjJYPGhZx0sT704YZLKfaisoD8iiz7slkrViKIl2uL04lhH6PkT3NGA/kkMmN3w57AgqUnSsiFYLsWx60ZVbomUX8DVuMQmgmxU",
                 "width": 1537,
                 "height": 1023
               }
@@ -1024,23 +1106,23 @@
             "id": "attGQIg4KAKwMQHt8",
             "width": 1495,
             "height": 1052,
-            "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/5uuk4juoykkS2xjiEsjQpQ/Z4jf7uHTzp1Fu6sMLucke7xGIsFptdsm6FD7iEeloiO5A7WQBATqPadENaYJ1j9R44YAuJ__Sy_bvHn9jkTJFZ64w1uoVGhtDv7iLuaBKDAljBPrQXXu_T_R8giLL2emQrfNCBGfNH9AfoCchyLwSIaTkOQcCnaBynttbXF7NEQ/QCbb3ISlbLSzOMAiqms2xBjbeK-icozWgG8piQxGv0w",
+            "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779746400000/jABXRmMPZTuICofOEXM6JQ/_oZmXlD659s6edPaC_J24aQNRSPkm5v_xlvurpnKYBlqsGVjn1na7RP_5WkD1-iieRLzpdKYNCfvtO_JAluIRnOzs6hIyT3jebbGZNkuAFWmVquvfnHxpKcCrzGw8M-42f24o6CvGSI-3nFAAw5lY7z51OaPMIwP5eGEjVPuf7Y/Ht_j1e0LpNyjL4DjelfRs5LU2crfoNQBTWekkdymGDU",
             "filename": "Render cálido.png",
             "size": 2138526,
             "type": "image/png",
             "thumbnails": {
               "small": {
-                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/z4VVaXA7vTpkka2YaqSd6w/72SOb3PZW_PxFIsFy7PdBm1LKvMs6k0czmdEz4PjrDUYXOLq9-fV5XwNq-G5QPr5ZaD-zOsVRhVhivXw3OuXr23vS13IJUDXfs1Qv3S1J2DmgjBIygSs5z4KmgtXbLBGS6qDgXwidGGwAnz8M16Jvg/oxvTlph1wOlseRodqNhaK00M8JM2kl5nHuFq9L1p1Tk",
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779746400000/e1VEIQ2kF_SgqBNKwvIe2A/113D9DdvaFd207IcujmSfiN7PwZ1L2Ho9JCEcOSrGmI5VD8Pfp7VGOo3qM8n1fBYakDRFFNU4Vex0PfjtkuIoreG5BAUFW7BC-PAK3ssFztFVazQlZXI4V_mQvD7FpvFdBn3Dkk_26KKaAHPeN57bw/Rn3W8Lq94xlxiCHQyzeJXWoubkVnJ8DIymcIljV5qis",
                 "width": 51,
                 "height": 36
               },
               "large": {
-                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/CUik4RVZlztTAmto1KF0rw/H0iZ3wbPIkQC9TtK3BtSVg4bZ1zfLaIQILXI2QDHxP9iJ8_L8rLqnyiARqcCDfcNWRsrmUAe4lM7I7wEbn0WkwWBBNupatfDQEPsd_JPxwOdsilWEI-ONv9Izw7JPyiNhOJ2xGG04_URezrNN89SsA/e8r8LBRbnl250JruJ0IKzhPyLJB9ln7MNKEQWz7Q8XM",
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779746400000/wf_gtRx4TnbE7tW9refh8A/klbGUDdHOnc9WUuy1ABK2hXhqyC-wdqeASlgX_lUbCwLc7jKIPoh7HcYdWhfKbF6JMfHEC7x_U5_UIlnnM0LQuo5YMtj7hkT4s15lwa4RmZoLshCqYKASRd4y-5cl-Yw2Z61ss7VQnrGwUrSiAFK2g/h4iCxTV3uFS3dT_A3z4r__BPn_9rf7u_YKrVeW39d_w",
                 "width": 728,
                 "height": 512
               },
               "full": {
-                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/cf1EaswunJTGJpS4chclXg/-0V0S1EO4mTkh6YsKJ0y7SrDa4k7xy5NowedCuAmGlQoIGsXjrRp3Book-2m31rLx-rh0RwJi9pDflzOBVPxU4AUtrnbPZmqD0Sevuac59oty_NpkEypcfdNFXhR95Y8bu2jhNVvLM6pA9vKGtDEFg/m7qSfQvuiqNHmfUianJsWvnRVMWhoOgrVOWmqw4a2is",
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779746400000/dsFguZHbZM_rhSkC0e_Ztg/rkHfJYJ_ZOSg3k9bs3w0vvnTWFj9IrZG63RmFIBFFplfSqP6AyM6SUbTRLpBwo4UnWRRmJ-aGFK1o6esEMlMPqFUDiRn2DhPbGgRRuo7Q-SZPT0g-X2ZTA2V9yYtgvcsh1y0f7dStOyPOlbEau9mrg/BkxMc7MATw2Xv4fpB202ULMACr0NvJ6ln_WVpn_mUTc",
                 "width": 1495,
                 "height": 1052
               }
@@ -1064,23 +1146,23 @@
             "id": "attxyeesCLKrIRG6L",
             "width": 1537,
             "height": 1023,
-            "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/HWCDZEuFJutEDSIHqgbaKA/W0waZymVmyZTIUvZFZKAi4Ysl0fhl4H4dNe8iGnVqR_MDa4EYD25x0YXu0pjOyIxkU9rqYbdjXDMi0c83y01-imlUHToQ-uC-ATayTOuaO6OjyG_EYH1nlzcx-Lp6pufsQLKSfJILxheMDnh8RoZ7wX98HZC12B2ulNRfCt510Y/y1c8eflUpWEqZAU3EGGN_QPPq1mVPC4VQhv38IRIiMQ",
+            "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779746400000/sxJbsoxDNDjY98CLz6OKBA/jkjc5hCWvETSpnQrVzypftz9IctcnLzXvyr-pHqUX-i5u-T3N4G1AFadScEPENgIfLfbcA9OlIpHapsLGoP1PTh77Rai_iwS5uvyQBpAUHeuZePVC_KRm5nm__1VmC4AOWyrjilCz_OqyORsV6EixeJ9CISXq-UzCzSkLuSRxHs/a3Bq-iW4zmLRKj2G1Rp-Sklb8-XOw21hLzsSDNoOyB0",
             "filename": "01_Alzado.png",
             "size": 1999115,
             "type": "image/png",
             "thumbnails": {
               "small": {
-                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/txqGVQxjFt0A1obfsiKeag/O3y9KKuXmlClBSX-sAIPYaVIZW56y6C1b6TKWy5h0wbbtXaDlh7TNFSPVgfjxV3ZO1yKFOLzSR5Vaft19d-mORqb296XfEblUL8fecE0o109ViZqQHZMOrIIhUo9UyZ8JIMcPxUIUkkoKqbYG7_wBg/4T7DdnGhCQzWNmMXJopEA1rY2-zjDO03h8-NZJhNkZI",
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779746400000/tcn93BzWDukYo_7h1S2hhQ/3bg6M1vkFZh2ibg6xKoP6pOIyrm2H3kuyJAXKdMYkhFDU6b13r07shXbzBPFKug0GrEBr4P-Vy3H9xOAhzD3PowI-adNAqipi1KwQVoOAEwJFm2BDPoteiq_paWABoY9Fd0R6UYaLkW63ynCfplILg/oH_0X7794c5m1IMT7HWu0FZChbBVJU8ADdSsb7rQKSQ",
                 "width": 54,
                 "height": 36
               },
               "large": {
-                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/rWhqaDPLliIb9ZtRpf4tZQ/OI_Jf8sZAdGCbbHF1ef7QQ4qDmmwbKNZxbo4idmfM8XM8DBmgHMV7P6bvqb9OnRzQwT9Ase4t7z4mE-Iju5A2RsRcTXIzjHYji2xXZa-0T_n1qjK2ChTZN97Cs3ZfvFUICMjwdmEAj8Q65IWYU_BhA/-UQMLpGmpq9jp5fiZWpKNTDfr--EJNVdjDmERc_gjm0",
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779746400000/Rg9TGDqxlVyPIzgtq0jY9w/F4q_UYZMawr_5NifSmEa1PTaUwu1GzzXczOO60vQ6tE3jluxf8vNwGbjbAS4ag3yK3BnqbaGfbuwMPUa0KzDTSaWKJECu2ioc0OE52Gf1JGUChdrvfB6bF53EgddeG8s1xhjyQnldZIhK-r3ER370w/6cInS7P3jwJKxvPf-blAiNTOUxoq5u12xMJuwCfoeNk",
                 "width": 769,
                 "height": 512
               },
               "full": {
-                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/quPrTjd7Nl7q8LBPqqXQUA/Tw3JhtLr1E79-stkDqBvgYWUud4lEhQYecm_m5FlK7jj4Xglv2Gh1WTl7TKNQcXJ0IPw1AE1cHOHNW7ihky8jCS9a9IsDaXhqJ74s2TkLt_qknDFbprffA-wkN2bSlTik4zW5zTbCRneGGHn49stNg/GBUVCx1x9n7ZnjETrWI5DjkkkINstpU9uIVBQXOmDrM",
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779746400000/se3NUGaSvnbjxqjMfFXo9A/vbHdwmbODEpNNLCv_ZuOngyaWQiQ0WxWRpImyqixX7D99QRLj8u8TizL9tMo2ahGQOUkB1arycPdl2fq0VX8xJt8HCU31zZuNrbh5GapaqrA_6P38jkMrWPk_698ydf-AhpgmZ4UaKfzkf5uezxElw/saFu1g1jQLgIw7YqJK4N4wp3ocTTk-qMoYDHXkGNmW0",
                 "width": 1537,
                 "height": 1023
               }
@@ -1104,23 +1186,23 @@
             "id": "attp0CO8jpdnHchWV",
             "width": 1537,
             "height": 1023,
-            "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/rMJF0AdcdkSMv3-MI90bgQ/VuFUJNlNZXu_brZgrx_wv6nOlISRfk4LuKojv74n7J0jFCUgZh5yKzNs4U_j3GE983701mojOLgyRkBaMzV9I4Cm-4qI4v8n8MRyPdXwH7z88iBuQCtt4sWFooRKVrcOEDTazpH3SPeI4X3ZZMissQwLrKOzll-Ia1oz-8NjxFo/aQm2UPL5GzLEOZmBGslZiy5iZnQ5UnjZ7RrddJxSa4k",
+            "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779746400000/ue0hoRfM7RNqCQX2-nrFhw/jdAsmkEykQ4R81aN3WnO8znrQTg4qobsnWM0nHkOfNF9hnArbYqhTMCq5PwpZy2dbBxfb48e8iOK0favUFWq8CdSyE1XP0RRxuK1FSO6NmuHTKUYz7p2_A3k4qneOKSTgjLPaOKVwVbyxANEDVm-vwhp7BxAz19aG2z9O1AkiUU/4zVSE_DCRuOaIYocxuBLyFIcJkzUUx7b2yYw6FfwrN4",
             "filename": "01_Alzado.png",
             "size": 1999115,
             "type": "image/png",
             "thumbnails": {
               "small": {
-                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/N9Rc4wZ8zabaABvaK7PmvQ/2QkkSPopmBlEytDDCNPlrOvh-2TKNm2qLKai7C_bt6EfOMETLaEsNvlKFvaTJjtVWhKDtqdMjd2gPInm-6gPH5MHlqY3Ye8ynhIH_B_OSNmbUjo0ysL6k7Gb5d9losZWpAfmbYkk8McYNWShvAavPg/QV7QLWDnN0ICvXEermky737HQZNAA1CdbCaahq7QOiI",
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779746400000/SXzSzGK60dzUyHvnlPxvlQ/XrN2qk1PJZqeXIS-HW2fv45jb6JOoCuiAoTy5DjqKhtN6jlIXXy2_9lwk4Uw566vfC3m4u2w0Gg_ocONLCNeJSVoE2cFwFrUJGulP1c57vL5PoayNHctvk4rsIIapYJT0zPqcMnz9saaq2U_5_fPyQ/rUJPGQa12qaZHJx6nPdp-SROBnAkYafrjBHSWot80ug",
                 "width": 54,
                 "height": 36
               },
               "large": {
-                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/cIiygE-9N2iNhh4eOf69LQ/zWtBdXj4c89eHBqDlobLkQ-J5zBpbNNcCCFE-0aTuEzjtQRpn7Or9JS1J1kpDkLv1SGSmRJ9MQhcVttCMpAXQuh__qgfbsHCmxDwcc3YzZjdO46OjiVHHQaLiZf9RgVDZFkfQObtuKsxXIdZm9MAGA/9sdGTS_LXLIKZHgWCFytS18720ZjJk_pIdEE4gMp9tk",
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779746400000/1SZ74IdhAClVNdhRAFxp8Q/CreZbiORAhICyfo-FwrFZRdfW48J0Bc7lnmWI7NJ_ttnvToycx8GAX4Q9cLu5XaO-aFiwaSg942P6nKrz60YoEYh-_3De7M0y4lPnF-orpCOXdFgEflcnWx7OCatK0eEq_2Rjc8mP2L6ebNbCjJsZw/2F_IG-F45d3EvqiG2cPD4O_0pu9upYMEkPl-9dRFvI8",
                 "width": 769,
                 "height": 512
               },
               "full": {
-                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/5Bl-h8kwz0iGKJZimSfjIQ/L3gIlY7quv4pcZsxOriDumQwny9h71D9mMIcpujpnpdjBkss08eXVlipVy9OtAWu6TMcMNyk2gQkgd6yg6XOkNxyglC-5Cb752sMhlqAKrW2pASpn0F8Hw4WNNjhYCQM-H66vRfDek1U-zGJtK5EiA/ZBkpDVPvzWzq_iOd7TjCyXkNeRfHg6fu4XAlcS7HzPc",
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779746400000/FYGSFsM3W0NN5-e-A-57MA/t4VTvfFNlSyRnm3ZuIV_2YwajH7w9gBPhUZsqccmFAU6--X2ypFQAyZTHVoMsX1LaF4jTplqLq6wvCAqg0JI7smZQL0sdhTBpdLKmVwVRIkDPDf7_gsrP6WTFkBfMqieE5pC5d0fL8lUOA2XFB43uw/ADqVtFofKMg_SfYYVZO2XnKua9SEh6CePv6NZh3Y_Hk",
                 "width": 1537,
                 "height": 1023
               }
@@ -1143,23 +1225,23 @@
             "id": "attaEKtgomEd7qLPj",
             "width": 1495,
             "height": 1052,
-            "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/p1bARV4a5Oh8ZdN6jbIPXw/SIqq0StQ6ppqLXEqGmsMfMsTZS_y9aW4LNUFm5Dm4Ipp4LeiNeAC3LZwKvsC7Ld5RWo2OVLJEWPjSF3KWI5zgh8pV9EcMzumNLqcBv8QRBt2s6n_HVgUwNUqHyjPeBeoeE2ucdW6oVlIZuQPubRyvasagh1IZ-W6FCT9ItTl1eo/Fc363tPLCN1J4nqhuRW8iL5HSj9_foGOfTHe6zzU8wU",
+            "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779746400000/jdttrRwWJYu9wYek5bSU-w/msgAW0P2xX4oTqUM6wAFKA0Nb0u3Ri6iaRliguqh7NOuBxa7Y7QKkWUOOpMJF4rUTImykOSVNey806faNYfhS-3llwGa06jcJzIotz7W1bOh0A1lo-sxTYYfvUnIl6GdXR_fCCR4tVCDYL6siE13sD6Vkjb_p_PrBRfF46-HnVk/ia5dzqA3pKvU39jUPu8WzHNHJPczV9MuQE3ZSX8jhnM",
             "filename": "Render cálido.png",
             "size": 2138526,
             "type": "image/png",
             "thumbnails": {
               "small": {
-                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/R_4qi277zbLSTqbaqSElSA/dFl32Z05EjdimDDzYX_7SymtPmhFoxHET4wliv_qdSti5gb8nXH8qOksvWRsWQ8YIQPoBJ9IrRhPCGGoUWNZojwHJcLSWS_kfjJIM_aXX7IrHboWauCVcZYw55Y5IZo3M8_Z3L5PBakT4kDaBsd7zA/bqr5UIgD7UbR1VpZJGECx1J2UILfbfFNbCqsG-nxYeE",
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779746400000/andl9gxskIc29WJrCZXDbA/ALoRSw2njQCRtbHr-hZ0pTyDELPc0m788gX6vNdxg81W_x5jJRXKueSAmUbOMFl30HH_08_fdqaQcUYj59dvIkKQnab_VyVn1SdemUnFUaYKIseYekLvKaLF5cMQjUmc6eOo0jipK4ydaXJCp5ZJwQ/INz_LBBCCmQ1cOjP0D201JHZTLyNAs5XA1TSav5CMsQ",
                 "width": 51,
                 "height": 36
               },
               "large": {
-                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/KpCFcxXaEupkVvYmJN0emQ/WH81AJMtMEknT3Iif6W6KLqrh3xsppOOi_lrd1rFPdmjpu0RiV738c09thZzlx4IJF3ccTzKLgJZ6EiIFm-VUqmepC9q-kw_CkfY3hdZV2wG0nK2AOy1wbLWYxwNwEox02SRu1sSK90f_k100xRBew/cbsoqz_yVpa51q4jT4Xy_ydliAX1Mg5OXvXfqTKR1d0",
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779746400000/-yxtWefU7NE2vN2xAJKIZA/TmTJQ6VkWj0oz305o2U1--UlZIoJRN1_UWnDrjuxA1uB-IBdI2P2WNvyLhr2lY9jdiKjLBFHL9nTfPq9bTZ5ohx2H2ji5RpVpbp33wgcKjPwP9As0rvT91KUnQdy49W9UU41K-AMdtBOMd-IR7Ryvw/vLjvhsza2CXWqjsvVRjUoLGyjdodid10DILr3Soxvmg",
                 "width": 728,
                 "height": 512
               },
               "full": {
-                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/EoLRG7MFg4HGfGD16Uov8Q/kg4CAVi0z8VxO0lsHb87Ul3cqCFmEZq6IDBnUcSMbzpTkrB9-G-ITNk2GKEuNXM7Xctuj5o6Ikgep6f1swruz5tzNRx5HZPv7YNTkHxd5jGDf66xR3idp-bHDbbn6flJ7enpTp_dnBOZVg8gWz57wg/J6fWzsrwqQN5CCuRNYcv8OQNI7HqaIHDhSFdyF8QUs0",
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779746400000/ZQ-f_BEVZAsVf1UpY8K5eQ/-fIQuyxka3qlevzC5uPf-cXgxajRIe-K3ZUKmd7rbb38admnFjMCJ0wLGiPb0qXwL8HgkICcH08cr81DJ-mYHMHCYIKo-uOkn2Gk0grry0FxK50wGgVBF36R-BqIkczVHWJKBoyMqRJ7_yyjI20CCA/BWsdEvK6O8YBuhlKZKfHb_xEtbz662q-0Av9Gk1swvo",
                 "width": 1495,
                 "height": 1052
               }
@@ -1173,37 +1255,37 @@
     {
       "id": "rec2d5EtJV4L2lj6P",
       "fields": {
-        "Nombre": "Gimnasio",
+        "Nombre": "Private Pool",
         "Activo": true,
-        "Orden": 2,
-        "Icono": "dumbbell"
+        "Orden": 1,
+        "Icono": "waves"
       }
     },
     {
       "id": "recFF99zMm4em2Y3E",
       "fields": {
-        "Nombre": "Garajes y Trasteros",
+        "Nombre": "Sunken Lounge",
         "Activo": true,
-        "Orden": 4,
-        "Icono": "car"
+        "Orden": 2,
+        "Icono": "sofa"
       }
     },
     {
       "id": "recXWEh4nwRg5ecgk",
       "fields": {
-        "Nombre": "Sala Polivalente",
+        "Nombre": "Fully Furnished",
         "Activo": true,
         "Orden": 3,
-        "Icono": "building"
+        "Icono": "check"
       }
     },
     {
       "id": "reclcEbPCmFqvFWC8",
       "fields": {
-        "Nombre": "Piscina",
+        "Nombre": "Private Parking",
         "Activo": true,
-        "Orden": 1,
-        "Icono": "sun"
+        "Orden": 4,
+        "Icono": "car"
       }
     }
   ],
@@ -1212,8 +1294,8 @@
       "id": "rec7ZpBPqTcZGYuW2",
       "fields": {
         "Activo": true,
-        "Nombre": "Piscina Comunitaria",
-        "Descripción": "Disfruta de una zona de baño exclusiva, ideal para refrescarse y relajarse bajo el clima soleado de Valencia, todo dentro del recinto.",
+        "Nombre": "Private Swimming Pool",
+        "Descripción": "Each villa comes with a stunning private pool with transparent aquarium glass wall options.",
         "Orden": 1
       }
     },
@@ -1221,8 +1303,8 @@
       "id": "recdSg9nuQYCbY8vP",
       "fields": {
         "Activo": true,
-        "Nombre": "Gimnasio",
-        "Descripción": "Zonas deportivas equipadas para mantener un estilo de vida activo y saludable sin tener que salir del edificio.",
+        "Nombre": "Sunken Lounge",
+        "Descripción": "An architecturally sunken lounge area inside or next to the pool, creating a luxury resort feel.",
         "Orden": 2
       }
     },
@@ -1230,8 +1312,8 @@
       "id": "reck9rb1gi1kSL2re",
       "fields": {
         "Activo": true,
-        "Nombre": "Trasteros y Garajes",
-        "Descripción": "25 plazas de aparcamiento y trasteros privados, ofreciendo la máxima comodidad y seguridad en tu día a día.",
+        "Nombre": "Private Parking",
+        "Descripción": "Secure designated parking spaces for every single villa within the secure development gates.",
         "Orden": 4
       }
     },
@@ -1239,8 +1321,8 @@
       "id": "recxiGDq5Fq2zCV2B",
       "fields": {
         "Activo": true,
-        "Nombre": "Sala Polivalente",
-        "Descripción": "Un espacio flexible y acogedor pensado para el ocio, reuniones de la comunidad, y celebraciones, potenciando la vida compartida.",
+        "Nombre": "Aquarium Pool Window",
+        "Descripción": "Stunning transparent window detailing looking into the swimming pool from the sunken lounge.",
         "Orden": 3
       }
     }
@@ -1251,7 +1333,7 @@
       "fields": {
         "ID Sección": "contacto",
         "Activo": true,
-        "Etiqueta": "CONTACTO",
+        "Etiqueta": "CONTACT",
         "Orden": 5
       }
     },
@@ -1260,8 +1342,8 @@
       "fields": {
         "ID Sección": "nosotros",
         "Activo": true,
-        "Etiqueta": "MONCADA",
-        "Orden": 2
+        "Etiqueta": "BALI",
+        "Orden": 3
       }
     },
     {
@@ -1269,8 +1351,8 @@
       "fields": {
         "ID Sección": "proyecto",
         "Activo": true,
-        "Etiqueta": "PROYECTO",
-        "Orden": 3
+        "Etiqueta": "THE PROJECT",
+        "Orden": 2
       }
     },
     {
@@ -1278,16 +1360,16 @@
       "fields": {
         "ID Sección": "inicio",
         "Activo": true,
-        "Etiqueta": "INICIO",
+        "Etiqueta": "HOME",
         "Orden": 1
       }
     },
     {
       "id": "recx3wyedpuUxp9pP",
       "fields": {
-        "ID Sección": "promocion",
+        "ID Sección": "tipologias",
         "Activo": true,
-        "Etiqueta": "PROMOCIÓN",
+        "Etiqueta": "THE VILLAS",
         "Orden": 4
       }
     }
