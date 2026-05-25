@@ -8,6 +8,7 @@ export default function App() {
   return (
     <Routes>
       <Route path="/" element={<Home />} />
+      <Route path="/villa/:id" element={<VillaLanding />} />
       <Route path="/villa" element={<VillaLanding />} />
       <Route path="/contact" element={<ContactPage />} />
     </Routes>

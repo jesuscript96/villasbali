@@ -1,0 +1,1317 @@
+{
+  "TIPOLOGÍAS": [
+    {
+      "id": "rec45Hrn3Q2bKFzEW",
+      "fields": {
+        "UNIDADES": [
+          "rec3yazb36bJc0kSJ",
+          "recSrLEQl98UsA3MR",
+          "recMscMN82RcrYQFQ",
+          "rec2U3SHd62A5HxiW",
+          "recrqsMKavzAumtg1",
+          "recNPW4fohQ7gLqW8",
+          "recPy9wMoALOJgLTX",
+          "rec12z5KBM7M8jOxt",
+          "rec4QIR8Rq8JtZQDU",
+          "recd24LW9boNppvXf"
+        ],
+        "Nombre": "2 Dormitorios",
+        "Uds. Totales": 10,
+        "Zonas Comunes": "Piscina, gimnasio y sala polivalente.",
+        "Id": 7,
+        "Rango Tamaño": "79-105 m2"
+      }
+    },
+    {
+      "id": "rec4lNhyXOPvYxJY4",
+      "fields": {
+        "UNIDADES": [
+          "recutFjieElLIPn8n",
+          "recwg6g1GVs2nVM8x",
+          "recPynQfMD681uJpf",
+          "recqoZPLquFlU0mcI"
+        ],
+        "Nombre": "3 Dormitorios",
+        "Uds. Totales": 4,
+        "Zonas Comunes": "Piscina, gimnasio y sala polivalente.",
+        "Id": 8,
+        "Rango Tamaño": "104-115 m2"
+      }
+    },
+    {
+      "id": "reco6Yw0pITtTxfCR",
+      "fields": {
+        "UNIDADES": [
+          "recqoZPLquFlU0mcI",
+          "recaVsFLvTL7WmF4l",
+          "recz84n8Tv7jYDwdH",
+          "recUcp5Mj96gpkerj",
+          "recd24LW9boNppvXf"
+        ],
+        "Nombre": "Aticos",
+        "Uds. Totales": 5,
+        "Zonas Comunes": "Piscina, gimnasio y sala polivalente.",
+        "Id": 9,
+        "Rango Tamaño": "47-104 m2"
+      }
+    },
+    {
+      "id": "recrL5Cq2vezLMmms",
+      "fields": {
+        "UNIDADES": [
+          "recOIeybkB2lEOxaa",
+          "recaVsFLvTL7WmF4l"
+        ],
+        "Nombre": "Estudio",
+        "Uds. Totales": 2,
+        "Zonas Comunes": "Piscina, gimnasio y sala polivalente.",
+        "Id": 5,
+        "Rango Tamaño": "47-50 m2"
+      }
+    },
+    {
+      "id": "recvFyCoZ8iwAwp6r",
+      "fields": {
+        "UNIDADES": [
+          "recGAp9EnQSGJw9p0",
+          "recajzmPADbP525Fw",
+          "recA7iyr1RQiuwEG4",
+          "recptBUn9QuxGENRT",
+          "recSrAv8cofZ9mHe7",
+          "recEBIsBBsv9PF63N",
+          "rectUC5JxlZQiZYGR",
+          "rec27r2d1UFynfhax",
+          "recz84n8Tv7jYDwdH",
+          "recUcp5Mj96gpkerj"
+        ],
+        "Nombre": "1 Dormitorio",
+        "Uds. Totales": 10,
+        "Zonas Comunes": "Piscina, gimnasio y sala polivalente.",
+        "Id": 6,
+        "Rango Tamaño": "50-65 m2"
+      }
+    }
+  ],
+  "UNIDADES": [
+    {
+      "id": "rec12z5KBM7M8jOxt",
+      "fields": {
+        "Planta": "P3",
+        "Tipología": [
+          "rec45Hrn3Q2bKFzEW"
+        ],
+        "Estado": "Disponible",
+        "Precio de Venta (PVP)": 276000,
+        "Habitaciones": 2,
+        "m² Construidos": 80,
+        "m² Terraza": 4,
+        "Referencia": "VIV. 20"
+      }
+    },
+    {
+      "id": "rec27r2d1UFynfhax",
+      "fields": {
+        "Planta": "P3",
+        "Tipología": [
+          "recvFyCoZ8iwAwp6r"
+        ],
+        "Estado": "Reservado",
+        "Precio de Venta (PVP)": 228000,
+        "Habitaciones": 1,
+        "m² Construidos": 65,
+        "m² Terraza": 5,
+        "Referencia": "VIV. 19"
+      }
+    },
+    {
+      "id": "rec2U3SHd62A5HxiW",
+      "fields": {
+        "Planta": "P2",
+        "Tipología": [
+          "rec45Hrn3Q2bKFzEW"
+        ],
+        "Estado": "Reservado",
+        "Precio de Venta (PVP)": 270000,
+        "Habitaciones": 2,
+        "m² Construidos": 79,
+        "m² Terraza": 4,
+        "Referencia": "VIV. 13"
+      }
+    },
+    {
+      "id": "rec3yazb36bJc0kSJ",
+      "fields": {
+        "Planta": "P1",
+        "Tipología": [
+          "rec45Hrn3Q2bKFzEW"
+        ],
+        "Estado": "Reservado",
+        "Precio de Venta (PVP)": 258000,
+        "Habitaciones": 2,
+        "m² Construidos": 79,
+        "m² Terraza": 4,
+        "Referencia": "VIV. 8"
+      }
+    },
+    {
+      "id": "rec4QIR8Rq8JtZQDU",
+      "fields": {
+        "Planta": "P3",
+        "Tipología": [
+          "rec45Hrn3Q2bKFzEW"
+        ],
+        "Estado": "Reservado",
+        "Precio de Venta (PVP)": 318000,
+        "Habitaciones": 2,
+        "m² Construidos": 105,
+        "m² Terraza": 10,
+        "Referencia": "VIV. 21"
+      }
+    },
+    {
+      "id": "recA7iyr1RQiuwEG4",
+      "fields": {
+        "Planta": "PB",
+        "Tipología": [
+          "recvFyCoZ8iwAwp6r"
+        ],
+        "Estado": "Reservado",
+        "Precio de Venta (PVP)": 206000,
+        "Habitaciones": 1,
+        "m² Construidos": 59,
+        "m² Terraza": 8,
+        "Referencia": "VIV. 3"
+      }
+    },
+    {
+      "id": "recEBIsBBsv9PF63N",
+      "fields": {
+        "Planta": "P1",
+        "Tipología": [
+          "recvFyCoZ8iwAwp6r"
+        ],
+        "Estado": "Reservado",
+        "Precio de Venta (PVP)": 223000,
+        "Habitaciones": 1,
+        "m² Construidos": 65,
+        "m² Terraza": 5,
+        "Referencia": "VIV. 9"
+      }
+    },
+    {
+      "id": "recGAp9EnQSGJw9p0",
+      "fields": {
+        "Planta": "PB",
+        "Tipología": [
+          "recvFyCoZ8iwAwp6r"
+        ],
+        "Estado": "Disponible",
+        "Precio de Venta (PVP)": 216000,
+        "Habitaciones": 1,
+        "m² Construidos": 63,
+        "m² Terraza": 9,
+        "Documentación": [
+          {
+            "id": "att7TxRN1CSlLOsbH",
+            "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/nUV6ygnZP2qVhmyfm9UEeQ/dLbMhqK0k37cjobOie8v7kxqCguXjVoiETuVl56lIdp2kLqDgVmNbsD7_1mU0--u_ck4ZAfp9aDlA-vVy96zx-fdkoprvT_jUCdJqKGnecg7K5zR7oR4RA14AQf0CPnTfAFv1IQNQV1sGfxOC1owO-8mXhPCapNEgXU_9XY6UJI/XyXasLFb8AV5SHZGu8ewuOdIvUGYCz0c0LEvQpCdCz8",
+            "filename": "Planos comercialización.pdf",
+            "size": 5749546,
+            "type": "application/pdf",
+            "thumbnails": {
+              "small": {
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/vp9s5kuHtALoIkXJiQBM3w/WLiV5J1IL3tXkhXYVImjP2ehjJPooY1B6DbS4s0KqstacnPNk2P--fLKdSjYq-nu4Il7bMa5KISvPWUibJlZ_uXkuLSluAbqZISUh_MqF_Ut449a8VJKCAcP9PaYQTQVt_fwBpitRkwjgNRS3GxH4A/GuEleaV5__nAQ-XGRcw7T-ZihkOEZlP2wAO7fsjb-Yk",
+                "width": 25,
+                "height": 35
+              },
+              "large": {
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/RJsExXhncblQVJduhasX5w/nutEiUvdPbhVFsa6fTjq-K7TVdxouzxKYVnHWPgsSH4ItQMI5rBJfsKK0-WLgwnvZZgNK_4bC8XWEjVKGYM2ph00sh6BMofwAZw6mV4-UcRg2l5HI_8EX2RLQZwgvgzAuxCokME_AepdvhVBFCxsfw/lrFg9uEpUvwE6YhZ0bOxy2qv-7SnbrJujclkLovcoGM",
+                "width": 512,
+                "height": 725
+              }
+            }
+          }
+        ],
+        "Referencia": "VIV. 1 "
+      }
+    },
+    {
+      "id": "recMscMN82RcrYQFQ",
+      "fields": {
+        "Planta": "P1",
+        "Tipología": [
+          "rec45Hrn3Q2bKFzEW"
+        ],
+        "Estado": "Reservado",
+        "Precio de Venta (PVP)": 300000,
+        "Habitaciones": 2,
+        "Reservado": true,
+        "m² Construidos": 105,
+        "m² Terraza": 35,
+        "Referencia": "VIV. 11"
+      }
+    },
+    {
+      "id": "recNPW4fohQ7gLqW8",
+      "fields": {
+        "Planta": "P2",
+        "Tipología": [
+          "rec45Hrn3Q2bKFzEW"
+        ],
+        "Estado": "Disponible",
+        "Precio de Venta (PVP)": 318000,
+        "Habitaciones": 2,
+        "m² Construidos": 105,
+        "m² Terraza": 10,
+        "Referencia": "VIV. 16"
+      }
+    },
+    {
+      "id": "recOIeybkB2lEOxaa",
+      "fields": {
+        "Planta": "PB",
+        "Tipología": [
+          "recrL5Cq2vezLMmms"
+        ],
+        "Estado": "Reservado",
+        "Precio de Venta (PVP)": 177000,
+        "Habitaciones": 1,
+        "m² Construidos": 50,
+        "m² Terraza": 4,
+        "Referencia": "VIV. 4"
+      }
+    },
+    {
+      "id": "recPy9wMoALOJgLTX",
+      "fields": {
+        "Planta": "P3",
+        "Tipología": [
+          "rec45Hrn3Q2bKFzEW"
+        ],
+        "Estado": "Reservado",
+        "Precio de Venta (PVP)": 288000,
+        "Habitaciones": 2,
+        "m² Construidos": 79,
+        "m² Terraza": 4,
+        "Referencia": "VIV. 18"
+      }
+    },
+    {
+      "id": "recPynQfMD681uJpf",
+      "fields": {
+        "Planta": "P3",
+        "Tipología": [
+          "rec4lNhyXOPvYxJY4"
+        ],
+        "Estado": "Reservado",
+        "Precio de Venta (PVP)": 387000,
+        "Habitaciones": 3,
+        "m² Construidos": 115,
+        "m² Terraza": 7,
+        "Referencia": "VIV. 17"
+      }
+    },
+    {
+      "id": "recSrAv8cofZ9mHe7",
+      "fields": {
+        "Planta": "PB",
+        "Tipología": [
+          "recvFyCoZ8iwAwp6r"
+        ],
+        "Estado": "Reservado",
+        "Precio de Venta (PVP)": 219000,
+        "Habitaciones": 1,
+        "m² Construidos": 64,
+        "m² Terraza": 8,
+        "Referencia": "VIV. 6"
+      }
+    },
+    {
+      "id": "recSrLEQl98UsA3MR",
+      "fields": {
+        "Planta": "P1",
+        "Tipología": [
+          "rec45Hrn3Q2bKFzEW"
+        ],
+        "Estado": "Disponible",
+        "Precio de Venta (PVP)": 260000,
+        "Habitaciones": 2,
+        "m² Construidos": 80,
+        "m² Terraza": 4,
+        "Referencia": "VIV. 10"
+      }
+    },
+    {
+      "id": "recUcp5Mj96gpkerj",
+      "fields": {
+        "Planta": "Ático",
+        "Tipología": [
+          "recvFyCoZ8iwAwp6r",
+          "reco6Yw0pITtTxfCR"
+        ],
+        "Estado": "Reservado",
+        "Precio de Venta (PVP)": 242000,
+        "Habitaciones": 1,
+        "m² Construidos": 48,
+        "m² Terraza": 9,
+        "Referencia": "VIV. 25"
+      }
+    },
+    {
+      "id": "recaVsFLvTL7WmF4l",
+      "fields": {
+        "Planta": "Ático",
+        "Tipología": [
+          "recrL5Cq2vezLMmms",
+          "reco6Yw0pITtTxfCR"
+        ],
+        "Estado": "Disponible",
+        "Precio de Venta (PVP)": 220000,
+        "Habitaciones": 1,
+        "m² Construidos": 47,
+        "m² Terraza": 8,
+        "Referencia": "VIV. 23"
+      }
+    },
+    {
+      "id": "recajzmPADbP525Fw",
+      "fields": {
+        "Planta": "PB",
+        "Tipología": [
+          "recvFyCoZ8iwAwp6r"
+        ],
+        "Estado": "Disponible",
+        "Precio de Venta (PVP)": 206000,
+        "Habitaciones": 1,
+        "m² Construidos": 59,
+        "m² Terraza": 8,
+        "Referencia": "VIV. 2"
+      }
+    },
+    {
+      "id": "recd24LW9boNppvXf",
+      "fields": {
+        "Planta": "Ático",
+        "Tipología": [
+          "rec45Hrn3Q2bKFzEW",
+          "reco6Yw0pITtTxfCR"
+        ],
+        "Estado": "Reservado",
+        "Precio de Venta (PVP)": 365000,
+        "Habitaciones": 2,
+        "m² Construidos": 91,
+        "m² Terraza": 20,
+        "Referencia": "VIV. 26"
+      }
+    },
+    {
+      "id": "recptBUn9QuxGENRT",
+      "fields": {
+        "Planta": "PB",
+        "Tipología": [
+          "recvFyCoZ8iwAwp6r"
+        ],
+        "Estado": "Reservado",
+        "Precio de Venta (PVP)": 198000,
+        "Habitaciones": 1,
+        "m² Construidos": 56,
+        "m² Terraza": 8,
+        "Referencia": "VIV. 5"
+      }
+    },
+    {
+      "id": "recqoZPLquFlU0mcI",
+      "fields": {
+        "Planta": "Ático",
+        "Tipología": [
+          "rec4lNhyXOPvYxJY4",
+          "reco6Yw0pITtTxfCR"
+        ],
+        "Estado": "Disponible",
+        "Precio de Venta (PVP)": 394000,
+        "Habitaciones": 3,
+        "m² Construidos": 104,
+        "m² Terraza": 17,
+        "Referencia": "VIV. 22"
+      }
+    },
+    {
+      "id": "recrqsMKavzAumtg1",
+      "fields": {
+        "Planta": "P2",
+        "Tipología": [
+          "rec45Hrn3Q2bKFzEW"
+        ],
+        "Estado": "Reservado",
+        "Precio de Venta (PVP)": 272000,
+        "Habitaciones": 2,
+        "m² Construidos": 80,
+        "m² Terraza": 4,
+        "Referencia": "VIV. 15"
+      }
+    },
+    {
+      "id": "rectUC5JxlZQiZYGR",
+      "fields": {
+        "Planta": "P2",
+        "Tipología": [
+          "recvFyCoZ8iwAwp6r"
+        ],
+        "Estado": "Disponible",
+        "Precio de Venta (PVP)": 231000,
+        "Habitaciones": 1,
+        "m² Construidos": 65,
+        "m² Terraza": 5,
+        "Referencia": "VIV. 14"
+      }
+    },
+    {
+      "id": "recutFjieElLIPn8n",
+      "fields": {
+        "Planta": "P1",
+        "Tipología": [
+          "rec4lNhyXOPvYxJY4"
+        ],
+        "Estado": "Reservado",
+        "Precio de Venta (PVP)": 336000,
+        "Habitaciones": 3,
+        "m² Construidos": 115,
+        "m² Terraza": 7,
+        "Referencia": "VIV. 7"
+      }
+    },
+    {
+      "id": "recwg6g1GVs2nVM8x",
+      "fields": {
+        "Planta": "P2",
+        "Tipología": [
+          "rec4lNhyXOPvYxJY4"
+        ],
+        "Estado": "Disponible",
+        "Precio de Venta (PVP)": 342000,
+        "Habitaciones": 3,
+        "m² Construidos": 115,
+        "m² Terraza": 7,
+        "Referencia": "VIV. 12"
+      }
+    },
+    {
+      "id": "recz84n8Tv7jYDwdH",
+      "fields": {
+        "Planta": "Ático",
+        "Tipología": [
+          "recvFyCoZ8iwAwp6r",
+          "reco6Yw0pITtTxfCR"
+        ],
+        "Estado": "Reservado",
+        "Precio de Venta (PVP)": 252000,
+        "Habitaciones": 1,
+        "m² Construidos": 54,
+        "m² Terraza": 11,
+        "Referencia": "VIV. 24"
+      }
+    }
+  ],
+  "ANEXOS": [
+    {
+      "id": "rec05Axo2HpEHpxWf",
+      "fields": {
+        "ID Anexo": 1,
+        "Tipo": "Trastero"
+      }
+    }
+  ],
+  "CONFIGURACIÓN": [
+    {
+      "id": "recMIHqS7etuURIyN",
+      "fields": {
+        "Ciudad Promoción": "Moncada, Valencia",
+        "Horario L-V": "10:00h - 14:00h | 16:30h - 20:00h",
+        "Tagline Hero": "Vanguardia y Diseño en el eje norte de Valencia",
+        "CP Oficina": "46015",
+        "Subtítulo Hero": "26 Viviendas de 1, 2, 3 dormitorios y Áticos",
+        "geolocalizacion": "39°32'35.5\"N 0°23'57.5\"W",
+        "Crédito Footer": "by NARA Capital & GOOR.STUDIO",
+        "Horario Domingo": "Cerrado",
+        "Precio Desde": "185.000€",
+        "Horario Sábado": "10:00h - 14:00h",
+        "Teléfono": "+34 900 123 456",
+        "URL_maps": "https://maps.app.goo.gl/uet3nmXbis68w5GY6",
+        "Localización": "9 C. Callizo de Masarrochos Moncada, Comunidad Valenciana",
+        "Estado Comercialización": "EN COMERCIALIZACIÓN",
+        "Descripción Hero": "A un paso del CEU y a 20 minutos de Valencia",
+        "Ciudad Oficina": "Valencia",
+        "Copyright": "NARA Capital. Todos los derechos reservados.",
+        "Dirección Oficina": "Avenida de las Cortes Valencianas 58",
+        "CP Promoción": "46113",
+        "Dirección Promoción": "9 C. Callizo de Masarrochos Moncada, Comunidad Valenciana",
+        "Nombre Promoción": "NARA Moncada",
+        "Nombre Marca": "NARA MONCADA"
+      }
+    }
+  ],
+  "SECCIONES": [
+    {
+      "id": "rec1EmaH4wnschvlL",
+      "fields": {
+        "Clave": "proyecto",
+        "Párrafo 3": "El residencial comparte un diseño arquitectónico exclusivo, garantizando luz natural en los ~2,160 m² de superficie construida.",
+        "IMAGENES": [
+          "recTDyQXOq3sQibk0"
+        ],
+        "Párrafo 2": "Ubicado a 20 minutos de Valencia y a 12 minutos a pie del Metro, el edificio cuenta con 25 viviendas de 1, 2 dormitorios y Áticos junto a 25 trasteros y garajes.",
+        "Párrafo 1": "NARA Moncada es un proyecto residencial de obra nueva donde la sostenibilidad y la vanguardia se unen con las mejores calidades para ofrecer una nueva forma de vivir y una rentabilidad inmejorable.",
+        "Activo": true,
+        "Título": "Diseño y Exclusividad"
+      }
+    },
+    {
+      "id": "recFff5bWxSz0Te81",
+      "fields": {
+        "Clave": "nosotros",
+        "IMAGENES": [
+          "reck8vcifuJfEKVed"
+        ],
+        "Párrafo 2": "Con un crecimiento constante del mercado, NARA Moncada no solo ofrece un hogar excepcional de vanguardia y diseño, sino que también representa una inversión sólida con rentabilidad sostenida.",
+        "Párrafo 1": "En NARA Capital, ofrecemos esta oportunidad en una ubicación privilegiada. Moncada es una zona de alta demanda estratégica por su cercanía con la Universidad CEU Cardenal Herrera.",
+        "Activo": true,
+        "Título": "J",
+        "Etiqueta Superior": "La zona"
+      }
+    },
+    {
+      "id": "recIILRf4lXWWTrHu",
+      "fields": {
+        "Clave": "amenidades",
+        "IMAGENES": [
+          "recOuGXwPwwp7LMbv"
+        ],
+        "Párrafo 1": "NARA Moncada es mucho más que un conjunto de viviendas, es un espacio pensado para elevar el desarrollo personal y la calidad de vida en comunidad. Este residencial incluye servicios y zonas comunes premium que invitan a convivir, relacionarse y relajarse.",
+        "Activo": true,
+        "Título": "Un lugar donde crecer, conectar y vivir experiencias"
+      }
+    },
+    {
+      "id": "recMXU1YXDaJR9eNm",
+      "fields": {
+        "Clave": "propiedad",
+        "Párrafo 1": "Déjanos tus datos y nos pondremos en contacto contigo lo antes posible.",
+        "Subtítulo": "¿Estás interesado?",
+        "Activo": true,
+        "Título": "Tipologías de viviendas",
+        "Etiqueta Superior": "Ubicación de la promoción"
+      }
+    },
+    {
+      "id": "recQMqpydrlNLg10Q",
+      "fields": {
+        "Clave": "galeria",
+        "IMAGENES": [
+          "recdmdQs8d0BlP0os",
+          "recicH75BXCKx338C",
+          "recTIU43rKEKBH4VD",
+          "recbn4pgMDS9EhMf7",
+          "recaIJZ9QeCv56IMC",
+          "rec1USvoiG989JGwj",
+          "recJJrZyZZm4sGqEt",
+          "rec2Dsx2Iw8YESFk9"
+        ],
+        "Activo": true,
+        "Título": "Galería de imágenes"
+      }
+    },
+    {
+      "id": "recfPVrvjlly0VYN5",
+      "fields": {
+        "Clave": "hero",
+        "IMAGENES": [
+          "reckYDgjT9nPKcBlK"
+        ],
+        "Activo": true,
+        "Título": "xx",
+        "Etiqueta Superior": "Promoción"
+      }
+    },
+    {
+      "id": "recs1HJsyjoKLkLUV",
+      "fields": {
+        "Clave": "eero"
+      }
+    },
+    {
+      "id": "recxViLtHO9ENLbwf",
+      "fields": {
+        "Clave": "detalles",
+        "IMAGENES": [
+          "recNfzj9jqyZpxpZ2"
+        ],
+        "Activo": true,
+        "Título": "Espacios comunes Planta Baja"
+      }
+    }
+  ],
+  "IMAGENES": [
+    {
+      "id": "rec1USvoiG989JGwj",
+      "fields": {
+        "Activo": true,
+        "Sección": [
+          "recQMqpydrlNLg10Q"
+        ],
+        "Nombre": "Galería 6 – Gimnasio",
+        "Texto Alt": "Sala de gimnasio",
+        "Imagen": [
+          {
+            "id": "att3bBB2fyF27CZnd",
+            "width": 1552,
+            "height": 1013,
+            "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/iuFPTwarAkj0-D73vq-kZw/w2R__Y_bYuwf6cWLzSSAnVb-42Tu2O576Xa_ugrw0xR_eWdOsR5vqnEnFduS-XyuQ4qOtHzfBnnisSMkEKcyMfhKQy-cV-Z1hFNgcuiEFzroqXCGdW0IqLRO8aVY7-7ngadPuMUvu2JCXddqNb5nuVT0rhAlpagthb0g4ELoAWk/5M-d7DP6XDdaqlfz6CTvPSf9lo89XiOmXKNJjoW91M4",
+            "filename": "06_Gimnasio.png",
+            "size": 2165340,
+            "type": "image/png",
+            "thumbnails": {
+              "small": {
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/fqA-3qpxmWgASaeUz54fPg/zddcnF8mM9fwXAEZwAS00v50X03qT79zvcUyu7oFI76Hm6kFUhT7jcLfVBQufVoWFGB3YcJXYuwr5fM9L8FzsfDWv2Xn3QcpqzHMEuXTE9kDufEPzEgXzPGV71MFBca0BaQGkAjTCAwx2XlgQ3_yrQ/pHR4cYWJb_iuuCz8HAgBih3pel8gjTIpZGXmYw2a0uw",
+                "width": 55,
+                "height": 36
+              },
+              "large": {
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/EOSAVdsR1FXoMSxTUsvlSA/aHsXfgSjejJKI10j_-GcW6t_vAcbuWKWM2mED1n9nCwRJT51IbK2R9-GyywTt1LYzEXzQPjOf8fEA3TiCYzA7Q2xIE0kxVexK5zQKB8zZSo_VPBRQQmOkwSisPAoPpWig7WlALBqer5OeZomoBkQLA/MzGpbsctAa8I4h_YKi-Xf02uYWae_RPzl9zE0JA3W1Y",
+                "width": 784,
+                "height": 512
+              },
+              "full": {
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/_Krk0aJg26R2TkIuLififw/Ii6BHX26wLLPDlvT-08inY1O76kuREAeTYeCvXTcLyFXCv31kAtmQXLwQ42jNab5azJGCbZS0OKqiX4eDwSvnijOZlwajtNzOjDgYii9J9gmqyyUV4xrVBzMwU9__JpV9ERnx6_QH3HWoPVNm0RJSw/fsbbIHowwK90dbSimPA1288Se4mEv5MJRaDv1lZcQGc",
+                "width": 1552,
+                "height": 1013
+              }
+            }
+          }
+        ],
+        "Orden": 6
+      }
+    },
+    {
+      "id": "rec2Dsx2Iw8YESFk9",
+      "fields": {
+        "Activo": true,
+        "Sección": [
+          "recQMqpydrlNLg10Q"
+        ],
+        "Nombre": "Galería 8 – Ático",
+        "Texto Alt": "Terraza ático",
+        "Imagen": [
+          {
+            "id": "attsAHceJPjw1ynw1",
+            "width": 1537,
+            "height": 1023,
+            "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/p4crFghgA2uH3dr1ft1Sgg/91wNfQeBwVgdE24tW1noL46ctFJ7ltS7uUDG6ZwKVJFFivMtvzXUy6xDwiXubXvUheBOkXe1x6mWjoZFpbvG5QKCXawNyIwonWkxHRsYJizhYGABL90oDQnYgfixxRleK4TK8sI4B0EMYrchlRT6azgzEvItdwozjA7GTMxZlMk/fEMVBQ-gR6LIHCIVqOTtzIZt6ABAjJTz8MCsnP54Wfo",
+            "filename": "13_Terraza ático.png",
+            "size": 2230502,
+            "type": "image/png",
+            "thumbnails": {
+              "small": {
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/9hnzRInQCaD0WVv_QLEGdg/uhixGfxetqxOghIKZuBUKoMntfROCeOATIdbzel2SftjSuuUUwiSgKt6hqe_3Y2jCke_TNuR7tvJKdxqwNjC3Z32Pun3UWeWHs4BnN8pTU1z99rIlYpQkY7rAtj9S9IwuN5O6bgoqKPzFM65Kmtbzg/97GG0KybzIVHzbpt751X1pp-rcVKFYieCY3QJc4LDfc",
+                "width": 54,
+                "height": 36
+              },
+              "large": {
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/AOJSGpV0HYl8HnC4hCLZ5Q/b0NbwPVCG8Jz4KJht1jCBzPNc8sgAE4JdimbL7YP9msIujGc8zRqe4iTmTOeu97FU-mEC4bVh96V5aLoObvp--bf_8QuRhqWayrtTAzBwY5HmwoPlY6QtrsHxhkShPKwqRKq55kPKUw_XwGnDuEKbg/JLsc6HsvJyn3w2XL8Lv38z6GAOUvV26UKU-Vghbz4YU",
+                "width": 769,
+                "height": 512
+              },
+              "full": {
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/FDs8FfMB_ZJo7t3yWNDFGQ/S52md7XVhWfnNDrdqGvw3o2kh0YulZ6kdteluIReUV8W6_y1E1OFpKzFEDm_1dIATh0k-vMwxq3jTbodM2yOiLbJIK4-s3pr1EmzYeopf__c4TlOFqWEH270wR1riz2CNnNclewLLUrA1g-h1IxFDw/RjQ-Wu2ZN3nHNlWZYq0q5t60Joq0Nrq4nTcKmOlB85s",
+                "width": 1537,
+                "height": 1023
+              }
+            }
+          }
+        ],
+        "Orden": 8
+      }
+    },
+    {
+      "id": "recJJrZyZZm4sGqEt",
+      "fields": {
+        "Activo": true,
+        "Sección": [
+          "recQMqpydrlNLg10Q"
+        ],
+        "Nombre": "Galería 7 – Terraza",
+        "Texto Alt": "Terraza tipo",
+        "Imagen": [
+          {
+            "id": "attXHx5ATYYHzPKCU",
+            "width": 1503,
+            "height": 1047,
+            "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/PXtVpW3huS9MLRd420KNzw/F9U6lhdoJn8DYzBpcjqU4wH-idUzjMOD8Wqkb9xcwG-nFE52oFHtodyil22Gev_ag6bvvmsFQv5tA-c-pQ6P8iG34N2GdSNyGzI8uXjcTBF3yd3i4JZdJmAJ2kLZqRIfSRxfMPkk04iCdl8p0BgdzXdjRZyNnQ14U0kfuTVobCA/SnAKySHkC_MYKGzGG6VUa3vO79Atot-KrF5hKfGsx1M",
+            "filename": "12_Terraza tipo.png",
+            "size": 2159838,
+            "type": "image/png",
+            "thumbnails": {
+              "small": {
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/XlwIh9MXS6WZcvyUs3TzCQ/jzyCt1Qh8wwGXmzEtYmZTcjw0kbzvXUyFla8UCEjxXbYcSr0hPs3gMjeD_pu9tKzGg32ChlUaUd9tkemupXLxx7x4Y--0syXvUE-7WMK-rRO1TNuC-NDybD4DfCYz78rQNb8ucALJGR89tXiyTYZeg/F5uQZ2fsNPw52DwCMIGmdwB00MYEGVXbRgHm3nMUfYY",
+                "width": 52,
+                "height": 36
+              },
+              "large": {
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/AK7rNxzFTPvU38p-iZjxXQ/1a6nf-OTBc6rq9FLZfxLK1_ox9swFkGC-NqGT84gcIFR50cZdmufQT2qfIo6-cqmYjJcMuqJiFRxNNegq8GNVHLdyw6Jfa6Jcg4-lOTrM5s1dkE5ei4JKj70FZZN7kF_A61wus8IcoAvW-1SnBJ5sw/SPbzJI8I7Ee1SVVd2_D2-QmnNX9C5bD3s4tailw8WIo",
+                "width": 735,
+                "height": 512
+              },
+              "full": {
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/D0YmbjbdVloLBUacpY3sgA/-WzCc9LyYNkrQMEtWWr80JkGuGQ5E0FEGgTEE00RMnQ-69UAyBfIopcEKgt0YoPZjFLiSekI_uyDLjl1Q7bl19NR8ok3pOzmikAB4H8O6-S_8VhowcTyYhgUOEL8ENNfuvwu7vDrhrXioO0Jr3Gbeg/2SL2GC0NS-FaKigTeffB0QeAikmkSJhOGNAM9bmz06o",
+                "width": 1503,
+                "height": 1047
+              }
+            }
+          }
+        ],
+        "Orden": 7
+      }
+    },
+    {
+      "id": "recNfzj9jqyZpxpZ2",
+      "fields": {
+        "Activo": true,
+        "Sección": [
+          "recxViLtHO9ENLbwf"
+        ],
+        "Nombre": "Detalles – Zonas comunes",
+        "Texto Alt": "Zonas comunes planta baja",
+        "Imagen": [
+          {
+            "id": "attb5LO9PN9lRscZU",
+            "width": 1375,
+            "height": 1144,
+            "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/-EQ8bO5x6YCI1Z1-6yrq_w/zg3Rx8slygBNL465i1y0XW6Xws0dy8TIkQOeqNwZN_IcxM5t3_GtGiBc8npP9bzFn9TroR-He8wRnjO7WlB_ADPXOnUGi0mPd_9DL3weevUk1jBBvC9eTvEm_P3yr9rZ9pdUrHtwhF6foQGLmNPxHNd24_-QRY2PGAvCXAjnN68/2l7w_srFUUAopSAWk2KwG9w_8V5SRSgDIwPwHd4UnA4",
+            "filename": "15_Zonas comunes.png",
+            "size": 2344150,
+            "type": "image/png",
+            "thumbnails": {
+              "small": {
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/5INSD4I6SdD5FMJxN0oWTw/VU_psAuw4I1p_x2ucWwPmgg4nLz3ir1jgMwg9YCwkp6LN9IpbtmTctJppJNuThw2pZ81KK6RqRDJtqQI4X8YFzIvHHzW3Lf0nUKQ8rIeOxXFwHAzJC9tSN96Go-9cgvwVQuymc4C5CpEqXmJxp4C1Q/u5zTLBZkTIZb5iq-hqSr3d7XS3eyJTDn1WqJuVucCUI",
+                "width": 43,
+                "height": 36
+              },
+              "large": {
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/xVikhEvgcvqhdENUjK2RLQ/21JX7ZhP_7R83EgvwFvbZ2AtnFy_Qg3dRelH_4flZI82TOpxH4sPpPeIlMyV0AXhRRwpL2_URjNjEILztYr79565L1zzz4nK1NKpKqYWnCS03ST0SsJY9WbvPUrSm3xzdaRBudn1FiBx2YuffHShDA/tlclwa5uCAYyIT4s75Vy6LdKxTDsD7NB-qT7h_K1WF8",
+                "width": 615,
+                "height": 512
+              },
+              "full": {
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/x3NkCBJEPfAKtRuK-ZpgvQ/PgpEX-AxkLgqxZd4pHETTtah1AKGk2UPyUn_PdS8SIeS3qXAJXFEx8xc32kshjV6faGEOAm2I7w-3opfQk7EHDvq9Cuq2B6A3N_KAYvtfwHI4meaCyPC2hNIN2x6KdPL8qtwK_AIA2F24Z0twmvybw/-LF0Dt-s2Rj4elY3P5JFaPb1gv8j1BruUD99YnFY310",
+                "width": 1375,
+                "height": 1144
+              }
+            }
+          }
+        ],
+        "Orden": 1
+      }
+    },
+    {
+      "id": "recOuGXwPwwp7LMbv",
+      "fields": {
+        "Activo": true,
+        "Sección": [
+          "recIILRf4lXWWTrHu"
+        ],
+        "Nombre": "Amenidades – Piscina",
+        "Texto Alt": "Piscina comunitaria NARA Moncada",
+        "Imagen": [
+          {
+            "id": "attbbF7n8dD6uUWj1",
+            "width": 1537,
+            "height": 1023,
+            "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/Qx068g5fIOu2IVNAlnl9Sw/l-bbofxNXuWc6u2N8odyoPbghBfwpvOKHbhC98IvycKQ9lenTd3BuAs4GeN8lsMKCy295abjR-Ml0Wfrc13vhneeefRDDaiJmoT9MzQzoJd37nLIwFSdc0FEj9-qFTjo511uOGgWlqvrQl9F0wS3sX0yEfQRQLwhRehxQOZv9s4/XO-FJEwjG9_j_puaf1nMOCjf3l77GhzDsILn4LAZELc",
+            "filename": "04_Piscina.png",
+            "size": 2443940,
+            "type": "image/png",
+            "thumbnails": {
+              "small": {
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/rsrvuAclf4RKqI7TIdzlcA/V_K8pC70rI5F5DK2lwOcZXcPKczhCR9yHl5uNlHTtIlqHI5e9HsmE_MPKw9Jzp5RZnluBvZ5lSOakAwvn_vydNOp06my-MNyEbgXO5u4DKOdKjbmBub2zjGAaJOW15iJeijDhyFaRz3Jq7jlFgDQTg/Ar2JRylRqzEacBZM6Hgdd6DpT0g51dDRAUBn3AxHiy0",
+                "width": 54,
+                "height": 36
+              },
+              "large": {
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/9hbr0DFTOpM0_QWS2FclRA/n7ymYTYoXVwJd_1oY4We_koz78-Fd1cr2AWJhTwmfBAkVibpafsN3oA__opKUSeNhrvxHdwvLmoaHPZkMkEeFLHWDulU6j_90prK5BughveYa1mmCvJt_n74KPbJgGHBR2NTc0Lgqf2lAZXxaK5MFw/Y3mfgmZ3glddFfssTv_NGIf_w372X9-4B-JpvHAzQnM",
+                "width": 769,
+                "height": 512
+              },
+              "full": {
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/O6rMIn8nIa3EvoHiSfaDZQ/wyzZ80lON5Ek8-y-DpStmjErdDtFyRJE68E63YgsUwoTgVYqbl1SutNc73Ixi2L9PqpE2a43GkaxAcPK11B9qyoIetNT_e9n3oqIQJMgsYjhveGrdDFqFsrmGYVzXFFaLunBkO8LCn_cGFvV8glQJA/ZhW_WsQ45zOXRnxlKtWc7FKlQBDSH8P9YaCaCwetk7A",
+                "width": 1537,
+                "height": 1023
+              }
+            }
+          }
+        ],
+        "Orden": 1
+      }
+    },
+    {
+      "id": "recTDyQXOq3sQibk0",
+      "fields": {
+        "Activo": true,
+        "Sección": [
+          "rec1EmaH4wnschvlL"
+        ],
+        "Nombre": "Proyecto – Fachada",
+        "Texto Alt": "Fachada posterior NARA Moncada",
+        "Imagen": [
+          {
+            "id": "att7kWaZyPHJ6ORmc",
+            "width": 1537,
+            "height": 1023,
+            "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/-Uy9aMq5opUBqlWL5tE3rA/HebZwrWRjfEVeA7lmTBgRKszfonhgorOsyLFQKB3qqAXfpz-VousbCXzbmTyPaoEwLtq3F-HItGEw_DYAZKvjnuq86PV98X3QUyrDOmflW_W1lvlaPkDQSGKUGu7ZjJJYjLPYaq30FOApxCIb3f4bR3KfFurTTnfmG38WM-OQAQ/fzvqNvS38euv-pkQ2XF9QDjEgsmUCRZKrrpGmG4THJs",
+            "filename": "01_Alzado2.png",
+            "size": 2023628,
+            "type": "image/png",
+            "thumbnails": {
+              "small": {
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/HHdWtLotg6weDH8b1NFfSA/jwLuOGRlTMQ53EYJjfM9LMDEtT5HgMRJzR1Q0tR2YYi39Ks4EJp_vCNN9AmDXBCR55UTkE1syC8R8jkEF5AcB3hoBr0RE8ZMyCajMJ6uahHD3mTsDoywzcSA357iFLs340FynQVIx6V3YSuZweMUXg/9UmUhvsDsRW6ICHGDcGR911NPvzRYYrl54qL_YIz50A",
+                "width": 54,
+                "height": 36
+              },
+              "large": {
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/eRY9QqPvkgpJ7c4gE1MI_Q/42mcawR8riud6RUbnc7MAohoOQGV3gKvjKF9DoIYtZD-dthd79UytJc-e2SLyVxv-73JhUJgWaB0-3T_kfFy4bO7T1LPSXS6F_E19GbC2K4Ay6hkzqt14ieiTnu6hZhIuyRO9hOh2wvH9TMezY6ORQ/BBH9EVEXj1YKvyuLbnlgaNkUgLMWjTOp3p5EOcD61dw",
+                "width": 769,
+                "height": 512
+              },
+              "full": {
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/fCTPTu2qV2vy8LB2lHQStg/mME-Xsjy4BgOsScCg4QJ2dlZ_4jV7Etf44aOo8u5kNR0IlWIYyJTG9vfhDqTkDXsxDs-rLTPsr89omNb_kpZyEv0b7cW5reGua7QJxiXPCxn4JUcSw9_GH2GIDI__T66E6AWq-EK0l-ydGOaUN8C0A/KddCH7iLCX-Yy2dsXWBUG-ymEEdnGIF698FaQ7n1eOQ",
+                "width": 1537,
+                "height": 1023
+              }
+            }
+          }
+        ],
+        "Orden": 1
+      }
+    },
+    {
+      "id": "recTIU43rKEKBH4VD",
+      "fields": {
+        "Activo": true,
+        "Sección": [
+          "recQMqpydrlNLg10Q"
+        ],
+        "Nombre": "Galería 3 – Alzado post.",
+        "Texto Alt": "Fachada posterior",
+        "Imagen": [
+          {
+            "id": "attD6Zx0DRosbufep",
+            "width": 1537,
+            "height": 1023,
+            "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/aAdzs4HtRXI-4nm25td-sg/M2osqyk6DJAx6EICs6uZbnnUyTrUDCMAD8kd8Bpy_5xdWS5QzRRmZ5qbvGNtg7TMn2kK8m-c8UDMBMD7jmjbuw-skBWNycj5vmsmTu7yMsizFnp_Jy4d63pKGJj8RXjStJnPNzj3PzR5KzkSr3tpKHNFnqWxcxA-6-7_9uetj9c/U1Z2W3fbZq2pfDbuXzZ-2kNYTt-LNLPjeKtawsAVq4o",
+            "filename": "02_Alzado posteior.png",
+            "size": 2196071,
+            "type": "image/png",
+            "thumbnails": {
+              "small": {
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/OAds8ePYSx_2ZPy0Dw3Csg/f8gy3_1eQfV18So_Q8QLaYgjqx17t_FbsZRaFpsV_cTUjj47F1gsYc0Xw5WpCEUY-g0Eu5g71lWJVcgAGBTn8rWL1z8fTVdmcNa4g9GMf1-E5hrZOrw5Z59S7qm6eKtCm0cAyXCijBLOZCLV8ZGegw/AkmYuVI_X750PlprFA_bhgqeihlP9i3NCTMKYKjs5bk",
+                "width": 54,
+                "height": 36
+              },
+              "large": {
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/IvyvVNS9P-QT-UxlhjI8ug/13wOVz6eOoiNtcMNpz-ehGy1HuTNxGTEDme9Xrx1484N_sHgNhTl471cYf4oDeR_oDKCyZGyvnJrOmA2wEOzzT3Lk7VXMWWXGGVkE3m5QbIgSVPMrpBnzjteAdj_TmS4r46FWnRCVCRst0Fw3VE2xw/UEbOvBWq32rXZi5gSOehX3FM09LWqE2tJwfdcx150gg",
+                "width": 769,
+                "height": 512
+              },
+              "full": {
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/t_RiMdQ1CdowQilL0U6QZQ/vpat3qnifz3njS0KbQmTUIYL1IlCLeYa2OKWCXEVzdl8M_egf1X9XOaatoT-XbzGLBIb06uku0RwoG41-3qVgPeIdDL7ulQsn5qb8ZUjZieW8Gop_xiSTr8kjteyhnd9e5hMqN3QpCQJ4p_Sd5pOVA/wMk4Cb_5kU6HbxaaXeckm5h5bPRwrOzgkR_I-ecmmFQ",
+                "width": 1537,
+                "height": 1023
+              }
+            }
+          }
+        ],
+        "Orden": 3
+      }
+    },
+    {
+      "id": "recaIJZ9QeCv56IMC",
+      "fields": {
+        "Activo": true,
+        "Sección": [
+          "recQMqpydrlNLg10Q"
+        ],
+        "Nombre": "Galería 5 – Piscina",
+        "Texto Alt": "Piscina comunitaria",
+        "Imagen": [
+          {
+            "id": "attqkrmbEwZrKuaTx",
+            "width": 1537,
+            "height": 1023,
+            "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/ueJuZgvr_cH0Er7EBW1sjg/hEW3t2qx6u_PAdpnEXKWKYdJnCE33T1xk7BqwcciBzpJxYHVjkvnmarMEdi3pusL3Eyw-Kor1dXfUkstyxHtRPTDJhwfWvQdRLZr1GIUy2JXkSKKHzjaS0w2UKo3uWVg3_45IUSJg2juMjKH4OxFcRBqEFOLQLpFpNn22FJBnRs/KFD1Y5E7LVTL0Ii5PpysQ9OakHRxMPrW3OVGThQ9Ifc",
+            "filename": "04_Piscina.png",
+            "size": 2443940,
+            "type": "image/png",
+            "thumbnails": {
+              "small": {
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/3sOpX54hCw_hi526-ZlQWA/kaB6WSs-kuZjEZikmtHomt_HN_8_DtjgFp64xH64BdwsJ9hJXEu8nu1JOYsSG-udLRlXEyoIqR_iPh98rjQDBQY7nWGCDKPju_WccwqGMUyYCIDADa3KXXlWcFbmhByaQ39GQpN7IWmF76OdRuOe1w/tbtgqP-OVYoLJ3xmPC0Hd2LUAkaMmF3_W1X6Tt6b8To",
+                "width": 54,
+                "height": 36
+              },
+              "large": {
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/kBzroBIi5tCDzZwjW_OfbQ/lR8IqCPOs5DvJWzwl-7iuMTWNOLCJDbHmhf-vxuGT-aWj8yCOBS32e3xRT5QZCSdXq2jUgXh6QUJvwogiRGiXn9N4s3nBBuL7o2KDActxzyk6utTixO_GTSRDNwtmcjUlbfvdHFlcUqyRCfF0XFmsA/5Cm6Qt4cFOm_6pqUwjsAkaDlRjJHd2lxf2OrjdtnWGw",
+                "width": 769,
+                "height": 512
+              },
+              "full": {
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/_fSGFY1-C1Hc_WzSdgVnjA/C1049nHieM1uz6nL3xgEy7BuM60XSpj54AWA1Xnic2WGRbyAXGV-tlRLIEYMjfIVm_-T3Q6lj3SlLzJuJEZJai2X4mC6WWaILlwbassLeOA0HBH10V7fLEXc9hnfao7EX8ic-IrytFIgftbHJxFXHg/Gze_j5xQgky9d0zWxvQFAMi15KuC_R3u2wRTjj-pIlc",
+                "width": 1537,
+                "height": 1023
+              }
+            }
+          }
+        ],
+        "Orden": 5
+      }
+    },
+    {
+      "id": "recbn4pgMDS9EhMf7",
+      "fields": {
+        "Activo": true,
+        "Sección": [
+          "recQMqpydrlNLg10Q"
+        ],
+        "Nombre": "Galería 4 – Patio",
+        "Texto Alt": "Patio interior",
+        "Imagen": [
+          {
+            "id": "attbbzK8rUqGSheYf",
+            "width": 1537,
+            "height": 1023,
+            "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/yrsYbls3EdFZ5IpPsYcqWQ/pduvzl3qGn7miNrFByzJ6DAlM4MEvlRvr7ZoxZ72OaE3v5Mtd-rUUhJPQK5_tYelj01rthRSQKouEvfA7HSMwGiBQN7CssXeF2MhlqZh8ZP3hAJ8CgdOu-wl6keYi6GXM4OIk71lX2w6dLqkJ78Zd77QxgjoU8fRf32TAP-AT_c/CyZJ22ldv-or0zYlYXX2jCzOWvZGe-J57OxVSmoHTJk",
+            "filename": "03_Patio 1.png",
+            "size": 2670550,
+            "type": "image/png",
+            "thumbnails": {
+              "small": {
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/F9jM7HDQhS2XiaaG-6nwww/oycQO_usRkRVxiyxSbIIq_RPzYcuqAymHTcLqToFh4onzR6AH0cGrOKgR30M8oGS3dFNDMdEa_iX13EjMXHbDR7ah-eHfnsBnhGV02hLm38y7-P4-XTcjPBf7M6dP5C1MbfGob6tu95Y02eNrgxgnQ/fjw8YsIjp2Wp4OP5ymgIO8wkP4lT0OMSN8k23ydWbmE",
+                "width": 54,
+                "height": 36
+              },
+              "large": {
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/k3ZuPz_vfuOkQtdhPTWtUg/rnITQoGQkypP88gYhKsnOv3fN468ia0dwjQCkdHXfqfeWgtX4mkET0eb0QZ1---R3c_TjHnCH3Ohkj1gOJs9WCvg4fn07K-H1ZtJcrPddzbZ7J_CTt-0u5Z1AiKNER0c3YEt0oHAXEacVoCv-S7Ang/8_W7S7oScBGWOq6lXaIh0LPWpBzbRVNpWEBTsfFT8qU",
+                "width": 769,
+                "height": 512
+              },
+              "full": {
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/5v85QLC15IeQBdxR6MGH3A/3HeL9zKBWEIjiKy3VVeRxP1RGGczXkFvQQaMGroPmqIQNnaGMJHt6dP5Pfot_aNr9OASwMEOG84kQOFQUYYVq7ne5iPJw8R9NXEUg9FNWpEoWNQN2exBAjHuHBqCvsgCzUT0kNKBXW6Z8Ri-TpwApg/bK-biSLtqTrg4Q_7bCDY26r3K91p2jxranXWsbKRH24",
+                "width": 1537,
+                "height": 1023
+              }
+            }
+          }
+        ],
+        "Orden": 4
+      }
+    },
+    {
+      "id": "recdmdQs8d0BlP0os",
+      "fields": {
+        "Activo": true,
+        "Sección": [
+          "recQMqpydrlNLg10Q"
+        ],
+        "Nombre": "Galería 1 – Render",
+        "Texto Alt": "Interior NARA Moncada",
+        "Imagen": [
+          {
+            "id": "attGQIg4KAKwMQHt8",
+            "width": 1495,
+            "height": 1052,
+            "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/5uuk4juoykkS2xjiEsjQpQ/Z4jf7uHTzp1Fu6sMLucke7xGIsFptdsm6FD7iEeloiO5A7WQBATqPadENaYJ1j9R44YAuJ__Sy_bvHn9jkTJFZ64w1uoVGhtDv7iLuaBKDAljBPrQXXu_T_R8giLL2emQrfNCBGfNH9AfoCchyLwSIaTkOQcCnaBynttbXF7NEQ/QCbb3ISlbLSzOMAiqms2xBjbeK-icozWgG8piQxGv0w",
+            "filename": "Render cálido.png",
+            "size": 2138526,
+            "type": "image/png",
+            "thumbnails": {
+              "small": {
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/z4VVaXA7vTpkka2YaqSd6w/72SOb3PZW_PxFIsFy7PdBm1LKvMs6k0czmdEz4PjrDUYXOLq9-fV5XwNq-G5QPr5ZaD-zOsVRhVhivXw3OuXr23vS13IJUDXfs1Qv3S1J2DmgjBIygSs5z4KmgtXbLBGS6qDgXwidGGwAnz8M16Jvg/oxvTlph1wOlseRodqNhaK00M8JM2kl5nHuFq9L1p1Tk",
+                "width": 51,
+                "height": 36
+              },
+              "large": {
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/CUik4RVZlztTAmto1KF0rw/H0iZ3wbPIkQC9TtK3BtSVg4bZ1zfLaIQILXI2QDHxP9iJ8_L8rLqnyiARqcCDfcNWRsrmUAe4lM7I7wEbn0WkwWBBNupatfDQEPsd_JPxwOdsilWEI-ONv9Izw7JPyiNhOJ2xGG04_URezrNN89SsA/e8r8LBRbnl250JruJ0IKzhPyLJB9ln7MNKEQWz7Q8XM",
+                "width": 728,
+                "height": 512
+              },
+              "full": {
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/cf1EaswunJTGJpS4chclXg/-0V0S1EO4mTkh6YsKJ0y7SrDa4k7xy5NowedCuAmGlQoIGsXjrRp3Book-2m31rLx-rh0RwJi9pDflzOBVPxU4AUtrnbPZmqD0Sevuac59oty_NpkEypcfdNFXhR95Y8bu2jhNVvLM6pA9vKGtDEFg/m7qSfQvuiqNHmfUianJsWvnRVMWhoOgrVOWmqw4a2is",
+                "width": 1495,
+                "height": 1052
+              }
+            }
+          }
+        ],
+        "Orden": 1
+      }
+    },
+    {
+      "id": "recicH75BXCKx338C",
+      "fields": {
+        "Activo": true,
+        "Sección": [
+          "recQMqpydrlNLg10Q"
+        ],
+        "Nombre": "Galería 2 – Alzado",
+        "Texto Alt": "Fachada principal",
+        "Imagen": [
+          {
+            "id": "attxyeesCLKrIRG6L",
+            "width": 1537,
+            "height": 1023,
+            "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/HWCDZEuFJutEDSIHqgbaKA/W0waZymVmyZTIUvZFZKAi4Ysl0fhl4H4dNe8iGnVqR_MDa4EYD25x0YXu0pjOyIxkU9rqYbdjXDMi0c83y01-imlUHToQ-uC-ATayTOuaO6OjyG_EYH1nlzcx-Lp6pufsQLKSfJILxheMDnh8RoZ7wX98HZC12B2ulNRfCt510Y/y1c8eflUpWEqZAU3EGGN_QPPq1mVPC4VQhv38IRIiMQ",
+            "filename": "01_Alzado.png",
+            "size": 1999115,
+            "type": "image/png",
+            "thumbnails": {
+              "small": {
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/txqGVQxjFt0A1obfsiKeag/O3y9KKuXmlClBSX-sAIPYaVIZW56y6C1b6TKWy5h0wbbtXaDlh7TNFSPVgfjxV3ZO1yKFOLzSR5Vaft19d-mORqb296XfEblUL8fecE0o109ViZqQHZMOrIIhUo9UyZ8JIMcPxUIUkkoKqbYG7_wBg/4T7DdnGhCQzWNmMXJopEA1rY2-zjDO03h8-NZJhNkZI",
+                "width": 54,
+                "height": 36
+              },
+              "large": {
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/rWhqaDPLliIb9ZtRpf4tZQ/OI_Jf8sZAdGCbbHF1ef7QQ4qDmmwbKNZxbo4idmfM8XM8DBmgHMV7P6bvqb9OnRzQwT9Ase4t7z4mE-Iju5A2RsRcTXIzjHYji2xXZa-0T_n1qjK2ChTZN97Cs3ZfvFUICMjwdmEAj8Q65IWYU_BhA/-UQMLpGmpq9jp5fiZWpKNTDfr--EJNVdjDmERc_gjm0",
+                "width": 769,
+                "height": 512
+              },
+              "full": {
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/quPrTjd7Nl7q8LBPqqXQUA/Tw3JhtLr1E79-stkDqBvgYWUud4lEhQYecm_m5FlK7jj4Xglv2Gh1WTl7TKNQcXJ0IPw1AE1cHOHNW7ihky8jCS9a9IsDaXhqJ74s2TkLt_qknDFbprffA-wkN2bSlTik4zW5zTbCRneGGHn49stNg/GBUVCx1x9n7ZnjETrWI5DjkkkINstpU9uIVBQXOmDrM",
+                "width": 1537,
+                "height": 1023
+              }
+            }
+          }
+        ],
+        "Orden": 2
+      }
+    },
+    {
+      "id": "reck8vcifuJfEKVed",
+      "fields": {
+        "Activo": true,
+        "Sección": [
+          "recFff5bWxSz0Te81"
+        ],
+        "Nombre": "Nosotros – Alzado",
+        "Texto Alt": "Vista exterior NARA Moncada",
+        "Imagen": [
+          {
+            "id": "attp0CO8jpdnHchWV",
+            "width": 1537,
+            "height": 1023,
+            "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/rMJF0AdcdkSMv3-MI90bgQ/VuFUJNlNZXu_brZgrx_wv6nOlISRfk4LuKojv74n7J0jFCUgZh5yKzNs4U_j3GE983701mojOLgyRkBaMzV9I4Cm-4qI4v8n8MRyPdXwH7z88iBuQCtt4sWFooRKVrcOEDTazpH3SPeI4X3ZZMissQwLrKOzll-Ia1oz-8NjxFo/aQm2UPL5GzLEOZmBGslZiy5iZnQ5UnjZ7RrddJxSa4k",
+            "filename": "01_Alzado.png",
+            "size": 1999115,
+            "type": "image/png",
+            "thumbnails": {
+              "small": {
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/N9Rc4wZ8zabaABvaK7PmvQ/2QkkSPopmBlEytDDCNPlrOvh-2TKNm2qLKai7C_bt6EfOMETLaEsNvlKFvaTJjtVWhKDtqdMjd2gPInm-6gPH5MHlqY3Ye8ynhIH_B_OSNmbUjo0ysL6k7Gb5d9losZWpAfmbYkk8McYNWShvAavPg/QV7QLWDnN0ICvXEermky737HQZNAA1CdbCaahq7QOiI",
+                "width": 54,
+                "height": 36
+              },
+              "large": {
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/cIiygE-9N2iNhh4eOf69LQ/zWtBdXj4c89eHBqDlobLkQ-J5zBpbNNcCCFE-0aTuEzjtQRpn7Or9JS1J1kpDkLv1SGSmRJ9MQhcVttCMpAXQuh__qgfbsHCmxDwcc3YzZjdO46OjiVHHQaLiZf9RgVDZFkfQObtuKsxXIdZm9MAGA/9sdGTS_LXLIKZHgWCFytS18720ZjJk_pIdEE4gMp9tk",
+                "width": 769,
+                "height": 512
+              },
+              "full": {
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/5Bl-h8kwz0iGKJZimSfjIQ/L3gIlY7quv4pcZsxOriDumQwny9h71D9mMIcpujpnpdjBkss08eXVlipVy9OtAWu6TMcMNyk2gQkgd6yg6XOkNxyglC-5Cb752sMhlqAKrW2pASpn0F8Hw4WNNjhYCQM-H66vRfDek1U-zGJtK5EiA/ZBkpDVPvzWzq_iOd7TjCyXkNeRfHg6fu4XAlcS7HzPc",
+                "width": 1537,
+                "height": 1023
+              }
+            }
+          }
+        ],
+        "Orden": 1
+      }
+    },
+    {
+      "id": "reckYDgjT9nPKcBlK",
+      "fields": {
+        "Activo": true,
+        "Sección": [
+          "recfPVrvjlly0VYN5"
+        ],
+        "Nombre": "HeroImage",
+        "Imagen": [
+          {
+            "id": "attaEKtgomEd7qLPj",
+            "width": 1495,
+            "height": 1052,
+            "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/p1bARV4a5Oh8ZdN6jbIPXw/SIqq0StQ6ppqLXEqGmsMfMsTZS_y9aW4LNUFm5Dm4Ipp4LeiNeAC3LZwKvsC7Ld5RWo2OVLJEWPjSF3KWI5zgh8pV9EcMzumNLqcBv8QRBt2s6n_HVgUwNUqHyjPeBeoeE2ucdW6oVlIZuQPubRyvasagh1IZ-W6FCT9ItTl1eo/Fc363tPLCN1J4nqhuRW8iL5HSj9_foGOfTHe6zzU8wU",
+            "filename": "Render cálido.png",
+            "size": 2138526,
+            "type": "image/png",
+            "thumbnails": {
+              "small": {
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/R_4qi277zbLSTqbaqSElSA/dFl32Z05EjdimDDzYX_7SymtPmhFoxHET4wliv_qdSti5gb8nXH8qOksvWRsWQ8YIQPoBJ9IrRhPCGGoUWNZojwHJcLSWS_kfjJIM_aXX7IrHboWauCVcZYw55Y5IZo3M8_Z3L5PBakT4kDaBsd7zA/bqr5UIgD7UbR1VpZJGECx1J2UILfbfFNbCqsG-nxYeE",
+                "width": 51,
+                "height": 36
+              },
+              "large": {
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/KpCFcxXaEupkVvYmJN0emQ/WH81AJMtMEknT3Iif6W6KLqrh3xsppOOi_lrd1rFPdmjpu0RiV738c09thZzlx4IJF3ccTzKLgJZ6EiIFm-VUqmepC9q-kw_CkfY3hdZV2wG0nK2AOy1wbLWYxwNwEox02SRu1sSK90f_k100xRBew/cbsoqz_yVpa51q4jT4Xy_ydliAX1Mg5OXvXfqTKR1d0",
+                "width": 728,
+                "height": 512
+              },
+              "full": {
+                "url": "https://v5.airtableusercontent.com/v3/u/53/53/1779739200000/EoLRG7MFg4HGfGD16Uov8Q/kg4CAVi0z8VxO0lsHb87Ul3cqCFmEZq6IDBnUcSMbzpTkrB9-G-ITNk2GKEuNXM7Xctuj5o6Ikgep6f1swruz5tzNRx5HZPv7YNTkHxd5jGDf66xR3idp-bHDbbn6flJ7enpTp_dnBOZVg8gWz57wg/J6fWzsrwqQN5CCuRNYcv8OQNI7HqaIHDhSFdyF8QUs0",
+                "width": 1495,
+                "height": 1052
+              }
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "AMENIDADES": [
+    {
+      "id": "rec2d5EtJV4L2lj6P",
+      "fields": {
+        "Nombre": "Gimnasio",
+        "Activo": true,
+        "Orden": 2,
+        "Icono": "dumbbell"
+      }
+    },
+    {
+      "id": "recFF99zMm4em2Y3E",
+      "fields": {
+        "Nombre": "Garajes y Trasteros",
+        "Activo": true,
+        "Orden": 4,
+        "Icono": "car"
+      }
+    },
+    {
+      "id": "recXWEh4nwRg5ecgk",
+      "fields": {
+        "Nombre": "Sala Polivalente",
+        "Activo": true,
+        "Orden": 3,
+        "Icono": "building"
+      }
+    },
+    {
+      "id": "reclcEbPCmFqvFWC8",
+      "fields": {
+        "Nombre": "Piscina",
+        "Activo": true,
+        "Orden": 1,
+        "Icono": "sun"
+      }
+    }
+  ],
+  "ZONAS_COMUNES": [
+    {
+      "id": "rec7ZpBPqTcZGYuW2",
+      "fields": {
+        "Activo": true,
+        "Nombre": "Piscina Comunitaria",
+        "Descripción": "Disfruta de una zona de baño exclusiva, ideal para refrescarse y relajarse bajo el clima soleado de Valencia, todo dentro del recinto.",
+        "Orden": 1
+      }
+    },
+    {
+      "id": "recdSg9nuQYCbY8vP",
+      "fields": {
+        "Activo": true,
+        "Nombre": "Gimnasio",
+        "Descripción": "Zonas deportivas equipadas para mantener un estilo de vida activo y saludable sin tener que salir del edificio.",
+        "Orden": 2
+      }
+    },
+    {
+      "id": "reck9rb1gi1kSL2re",
+      "fields": {
+        "Activo": true,
+        "Nombre": "Trasteros y Garajes",
+        "Descripción": "25 plazas de aparcamiento y trasteros privados, ofreciendo la máxima comodidad y seguridad en tu día a día.",
+        "Orden": 4
+      }
+    },
+    {
+      "id": "recxiGDq5Fq2zCV2B",
+      "fields": {
+        "Activo": true,
+        "Nombre": "Sala Polivalente",
+        "Descripción": "Un espacio flexible y acogedor pensado para el ocio, reuniones de la comunidad, y celebraciones, potenciando la vida compartida.",
+        "Orden": 3
+      }
+    }
+  ],
+  "NAVEGACIÓN": [
+    {
+      "id": "rec4BLvkh4SLX7ii9",
+      "fields": {
+        "ID Sección": "contacto",
+        "Activo": true,
+        "Etiqueta": "CONTACTO",
+        "Orden": 5
+      }
+    },
+    {
+      "id": "recOqkraPBGja0xT9",
+      "fields": {
+        "ID Sección": "nosotros",
+        "Activo": true,
+        "Etiqueta": "MONCADA",
+        "Orden": 2
+      }
+    },
+    {
+      "id": "recRpE4PORFcFWILf",
+      "fields": {
+        "ID Sección": "proyecto",
+        "Activo": true,
+        "Etiqueta": "PROYECTO",
+        "Orden": 3
+      }
+    },
+    {
+      "id": "recbDyLeJLaaiBsrR",
+      "fields": {
+        "ID Sección": "inicio",
+        "Activo": true,
+        "Etiqueta": "INICIO",
+        "Orden": 1
+      }
+    },
+    {
+      "id": "recx3wyedpuUxp9pP",
+      "fields": {
+        "ID Sección": "promocion",
+        "Activo": true,
+        "Etiqueta": "PROMOCIÓN",
+        "Orden": 4
+      }
+    }
+  ],
+  "LEADS": [
+    {
+      "id": "rec60AIxTYhKFOQrg",
+      "fields": {
+        "Teléfono": "600412492",
+        "Nombre": "jesu",
+        "Acepta Marketing": true,
+        "Fecha": "2026-05-20T20:09:00.000Z",
+        "Email": "jvalenzuela.chulia@gmail.com",
+        "Apellidos": "vLENZUELA",
+        "Estado": "Nuevo"
+      }
+    },
+    {
+      "id": "recQdV2CHnNnUB7MK",
+      "fields": {
+        "Acepta Marketing": true,
+        "Fecha": "2026-05-20T20:05:53.000Z",
+        "Estado": "Descartado"
+      }
+    }
+  ]
+}
