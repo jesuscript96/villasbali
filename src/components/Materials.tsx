@@ -1,5 +1,5 @@
 import React from 'react';
-import { useAirtable } from '../context/AirtableContext';
+import { useBaserow } from '../context/BaserowContext';
 import { Dumbbell, Car, Building, Waves, Shield, HelpCircle } from 'lucide-react';
 
 // Map icon string to Lucide component
@@ -39,7 +39,7 @@ const getZoneImage = (name: string) => {
 };
 
 export default function Materials() {
-  const { commonZones, sections } = useAirtable();
+  const { commonZones, sections } = useBaserow();
 
   const detallesSection = sections?.detalles;
   const sectionTitle = detallesSection?.title || "Zonas Comunes";

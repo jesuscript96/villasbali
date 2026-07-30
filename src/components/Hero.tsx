@@ -1,8 +1,8 @@
 import React from 'react';
-import { useAirtable } from '../context/AirtableContext';
+import { useBaserow } from '../context/BaserowContext';
 
 export default function Hero() {
-  const { config, sections } = useAirtable();
+  const { config, sections } = useBaserow();
 
   // Get background image from sections['hero'] or use a premium fallback
   const heroSection = sections?.hero;

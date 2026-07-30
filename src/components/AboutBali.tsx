@@ -1,9 +1,9 @@
 import React from 'react';
 import { GraduationCap, MapPin, TrendingUp, Compass } from 'lucide-react';
-import { useAirtable } from '../context/AirtableContext';
+import { useBaserow } from '../context/BaserowContext';
 
 export default function AboutBali() {
-  const { sections, config } = useAirtable();
+  const { sections, config } = useBaserow();
 
   const nosotrosSection = sections?.nosotros;
 

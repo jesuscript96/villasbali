@@ -1,16 +1,16 @@
 import React, { createContext, useContext, useState, useEffect } from 'react';
-import { 
-  airtableService, 
-  ConfigFields, 
-  SectionFields, 
-  ImageFields, 
-  NavigationFields, 
-  TypologyFields, 
-  UnitFields, 
-  AmenityFields, 
+import {
+  baserowService,
+  ConfigFields,
+  SectionFields,
+  ImageFields,
+  NavigationFields,
+  TypologyFields,
+  UnitFields,
+  AmenityFields,
   CommonZoneFields,
   LeadFields
-} from '../services/airtableService';
+} from '../services/baserowService';
 
 export interface ResolvedSection {
   clave: string;
@@ -38,7 +38,7 @@ export interface ResolvedTypology extends TypologyFields {
   resolvedUnits: ResolvedUnit[];
 }
 
-interface AirtableContextType {
+interface BaserowContextType {
   config: ConfigFields;
   sections: Record<string, ResolvedSection>;
   navigation: NavigationFields[];
@@ -51,7 +51,7 @@ interface AirtableContextType {
   submitLead: (lead: Omit<LeadFields, 'Estado'>) => Promise<boolean>;
 }
 
-const AirtableContext = createContext<AirtableContextType | undefined>(undefined);
+const BaserowContext = createContext<BaserowContextType | undefined>(undefined);
 
 // Helper default values for local fallback styling
 const defaultConfig: ConfigFields = {
@@ -66,7 +66,7 @@ const defaultConfig: ConfigFields = {
   "Crédito Footer": "by NARA Capital & GOOR.STUDIO"
 };
 
-export const AirtableProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
+export const BaserowProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const [config, setConfig] = useState<ConfigFields>(defaultConfig);
   const [sections, setSections] = useState<Record<string, ResolvedSection>>({});
   const [navigation, setNavigation] = useState<NavigationFields[]>([]);
@@ -81,7 +81,7 @@ export const AirtableProvider: React.FC<{ children: React.ReactNode }> = ({ chil
     async function loadData() {
       try {
         setLoading(true);
-        
+
         // Fetch all tables in parallel
         const [
           configRes,
@@ -93,14 +93,14 @@ export const AirtableProvider: React.FC<{ children: React.ReactNode }> = ({ chil
           amenitiesRes,
           commonZonesRes
         ] = await Promise.all([
-          airtableService.getConfig(),
-          airtableService.getSections(),
-          airtableService.getImages(),
-          airtableService.getNavigation(),
-          airtableService.getTypologies(),
-          airtableService.getUnits(),
-          airtableService.getAmenities(),
-          airtableService.getCommonZones()
+          baserowService.getConfig(),
+          baserowService.getSections(),
+          baserowService.getImages(),
+          baserowService.getNavigation(),
+          baserowService.getTypologies(),
+          baserowService.getUnits(),
+          baserowService.getAmenities(),
+          baserowService.getCommonZones()
         ]);
 
         // 1. Process Config
@@ -173,7 +173,7 @@ export const AirtableProvider: React.FC<{ children: React.ReactNode }> = ({ chil
           const linkedTypoIds = unit.fields.Tipología || [];
           let typologyName = 'Generic';
           let typologyRecordId = '';
-          
+
           if (linkedTypoIds.length > 0) {
             const typo = typologiesMap.get(linkedTypoIds[0]);
             if (typo) {
@@ -218,7 +218,7 @@ export const AirtableProvider: React.FC<{ children: React.ReactNode }> = ({ chil
 
         setError(null);
       } catch (err) {
-        console.error("Failed to process Airtable CMS data:", err);
+        console.error("Failed to process CMS data from Baserow:", err);
         setError("Error cargando los datos desde la base de datos.");
       } finally {
         setLoading(false);
@@ -229,14 +229,14 @@ export const AirtableProvider: React.FC<{ children: React.ReactNode }> = ({ chil
   }, []);
 
   const submitLead = async (lead: Omit<LeadFields, 'Estado'>): Promise<boolean> => {
-    return airtableService.createLead({
+    return baserowService.createLead({
       ...lead,
       Estado: 'Nuevo'
     });
   };
 
   return (
-    <AirtableContext.Provider value={{
+    <BaserowContext.Provider value={{
       config,
       sections,
       navigation,
@@ -249,14 +249,14 @@ export const AirtableProvider: React.FC<{ children: React.ReactNode }> = ({ chil
       submitLead
     }}>
       {children}
-    </AirtableContext.Provider>
+    </BaserowContext.Provider>
   );
 };
 
-export const useAirtable = () => {
-  const context = useContext(AirtableContext);
+export const useBaserow = () => {
+  const context = useContext(BaserowContext);
   if (context === undefined) {
-    throw new Error('useAirtable must be used within an AirtableProvider');
+    throw new Error('useBaserow must be used within a BaserowProvider');
   }
   return context;
 };

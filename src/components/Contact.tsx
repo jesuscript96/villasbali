@@ -1,9 +1,9 @@
 import React, { useState, useEffect } from 'react';
 import { Mail, Phone, MapPin, Clock, Loader2, CheckCircle2, AlertCircle } from 'lucide-react';
-import { useAirtable } from '../context/AirtableContext';
+import { useBaserow } from '../context/BaserowContext';
 
 export default function Contact() {
-  const { config, submitLead, sections } = useAirtable();
+  const { config, submitLead, sections } = useBaserow();
   
   const [nombre, setNombre] = useState('');
   const [apellidos, setApellidos] = useState('');
@@ -171,7 +171,7 @@ export default function Contact() {
                 {status === 'error' && (
                   <div className="bg-red-500/10 border border-red-500/30 p-4 text-red-200 text-sm flex items-center gap-3 rounded-sm">
                     <AlertCircle size={20} className="flex-shrink-0" />
-                    <span>Ha ocurrido un error al guardar tu contacto en Airtable. Por favor, vuelve a intentarlo.</span>
+                    <span>Ha ocurrido un error al guardar tu contacto en la base de datos. Por favor, vuelve a intentarlo.</span>
                   </div>
                 )}
 

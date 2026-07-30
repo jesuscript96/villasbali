@@ -1,8 +1,8 @@
 import React from 'react';
-import { useAirtable } from '../context/AirtableContext';
+import { useBaserow } from '../context/BaserowContext';
 
 export default function AboutProject() {
-  const { sections } = useAirtable();
+  const { sections } = useBaserow();
 
   const projectSection = sections?.proyecto;
   

@@ -1,9 +1,9 @@
 import React, { useState, useMemo } from 'react';
-import { useAirtable } from '../context/AirtableContext';
+import { useBaserow } from '../context/BaserowContext';
 import { Search, Filter, Download, ArrowRight, CheckCircle2, AlertCircle, HelpCircle } from 'lucide-react';
 
 export default function PropertyFinder() {
-  const { units, typologies, config } = useAirtable();
+  const { units, typologies, config } = useBaserow();
   
   // Search and Filter States
   const [selectedTypology, setSelectedTypology] = useState<string>('all');

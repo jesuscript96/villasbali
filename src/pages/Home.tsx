@@ -14,11 +14,11 @@ import PaymentStructure from '../components/PaymentStructure';
 import Contact from '../components/Contact';
 import Footer from '../components/Footer';
 import ParallaxSection from '../components/ParallaxSection';
-import { useAirtable } from '../context/AirtableContext';
+import { useBaserow } from '../context/BaserowContext';
 import { Loader2 } from 'lucide-react';
 
 export default function Home() {
-  const { typologies, sections, config, loading } = useAirtable();
+  const { typologies, sections, config, loading } = useBaserow();
 
   // Scroll to section based on URL hash (e.g. from navbar redirects)
   useEffect(() => {

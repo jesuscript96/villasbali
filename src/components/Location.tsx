@@ -1,9 +1,9 @@
 import React from 'react';
 import { MapPin, Navigation, ExternalLink } from 'lucide-react';
-import { useAirtable } from '../context/AirtableContext';
+import { useBaserow } from '../context/BaserowContext';
 
 export default function Location() {
-  const { config } = useAirtable();
+  const { config } = useBaserow();
 
   const promoName = config["Nombre Promoción"] || "LUMA VILLAS";
   const address = config["Dirección Promoción"] || "Uluwatu, Bali";

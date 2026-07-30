@@ -1,5 +1,5 @@
 import React from 'react';
-import { useAirtable } from '../context/AirtableContext';
+import { useBaserow } from '../context/BaserowContext';
 import { ArrowRight, Box } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
 
@@ -16,7 +16,7 @@ interface VillaDetailsProps {
 
 export default function VillaDetails({ id, type, price, sizeRange, image, features, reverse = false }: VillaDetailsProps) {
   const navigate = useNavigate();
-  const { config } = useAirtable();
+  const { config } = useBaserow();
 
   const slugify = (text: string) => {
     return text

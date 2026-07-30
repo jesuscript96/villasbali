@@ -1,9 +1,9 @@
 import React, { useMemo } from 'react';
 import { Key } from 'lucide-react';
-import { useAirtable } from '../context/AirtableContext';
+import { useBaserow } from '../context/BaserowContext';
 
 export default function PaymentStructure() {
-  const { sections, config } = useAirtable();
+  const { sections, config } = useBaserow();
 
   // Find all payment steps from the dynamic sections
   const paymentSteps = useMemo(() => {

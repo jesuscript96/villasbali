@@ -1,9 +1,9 @@
 import React from 'react';
-import { useAirtable } from '../context/AirtableContext';
+import { useBaserow } from '../context/BaserowContext';
 import { Link } from 'react-router-dom';
 
 export default function Footer() {
-  const { config } = useAirtable();
+  const { config } = useBaserow();
 
   const brandName = config["Nombre Promoción"] || "LUMA VILLAS";
   const brandTitle = brandName.split(" ")[0];

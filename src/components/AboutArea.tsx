@@ -1,9 +1,9 @@
 import React from 'react';
 import { MapPin } from 'lucide-react';
-import { useAirtable } from '../context/AirtableContext';
+import { useBaserow } from '../context/BaserowContext';
 
 export default function AboutArea() {
-  const { config, sections } = useAirtable();
+  const { config, sections } = useBaserow();
 
   const gallerySection = sections?.galeria;
   const areaSection = sections?.nosotros; // we can get metadata from nosotros

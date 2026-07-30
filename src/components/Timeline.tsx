@@ -1,8 +1,8 @@
 import React, { useMemo } from 'react';
-import { useAirtable } from '../context/AirtableContext';
+import { useBaserow } from '../context/BaserowContext';
 
 export default function Timeline() {
-  const { sections, config } = useAirtable();
+  const { sections, config } = useBaserow();
 
   // Find all timeline steps from the dynamic sections
   const timelineSteps = useMemo(() => {

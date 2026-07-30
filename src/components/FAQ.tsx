@@ -1,9 +1,9 @@
 import React, { useState, useMemo } from 'react';
 import { ChevronDown, ChevronUp } from 'lucide-react';
-import { useAirtable } from '../context/AirtableContext';
+import { useBaserow } from '../context/BaserowContext';
 
 export default function FAQ() {
-  const { sections, config } = useAirtable();
+  const { sections, config } = useBaserow();
   const [openIndex, setOpenIndex] = useState<number | null>(null);
 
   // Find all FAQ sections and sort them by key

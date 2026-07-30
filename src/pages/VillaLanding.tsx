@@ -5,12 +5,12 @@ import ParallaxSection from '../components/ParallaxSection';
 import FAQ from '../components/FAQ';
 import Contact from '../components/Contact';
 import Footer from '../components/Footer';
-import { useAirtable } from '../context/AirtableContext';
+import { useBaserow } from '../context/BaserowContext';
 import { Loader2, ArrowLeft, Layers, Compass, Maximize, FileText, CheckCircle2, ChevronLeft, ChevronRight, HelpCircle } from 'lucide-react';
 
 export default function VillaLanding() {
   const { id } = useParams<{ id?: string }>();
-  const { typologies, config, loading } = useAirtable();
+  const { typologies, config, loading } = useBaserow();
   const [activeSlide, setActiveSlide] = useState(0);
 
   useEffect(() => {
