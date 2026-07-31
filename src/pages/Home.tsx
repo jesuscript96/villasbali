@@ -53,14 +53,11 @@ export default function Home() {
       {/* ── About Bali (bottom overlay) ── */}
       <AboutBali />
 
-      {/* Small divider strip between the two full-bleed sections */}
-      <div className="h-4 md:h-6 bg-white" />
+      {/* ── Location map (encapsulated) — sits between the two full-bleed sections ── */}
+      <Location />
 
       {/* ── About the Area (left overlay) ── */}
       <AboutArea />
-
-      {/* ── Location with real Google Maps ── */}
-      <Location />
 
       {/* ── Numbers: villa showcase + ROI ── */}
       <Numbers />

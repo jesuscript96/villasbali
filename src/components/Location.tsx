@@ -41,20 +41,22 @@ export default function Location() {
       : `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`;
 
   return (
-    <section id="localizacion" className="relative w-full h-[620px] md:h-[720px] overflow-hidden scroll-mt-20 bg-gray-200">
-      {/* Full-width Google Map */}
-      <iframe
-        title={`${promoName} location map`}
-        src={mapEmbedUrl}
-        className="absolute inset-0 w-full h-full border-0"
-        loading="lazy"
-        referrerPolicy="no-referrer-when-downgrade"
-        allowFullScreen
-      />
+    <section id="localizacion" className="relative w-full p-2 md:p-3 scroll-mt-20 bg-white">
+      {/* Encapsulated map container (small padding all around via the section) */}
+      <div className="relative w-full h-[600px] md:h-[700px] overflow-hidden rounded-xl bg-gray-200">
+        {/* Full-width Google Map */}
+        <iframe
+          title={`${promoName} location map`}
+          src={mapEmbedUrl}
+          className="absolute inset-0 w-full h-full border-0"
+          loading="lazy"
+          referrerPolicy="no-referrer-when-downgrade"
+          allowFullScreen
+        />
 
-      {/* Floating content card over the map (right side) */}
-      <div className="absolute z-10 inset-x-0 bottom-0 md:inset-y-0 md:left-auto md:right-0 flex md:items-center md:justify-end p-4 md:p-10 pointer-events-none">
-        <div className="bg-dark text-white p-6 md:p-8 shadow-2xl border border-white/5 rounded-sm w-full md:max-w-sm pointer-events-auto">
+        {/* Floating content card over the map (right side) */}
+        <div className="absolute z-10 inset-x-0 bottom-0 md:inset-y-0 md:left-auto md:right-0 flex md:items-center md:justify-end p-4 md:p-8 pointer-events-none">
+          <div className="bg-dark text-white p-6 md:p-8 shadow-2xl border border-white/5 rounded-sm w-full md:max-w-sm pointer-events-auto">
           <h3 className="font-heading text-gold text-sm font-semibold tracking-widest uppercase mb-1">
             {isSpain ? "Ubicación" : "Location"}
           </h3>
@@ -92,6 +94,7 @@ export default function Location() {
               <span>{isSpain ? "Ver en Google Maps" : "Open in Google Maps"}</span>
               <ExternalLink size={12} className="opacity-60" />
             </a>
+            </div>
           </div>
         </div>
       </div>
