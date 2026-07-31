@@ -50,10 +50,13 @@ export default function Home() {
       <ProjectCarousel />
       <MaterialsQualities />
 
-      {/* ── About Bali (vertical split) ── */}
+      {/* ── About Bali (bottom overlay) ── */}
       <AboutBali />
 
-      {/* ── About the Area (horizontal split) ── */}
+      {/* Small divider strip between the two full-bleed sections */}
+      <div className="h-4 md:h-6 bg-white" />
+
+      {/* ── About the Area (left overlay) ── */}
       <AboutArea />
 
       {/* ── Location with real Google Maps ── */}
