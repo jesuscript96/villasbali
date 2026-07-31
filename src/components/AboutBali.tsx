@@ -1,137 +1,84 @@
 import React from 'react';
-import { GraduationCap, MapPin, TrendingUp, Compass } from 'lucide-react';
+import { Users, TrendingUp, Award, Home } from 'lucide-react';
 import { useBaserow } from '../context/BaserowContext';
+import SmartImage from './SmartImage';
+import { localImg, PLACEHOLDER } from '../lib/images';
 
 export default function AboutBali() {
   const { sections, config } = useBaserow();
 
   const nosotrosSection = sections?.nosotros;
+  const tagline = nosotrosSection?.tagline;
+  const title = nosotrosSection?.title;
 
-  if (!nosotrosSection) {
-    return null; // Don't render if section is missing or inactive
-  }
+  // Full-bleed background: local drop-in → Baserow 'nosotros' image → placeholder
+  const imageSources = [localImg('about-bali.jpg'), nosotrosSection?.images?.[0]?.url, PLACEHOLDER.bali];
 
-  const { title, tagline, p1, p2, images } = nosotrosSection;
-  
-  // Resolve background image
-  const backgroundImage = images?.[0]?.url || "https://images.unsplash.com/photo-1537996194471-e657df975ab4?ixlib=rb-4.0.3&auto=format&fit=crop&w=2038&q=80";
+  const isSpain =
+    config.Localización?.toLowerCase().includes('valencia') ||
+    config.Localización?.toLowerCase().includes('moncada') ||
+    config.Copyright?.toLowerCase().includes('nara');
 
-  // Check if we are in Valencia or Bali to render appropriate highlights
-  const isSpain = config.Localización?.toLowerCase().includes('valencia') || 
-                  config.Localización?.toLowerCase().includes('moncada') ||
-                  config.Copyright?.toLowerCase().includes('nara');
+  const heading = title && title !== 'J' ? title : isSpain ? 'LA ZONA' : 'BALI';
+  const brandLabel = `${config['Nombre Promoción'] || 'LUMA VILLAS'} ${config['Tagline Hero'] || 'ULUWATU'}`.toUpperCase();
+
+  const stats = isSpain
+    ? [
+        { icon: Users, metric: 'CEU', desc: 'A minutos de la Universidad CEU Cardenal Herrera, con alta demanda estudiantil.' },
+        { icon: TrendingUp, metric: '+Rent.', desc: 'De las áreas de mayor crecimiento de rentabilidad por alquiler del norte de Valencia.' },
+        { icon: Award, metric: '20 min', desc: 'Del centro de Valencia y a 12 min a pie de la estación de Metro.' },
+        { icon: Home, metric: 'CV-35', desc: 'Acceso rápido a la autovía CV-35 y a las zonas comerciales locales.' },
+      ]
+    : [
+        { icon: Users, metric: '15M+', desc: 'Tourists in 2024' },
+        { icon: TrendingUp, metric: 'FitchRatings', desc: 'Stable and resilient economic environment, favorable to foreign investment' },
+        { icon: Award, metric: '#2', desc: "TripAdvisor's most popular destination in the world" },
+        { icon: Home, metric: '#3', desc: "Airbnb's largest market in the world" },
+      ];
 
   return (
-    <section id="nosotros" className="relative py-32 overflow-hidden scroll-mt-20">
-      {/* Background Image with Overlay */}
-      <div 
-        className="absolute inset-0 w-full h-full bg-cover bg-center transition-all duration-700"
-        style={{ 
-          backgroundImage: `url("${backgroundImage}")`,
-        }}
-      >
-        <div className="absolute inset-0 bg-gradient-to-r from-black/85 via-black/70 to-black/55"></div>
+    <section id="nosotros" className="relative min-h-[90vh] lg:min-h-screen overflow-hidden scroll-mt-20">
+      {/* Full-bleed background image */}
+      <SmartImage sources={imageSources} alt={heading} className="absolute inset-0 w-full h-full object-cover" />
+
+      {/* Top divider + brand label */}
+      <div className="absolute top-8 left-6 right-6 md:left-12 md:right-12 flex items-center gap-4 z-20">
+        <div className="h-px bg-white/40 flex-1" />
+        <span className="text-white/80 text-xs md:text-sm tracking-[0.25em] uppercase font-light whitespace-nowrap">
+          {brandLabel}
+        </span>
       </div>
 
-      <div className="relative z-10 max-w-7xl mx-auto px-6 md:px-12">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-          {/* Left Side: Title & Paragraphs */}
-          <div className="flex flex-col justify-center text-white">
-            {tagline && (
-              <h3 className="text-gold font-heading text-lg md:text-xl font-light tracking-widest uppercase mb-2">
-                {tagline}
-              </h3>
-            )}
-            <h2 className="font-heading text-5xl md:text-7xl font-bold uppercase tracking-tight mb-6 leading-none">
-              {title && title !== 'J' ? title : (isSpain ? "LA ZONA" : "BALI")}
+      {/* Bottom overlay band (covers the lower half) — solid, no gradient */}
+      <div className="absolute bottom-0 left-0 right-0 h-1/2 bg-black/75" />
+
+      {/* Content over the bottom band */}
+      <div className="absolute bottom-0 left-0 right-0 z-10">
+        <div className="max-w-7xl mx-auto px-6 md:px-12 pb-12 md:pb-16 grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-end">
+          {/* Left: title */}
+          <div className="text-white">
+            <h3 className="font-heading text-lg md:text-2xl font-light tracking-[0.25em] uppercase mb-0">
+              {tagline || 'About'}
+            </h3>
+            <h2 className="font-heading text-6xl md:text-8xl font-bold uppercase leading-none">
+              {heading}
             </h2>
-            <div className="space-y-6 text-white/80 font-light text-base md:text-lg leading-relaxed max-w-xl">
-              {p1 && <p>{p1}</p>}
-              {p2 && <p>{p2}</p>}
-            </div>
           </div>
 
-          {/* Right Side: Highlights / Statistics */}
-          <div className="flex flex-col justify-center gap-10 text-white bg-dark/45 p-8 md:p-12 border border-white/10 backdrop-blur-md rounded-sm">
-            {isSpain ? (
-              // Moncada/Valencia Highlights
-              <>
-                <div className="flex items-start gap-4">
-                  <div className="p-3 bg-gold/20 text-gold rounded-sm mt-1">
-                    <GraduationCap size={24} />
+          {/* Right: 2×2 stats */}
+          <div className="grid grid-cols-2 gap-x-8 gap-y-7 text-white">
+            {stats.map((s) => {
+              const Icon = s.icon;
+              return (
+                <div key={s.metric} className="flex flex-col">
+                  <div className="flex items-center gap-2 mb-1.5">
+                    <Icon size={22} className="text-white flex-shrink-0" />
+                    <span className="font-heading text-2xl md:text-3xl font-bold leading-none">{s.metric}</span>
                   </div>
-                  <div>
-                    <h4 className="font-heading text-xl font-bold mb-1 uppercase">Universidad CEU</h4>
-                    <p className="text-white/70 font-light text-sm md:text-base">
-                      Ubicación estratégica a minutos de la Universidad CEU Cardenal Herrera, garantizando una alta demanda de estudiantes nacionales e internacionales.
-                    </p>
-                  </div>
+                  <p className="text-white/85 text-sm md:text-[15px] leading-snug">{s.desc}</p>
                 </div>
-
-                <div className="flex items-start gap-4">
-                  <div className="p-3 bg-gold/20 text-gold rounded-sm mt-1">
-                    <TrendingUp size={24} />
-                  </div>
-                  <div>
-                    <h4 className="font-heading text-xl font-bold mb-1 uppercase">Alta Rentabilidad</h4>
-                    <p className="text-white/70 font-light text-sm md:text-base">
-                      Una de las áreas metropolitanas con mayor crecimiento de rentabilidad por alquiler en el eje norte de Valencia.
-                    </p>
-                  </div>
-                </div>
-
-                <div className="flex items-start gap-4">
-                  <div className="p-3 bg-gold/20 text-gold rounded-sm mt-1">
-                    <MapPin size={24} />
-                  </div>
-                  <div>
-                    <h4 className="font-heading text-xl font-bold mb-1 uppercase">Excelente Conexión</h4>
-                    <p className="text-white/70 font-light text-sm md:text-base">
-                      A solo 20 minutos de Valencia en coche y a 12 minutos a pie de la estación de Metro, conectando de forma directa con el centro de la ciudad.
-                    </p>
-                  </div>
-                </div>
-              </>
-            ) : (
-              // Bali/Uluwatu Highlights
-              <>
-                <div className="flex items-start gap-4">
-                  <div className="p-3 bg-gold/20 text-gold rounded-sm mt-1">
-                    <Compass size={24} />
-                  </div>
-                  <div>
-                    <h4 className="font-heading text-xl font-bold mb-1 uppercase">15M+ Turistas</h4>
-                    <p className="text-white/70 font-light text-sm md:text-base">
-                      Bali recibió más de 15 millones de turistas internacionales y nacionales en 2024.
-                    </p>
-                  </div>
-                </div>
-
-                <div className="flex items-start gap-4">
-                  <div className="p-3 bg-gold/20 text-gold rounded-sm mt-1">
-                    <TrendingUp size={24} />
-                  </div>
-                  <div>
-                    <h4 className="font-heading text-xl font-bold mb-1 uppercase">Destino #2 Mundial</h4>
-                    <p className="text-white/70 font-light text-sm md:text-base">
-                      Elegido como el segundo destino más popular del mundo según TripAdvisor.
-                    </p>
-                  </div>
-                </div>
-
-                <div className="flex items-start gap-4">
-                  <div className="p-3 bg-gold/20 text-gold rounded-sm mt-1">
-                    <MapPin size={24} />
-                  </div>
-                  <div>
-                    <h4 className="font-heading text-xl font-bold mb-1 uppercase">Top 3 en Airbnb</h4>
-                    <p className="text-white/70 font-light text-sm md:text-base">
-                      Entre los 3 destinos globales más buscados en la plataforma Airbnb para alquiler vacacional.
-                    </p>
-                  </div>
-                </div>
-              </>
-            )}
+              );
+            })}
           </div>
         </div>
       </div>

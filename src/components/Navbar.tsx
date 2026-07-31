@@ -78,7 +78,7 @@ export default function Navbar() {
           {navigation.map((item) => {
             const sectionId = item["ID Sección"];
             // Skip rendering empty or "villas" section manually if handled as dropdown
-            if (sectionId === 'villas' || sectionId === 'promocion') return null;
+            if (sectionId === 'villas' || sectionId === 'promocion' || sectionId === 'tipologias') return null;
 
             return (
               <button 
@@ -152,7 +152,7 @@ export default function Navbar() {
         <div className="md:hidden bg-dark/95 w-full border-t border-white/10 px-6 py-8 flex flex-col space-y-6 text-white text-sm font-semibold tracking-widest">
           {navigation.map((item) => {
             const sectionId = item["ID Sección"];
-            if (sectionId === 'villas' || sectionId === 'promocion') return null;
+            if (sectionId === 'villas' || sectionId === 'promocion' || sectionId === 'tipologias') return null;
 
             return (
               <button 

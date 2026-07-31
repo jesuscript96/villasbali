@@ -1,12 +1,14 @@
 import React from 'react';
 import { useBaserow } from '../context/BaserowContext';
+import SmartImage from './SmartImage';
+import { localImg, PLACEHOLDER } from '../lib/images';
 
 export default function Hero() {
   const { config, sections } = useBaserow();
 
-  // Get background image from sections['hero'] or use a premium fallback
+  // Hero background: Baserow 'hero' image → local /images/hero.jpg → placeholder
   const heroSection = sections?.hero;
-  const backgroundImage = heroSection?.images?.[0]?.url || "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=2075&q=80";
+  const heroSources = [heroSection?.images?.[0]?.url, localImg('hero.jpg'), PLACEHOLDER.hero];
 
   const promoName = config["Nombre Promoción"] || "LUMA VILLAS";
   const tagline = config["Tagline Hero"] || "ULUWATU";
@@ -20,12 +22,12 @@ export default function Hero() {
   return (
     <section id="inicio" className="relative h-screen w-full flex items-center justify-center overflow-hidden">
       {/* Background Image */}
-      <div 
-        className="absolute inset-0 w-full h-full bg-cover bg-center bg-no-repeat transition-all duration-700"
-        style={{ 
-          backgroundImage: `url("${backgroundImage}")`,
-        }}
-      >
+      <div className="absolute inset-0 w-full h-full overflow-hidden">
+        <SmartImage
+          sources={heroSources}
+          alt={promoName}
+          className="w-full h-full object-cover"
+        />
         {/* Dark overlay for text readability */}
         <div className="absolute inset-0 bg-black/45"></div>
       </div>
@@ -64,9 +66,9 @@ export default function Hero() {
           >
             Descubrir Proyecto
           </button>
-          <button 
+          <button
             onClick={() => {
-              const element = document.getElementById('promocion');
+              const element = document.getElementById('numbers');
               if (element) element.scrollIntoView({ behavior: 'smooth' });
             }}
             className="bg-gold hover:bg-gold/90 text-white px-8 py-3.5 transition-all duration-300 font-semibold tracking-wider text-xs uppercase cursor-pointer"
