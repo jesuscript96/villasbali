@@ -1,0 +1,4 @@
+Escenario,Nightly Rate,Monthly Revenue,Monthly Expenses,Monthly Profits,Annual Profits,Annual ROI,Orden,Activo
+75% (Low),$125 (USD),"$2,852",$980,"$1,872","$22,459",14%,1,true
+85% (Mid),$125 (USD),"$3,232","$1,035","$2,197","$26,361",17%,2,true
+95% (High),$125 (USD),"$3,612","$1,095","$2,517","$30,204",19%,3,true

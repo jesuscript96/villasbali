@@ -9,6 +9,9 @@ import {
   UnitFields,
   AmenityFields,
   CommonZoneFields,
+  DestacadoFields,
+  NumerosVillaFields,
+  NumerosRoiFields,
   LeadFields
 } from '../services/baserowService';
 
@@ -23,8 +26,17 @@ export interface ResolvedSection {
   images: Array<{
     url: string;
     alt: string;
+    title: string;
     orden: number;
   }>;
+}
+
+// A generic highlight/stat item (from the DESTACADOS table), grouped by "Grupo".
+export interface ResolvedHighlight {
+  titulo: string;
+  texto: string;
+  icono: string;
+  orden: number;
 }
 
 export interface ResolvedUnit extends Omit<UnitFields, 'Tipología'> {
@@ -46,6 +58,9 @@ interface BaserowContextType {
   units: ResolvedUnit[];
   amenities: AmenityFields[];
   commonZones: CommonZoneFields[];
+  destacados: Record<string, ResolvedHighlight[]>;
+  numeros: NumerosVillaFields | null;
+  roi: NumerosRoiFields[];
   loading: boolean;
   error: string | null;
   submitLead: (lead: Omit<LeadFields, 'Estado'>) => Promise<boolean>;
@@ -74,6 +89,9 @@ export const BaserowProvider: React.FC<{ children: React.ReactNode }> = ({ child
   const [units, setUnits] = useState<ResolvedUnit[]>([]);
   const [amenities, setAmenities] = useState<AmenityFields[]>([]);
   const [commonZones, setCommonZones] = useState<CommonZoneFields[]>([]);
+  const [destacados, setDestacados] = useState<Record<string, ResolvedHighlight[]>>({});
+  const [numeros, setNumeros] = useState<NumerosVillaFields | null>(null);
+  const [roi, setRoi] = useState<NumerosRoiFields[]>([]);
   const [loading, setLoading] = useState<boolean>(true);
   const [error, setError] = useState<string | null>(null);
 
@@ -91,7 +109,10 @@ export const BaserowProvider: React.FC<{ children: React.ReactNode }> = ({ child
           typologiesRes,
           unitsRes,
           amenitiesRes,
-          commonZonesRes
+          commonZonesRes,
+          destacadosRes,
+          numerosVillaRes,
+          numerosRoiRes
         ] = await Promise.all([
           baserowService.getConfig(),
           baserowService.getSections(),
@@ -100,7 +121,10 @@ export const BaserowProvider: React.FC<{ children: React.ReactNode }> = ({ child
           baserowService.getTypologies(),
           baserowService.getUnits(),
           baserowService.getAmenities(),
-          baserowService.getCommonZones()
+          baserowService.getCommonZones(),
+          baserowService.getDestacados(),
+          baserowService.getNumerosVilla(),
+          baserowService.getNumerosRoi()
         ]);
 
         // 1. Process Config
@@ -135,10 +159,11 @@ export const BaserowProvider: React.FC<{ children: React.ReactNode }> = ({ child
                 return {
                   url: img.Imagen[0].url,
                   alt: img["Texto Alt"] || img.Nombre || '',
+                  title: img.Nombre || '',
                   orden: img.Orden || 0
                 };
               })
-              .filter((item): item is { url: string; alt: string; orden: number } => item !== null)
+              .filter((item): item is { url: string; alt: string; title: string; orden: number } => item !== null)
               .sort((a, b) => a.orden - b.orden);
 
             resolvedSectionsMap[clave] = {
@@ -216,6 +241,38 @@ export const BaserowProvider: React.FC<{ children: React.ReactNode }> = ({ child
           .sort((a, b) => a.Orden - b.Orden);
         setCommonZones(activeCommonZones);
 
+        // 8. Process Destacados (grouped highlights: qualities / bali_stats / location)
+        const destacadosMap: Record<string, ResolvedHighlight[]> = {};
+        destacadosRes
+          .map(d => d.fields)
+          .filter(d => d.Activo !== false && d.Grupo)
+          .forEach(d => {
+            const grupo = d.Grupo;
+            if (!destacadosMap[grupo]) destacadosMap[grupo] = [];
+            destacadosMap[grupo].push({
+              titulo: d.Título || '',
+              texto: d.Texto || '',
+              icono: d.Icono || '',
+              orden: d.Orden || 0
+            });
+          });
+        Object.keys(destacadosMap).forEach(g =>
+          destacadosMap[g].sort((a, b) => a.orden - b.orden)
+        );
+        setDestacados(destacadosMap);
+
+        // 9. Process "The Numbers" — villa card (single row) + ROI matrix
+        const activeNumeros = numerosVillaRes
+          .map(n => n.fields)
+          .filter(n => n.Activo !== false);
+        setNumeros(activeNumeros[0] || null);
+
+        const activeRoi = numerosRoiRes
+          .map(r => r.fields)
+          .filter(r => r.Activo !== false)
+          .sort((a, b) => (a.Orden || 0) - (b.Orden || 0));
+        setRoi(activeRoi);
+
         setError(null);
       } catch (err) {
         console.error("Failed to process CMS data from Baserow:", err);
@@ -244,6 +301,9 @@ export const BaserowProvider: React.FC<{ children: React.ReactNode }> = ({ child
       units,
       amenities,
       commonZones,
+      destacados,
+      numeros,
+      roi,
       loading,
       error,
       submitLead

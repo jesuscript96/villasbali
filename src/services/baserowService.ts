@@ -34,6 +34,11 @@ const TABLE_IDS = {
   'AMENIDADES': 1106564,
   'ZONAS_COMUNES': 1106565,
   'LEADS': 1106567,
+  // Created via the Baserow UI in a later step. Ids are filled in once the
+  // tables exist; until then the getters fail gracefully to fallback data.
+  'DESTACADOS': 1114693,
+  'NUMEROS_VILLA': 1114694,
+  'NUMEROS_ROI': 1114695,
 } as const;
 
 type TableName = keyof typeof TABLE_IDS;
@@ -44,6 +49,10 @@ const NUMERIC_FIELDS = new Set<string>([
   'm² Terraza', 'm2 Vivienda', 'Precio de Venta (PVP)', 'PVP Mercado',
   'Precio', 'Orden',
 ]);
+
+// Checkbox fields imported via CSV can land as the strings "true"/"false".
+// Coerce to real booleans so `Activo !== false` filters work in both directions.
+const BOOLEAN_FIELDS = new Set<string>(['Activo', 'Acepta Marketing', 'Reservado']);
 
 // Option id for the LEADS "Estado" single-select value "Nuevo".
 const LEAD_STATUS_NUEVO_OPTION_ID = 7015515;
@@ -183,6 +192,49 @@ export interface CommonZoneFields {
   "Activo"?: boolean;
 }
 
+// Generic highlight/stat rows. One table feeds several UI blocks, grouped by
+// the "Grupo" single-select: 'qualities' | 'bali_stats' | 'location'.
+export interface DestacadoFields {
+  "Grupo": string;
+  "Título"?: string;
+  "Texto"?: string;
+  "Icono"?: string;
+  "Orden"?: number;
+  "Activo"?: boolean;
+}
+
+// "The Numbers" — villa card + investment headline (single row).
+export interface NumerosVillaFields {
+  "Etiqueta Superior"?: string;
+  "Título"?: string;
+  "Villa Título"?: string;
+  "Villa Precio"?: string;
+  "Villa Land Size"?: string;
+  "Villa Build Size"?: string;
+  "Villa Features"?: string; // one feature per line
+  "ROI Tipología"?: string;
+  "ROI Inversión"?: string;
+  "ROI Incremento Valor"?: string;
+  "ROI Ingreso Pasivo"?: string;
+  "ROI Nota 1"?: string;
+  "ROI Nota 2"?: string;
+  "Imagen"?: Array<{ id: string; url: string; filename: string; type: string }>;
+  "Activo"?: boolean;
+}
+
+// "The Numbers" — ROI matrix, one row per occupancy scenario.
+export interface NumerosRoiFields {
+  "Escenario": string; // column header, e.g. "75% (Low)"
+  "Nightly Rate"?: string;
+  "Monthly Revenue"?: string;
+  "Monthly Expenses"?: string;
+  "Monthly Profits"?: string;
+  "Annual Profits"?: string;
+  "Annual ROI"?: string;
+  "Orden"?: number;
+  "Activo"?: boolean;
+}
+
 export interface LeadFields {
   "Nombre": string;
   "Apellidos": string;
@@ -239,6 +291,13 @@ function normalizeField(key: string, value: any): any {
     if (!Number.isNaN(n)) return n;
   }
 
+  // checkbox fields imported as text -> coerce to real boolean
+  if (BOOLEAN_FIELDS.has(key) && typeof value === 'string') {
+    const v = value.trim().toLowerCase();
+    if (v === 'true') return true;
+    if (v === 'false') return false;
+  }
+
   return value;
 }
 
@@ -263,6 +322,10 @@ async function fetchTableRecords<T>(tableName: TableName): Promise<BaserowRecord
 
   try {
     const tableId = TABLE_IDS[tableName];
+    if (!tableId) {
+      // Table id not configured yet (e.g. created later in Baserow).
+      return (fallbackData as any)[tableName] || [];
+    }
     const records: BaserowRecord<T>[] = [];
     const size = 200;
     let page = 1;
@@ -332,6 +395,18 @@ export const baserowService = {
 
   async getCommonZones(): Promise<BaserowRecord<CommonZoneFields>[]> {
     return fetchTableRecords<CommonZoneFields>('ZONAS_COMUNES');
+  },
+
+  async getDestacados(): Promise<BaserowRecord<DestacadoFields>[]> {
+    return fetchTableRecords<DestacadoFields>('DESTACADOS');
+  },
+
+  async getNumerosVilla(): Promise<BaserowRecord<NumerosVillaFields>[]> {
+    return fetchTableRecords<NumerosVillaFields>('NUMEROS_VILLA');
+  },
+
+  async getNumerosRoi(): Promise<BaserowRecord<NumerosRoiFields>[]> {
+    return fetchTableRecords<NumerosRoiFields>('NUMEROS_ROI');
   },
 
   async createLead(lead: LeadFields): Promise<boolean> {

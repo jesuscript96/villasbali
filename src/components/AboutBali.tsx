@@ -1,11 +1,12 @@
 import React from 'react';
 import { Users, TrendingUp, Award, Home } from 'lucide-react';
 import { useBaserow } from '../context/BaserowContext';
+import { getIcon } from '../lib/icons';
 import SmartImage from './SmartImage';
 import { localImg, PLACEHOLDER } from '../lib/images';
 
 export default function AboutBali() {
-  const { sections, config } = useBaserow();
+  const { sections, config, destacados } = useBaserow();
 
   const nosotrosSection = sections?.nosotros;
   const tagline = nosotrosSection?.tagline;
@@ -22,7 +23,14 @@ export default function AboutBali() {
   const heading = title && title !== 'J' ? title : isSpain ? 'LA ZONA' : 'BALI';
   const brandLabel = `${config['Nombre Promoción'] || 'LUMA VILLAS'} ${config['Tagline Hero'] || 'ULUWATU'}`.toUpperCase();
 
-  const stats = isSpain
+  // Prefer Baserow (DESTACADOS, grupo "bali_stats"); fall back to defaults.
+  const cmsStats = (destacados?.bali_stats || []).map((d) => ({
+    icon: getIcon(d.icono),
+    metric: d.titulo,
+    desc: d.texto,
+  }));
+
+  const fallbackStats = isSpain
     ? [
         { icon: Users, metric: 'CEU', desc: 'A minutos de la Universidad CEU Cardenal Herrera, con alta demanda estudiantil.' },
         { icon: TrendingUp, metric: '+Rent.', desc: 'De las áreas de mayor crecimiento de rentabilidad por alquiler del norte de Valencia.' },
@@ -35,6 +43,8 @@ export default function AboutBali() {
         { icon: Award, metric: '#2', desc: "TripAdvisor's most popular destination in the world" },
         { icon: Home, metric: '#3', desc: "Airbnb's largest market in the world" },
       ];
+
+  const stats = cmsStats.length > 0 ? cmsStats : fallbackStats;
 
   return (
     <section id="nosotros" className="relative min-h-[90vh] lg:min-h-screen overflow-hidden scroll-mt-20">

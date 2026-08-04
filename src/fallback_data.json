@@ -1395,5 +1395,248 @@
         "Estado": "Descartado"
       }
     }
+  ],
+  "DESTACADOS": [
+    {
+      "id": "fbD001",
+      "fields": {
+        "Grupo": "qualities",
+        "Título": "Modern Tropical Design",
+        "Texto": "Architect-designed villas blending clean lines with Bali’s natural warmth.",
+        "Icono": "sparkles",
+        "Orden": 1,
+        "Activo": true
+      }
+    },
+    {
+      "id": "fbD002",
+      "fields": {
+        "Grupo": "qualities",
+        "Título": "Fully Furnished",
+        "Texto": "Turn-key interiors curated down to the last detail — ready to live or rent.",
+        "Icono": "sofa",
+        "Orden": 2,
+        "Activo": true
+      }
+    },
+    {
+      "id": "fbD003",
+      "fields": {
+        "Grupo": "qualities",
+        "Título": "Kitchen Appliances",
+        "Texto": "Complete high-end appliance package installed in every villa.",
+        "Icono": "utensils",
+        "Orden": 3,
+        "Activo": true
+      }
+    },
+    {
+      "id": "fbD004",
+      "fields": {
+        "Grupo": "qualities",
+        "Título": "Private Swimming Pool",
+        "Texto": "A private pool for each residence, the centrepiece of tropical living.",
+        "Icono": "waves",
+        "Orden": 4,
+        "Activo": true
+      }
+    },
+    {
+      "id": "fbD005",
+      "fields": {
+        "Grupo": "qualities",
+        "Título": "Aquarium-Style Pool Window",
+        "Texto": "A signature glass pool window bringing light and drama to the lounge.",
+        "Icono": "fish",
+        "Orden": 5,
+        "Activo": true
+      }
+    },
+    {
+      "id": "fbD006",
+      "fields": {
+        "Grupo": "qualities",
+        "Título": "Sunken Lounge",
+        "Texto": "An intimate sunken lounge crafted for relaxed indoor–outdoor living.",
+        "Icono": "armchair",
+        "Orden": 6,
+        "Activo": true
+      }
+    },
+    {
+      "id": "fbD007",
+      "fields": {
+        "Grupo": "qualities",
+        "Título": "Private Parking",
+        "Texto": "Dedicated on-site parking for owners and guests.",
+        "Icono": "car",
+        "Orden": 7,
+        "Activo": true
+      }
+    },
+    {
+      "id": "fbD008",
+      "fields": {
+        "Grupo": "qualities",
+        "Título": "Full Villa Management",
+        "Texto": "End-to-end management and rental operations handled for you.",
+        "Icono": "shield-check",
+        "Orden": 8,
+        "Activo": true
+      }
+    },
+    {
+      "id": "fbD009",
+      "fields": {
+        "Grupo": "bali_stats",
+        "Título": "15M+",
+        "Texto": "Tourists in 2024",
+        "Icono": "users",
+        "Orden": 1,
+        "Activo": true
+      }
+    },
+    {
+      "id": "fbD010",
+      "fields": {
+        "Grupo": "bali_stats",
+        "Título": "FitchRatings",
+        "Texto": "Stable and resilient economic environment, favorable to foreign investment",
+        "Icono": "trending-up",
+        "Orden": 2,
+        "Activo": true
+      }
+    },
+    {
+      "id": "fbD011",
+      "fields": {
+        "Grupo": "bali_stats",
+        "Título": "#2",
+        "Texto": "TripAdvisor's most popular destination in the world",
+        "Icono": "award",
+        "Orden": 3,
+        "Activo": true
+      }
+    },
+    {
+      "id": "fbD012",
+      "fields": {
+        "Grupo": "bali_stats",
+        "Título": "#3",
+        "Texto": "Airbnb's largest market in the world",
+        "Icono": "home",
+        "Orden": 4,
+        "Activo": true
+      }
+    },
+    {
+      "id": "fbD013",
+      "fields": {
+        "Grupo": "location",
+        "Título": "7 minutes",
+        "Texto": "to pristine white-sand beaches",
+        "Icono": "",
+        "Orden": 1,
+        "Activo": true
+      }
+    },
+    {
+      "id": "fbD014",
+      "fields": {
+        "Grupo": "location",
+        "Título": "5 minutes",
+        "Texto": "to iconic beach clubs, resorts and spas",
+        "Icono": "",
+        "Orden": 2,
+        "Activo": true
+      }
+    },
+    {
+      "id": "fbD015",
+      "fields": {
+        "Grupo": "location",
+        "Título": "5 minutes",
+        "Texto": "to supermarkets, fitness centers and yoga studios",
+        "Icono": "",
+        "Orden": 3,
+        "Activo": true
+      }
+    },
+    {
+      "id": "fbD016",
+      "fields": {
+        "Grupo": "location",
+        "Título": "45 minutes",
+        "Texto": "to Ngurah Rai International Airport",
+        "Icono": "",
+        "Orden": 4,
+        "Activo": true
+      }
+    }
+  ],
+  "NUMEROS_VILLA": [
+    {
+      "id": "fbNV001",
+      "fields": {
+        "Etiqueta Superior": "The Investment",
+        "Título": "The Numbers",
+        "Villa Título": "2 BEDROOM",
+        "Villa Precio": "USD $199,000",
+        "Villa Land Size": "100m²",
+        "Villa Build Size": "112m²",
+        "Villa Features": "Modern tropical design\nFully furnished\nKitchen appliances\nPrivate swimming pool\nFull villa management\nPrivate parking\nAquarium-style pool window\nSunken lounge\n25-year land lease + 25-year optional extension",
+        "ROI Tipología": "1 BEDROOM",
+        "ROI Inversión": "$159,000",
+        "ROI Incremento Valor": "20–30%",
+        "ROI Ingreso Pasivo": "$976,404",
+        "ROI Nota 1": "*Calculations include all recurring expenses (staff, maintenance, etc.) and OTA fees (Airbnb, etc.). Excludes management fees and any applicable taxes.",
+        "ROI Nota 2": "**Estimated passive income is based on 85% average occupancy, with 3% annual rental growth and 2.5% increase in operating costs.",
+        "Activo": true
+      }
+    }
+  ],
+  "NUMEROS_ROI": [
+    {
+      "id": "fbR001",
+      "fields": {
+        "Escenario": "75% (Low)",
+        "Nightly Rate": "$125 (USD)",
+        "Monthly Revenue": "$2,852",
+        "Monthly Expenses": "$980",
+        "Monthly Profits": "$1,872",
+        "Annual Profits": "$22,459",
+        "Annual ROI": "14%",
+        "Orden": 1,
+        "Activo": true
+      }
+    },
+    {
+      "id": "fbR002",
+      "fields": {
+        "Escenario": "85% (Mid)",
+        "Nightly Rate": "$125 (USD)",
+        "Monthly Revenue": "$3,232",
+        "Monthly Expenses": "$1,035",
+        "Monthly Profits": "$2,197",
+        "Annual Profits": "$26,361",
+        "Annual ROI": "17%",
+        "Orden": 2,
+        "Activo": true
+      }
+    },
+    {
+      "id": "fbR003",
+      "fields": {
+        "Escenario": "95% (High)",
+        "Nightly Rate": "$125 (USD)",
+        "Monthly Revenue": "$3,612",
+        "Monthly Expenses": "$1,095",
+        "Monthly Profits": "$2,517",
+        "Annual Profits": "$30,204",
+        "Annual ROI": "19%",
+        "Orden": 3,
+        "Activo": true
+      }
+    }
   ]
 }

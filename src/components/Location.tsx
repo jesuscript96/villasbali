@@ -3,7 +3,7 @@ import { MapPin, Navigation, ExternalLink } from 'lucide-react';
 import { useBaserow } from '../context/BaserowContext';
 
 export default function Location() {
-  const { config } = useBaserow();
+  const { config, destacados } = useBaserow();
 
   const promoName = config["Nombre Promoción"] || "LUMA VILLAS";
   const address = config["Dirección Promoción"] || "Uluwatu, Bali";
@@ -16,7 +16,13 @@ export default function Location() {
     address.toLowerCase().includes('moncada') ||
     city.toLowerCase().includes('valencia');
 
-  const highlights = isSpain
+  // Prefer Baserow (DESTACADOS, grupo "location"); fall back to defaults.
+  const cmsHighlights = (destacados?.location || []).map((d) => ({
+    bold: d.titulo,
+    text: d.texto,
+  }));
+
+  const fallbackHighlights = isSpain
     ? [
         { bold: "12 minutos", text: "a pie de la estación de Metro Moncada - Alfara" },
         { bold: "5 minutos", text: "a pie del Campus de la Universidad CEU Cardenal Herrera" },
@@ -29,6 +35,8 @@ export default function Location() {
         { bold: "5 minutes", text: "to supermarkets, fitness centers and yoga studios" },
         { bold: "45 minutes", text: "to Ngurah Rai International Airport" },
       ];
+
+  const highlights = cmsHighlights.length > 0 ? cmsHighlights : fallbackHighlights;
 
   // Real Google Maps embed. Prefer GPS coords (lat,lng) from Baserow for an exact
   // pin, otherwise search by name + location.

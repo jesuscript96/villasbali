@@ -1,50 +1,66 @@
 import React, { useState } from 'react';
-import { Sparkles, Sofa, Utensils, Waves, ShieldCheck, Car, Fish, Armchair } from 'lucide-react';
+import { useBaserow } from '../context/BaserowContext';
+import { getIcon } from '../lib/icons';
 import SmartImage from './SmartImage';
 import { localImg, PLACEHOLDER } from '../lib/images';
 
-const MATERIALS = [
-  {
-    name: 'Bitumen Roof',
-    desc: 'Durable, weather-resistant shingle roofing engineered for the tropical climate.',
-    file: 'material-roof.jpg',
-    ph: PLACEHOLDER.matRoof,
-  },
-  {
-    name: 'Solid Teak Wood',
-    desc: 'Premium Indonesian teak for warm, long-lasting joinery and detailing.',
-    file: 'material-wood.jpg',
-    ph: PLACEHOLDER.matWood,
-  },
-  {
-    name: 'Plastered Exterior Walls',
-    desc: 'Hand-finished textured plaster for a refined, organic façade.',
-    file: 'material-plaster.jpg',
-    ph: PLACEHOLDER.matPlaster,
-  },
-  {
-    name: 'Palimanan Stone',
-    desc: 'Natural Balinese limestone cladding with timeless character.',
-    file: 'material-stone.jpg',
-    ph: PLACEHOLDER.matStone,
-  },
+/* -------------------------------------------------------------------------- */
+/* Fallbacks — used only when Baserow has no data for this block.              */
+/* Content is managed from Baserow: materials = IMAGENES rows in the           */
+/* "materiales" section (Nombre = title, Texto Alt = description, Imagen);      */
+/* qualities = DESTACADOS rows with Grupo = "qualities".                        */
+/* -------------------------------------------------------------------------- */
+
+const FALLBACK_MATERIALS = [
+  { title: 'Bitumen Roof', desc: 'Durable, weather-resistant shingle roofing engineered for the tropical climate.', file: 'material-roof.jpg', ph: PLACEHOLDER.matRoof },
+  { title: 'Solid Teak Wood', desc: 'Premium Indonesian teak for warm, long-lasting joinery and detailing.', file: 'material-wood.jpg', ph: PLACEHOLDER.matWood },
+  { title: 'Plastered Exterior Walls', desc: 'Hand-finished textured plaster for a refined, organic façade.', file: 'material-plaster.jpg', ph: PLACEHOLDER.matPlaster },
+  { title: 'Palimanan Stone', desc: 'Natural Balinese limestone cladding with timeless character.', file: 'material-stone.jpg', ph: PLACEHOLDER.matStone },
 ];
 
-const QUALITIES = [
-  { icon: Sparkles, title: 'Modern Tropical Design', desc: 'Architect-designed villas blending clean lines with Bali’s natural warmth.' },
-  { icon: Sofa, title: 'Fully Furnished', desc: 'Turn-key interiors curated down to the last detail — ready to live or rent.' },
-  { icon: Utensils, title: 'Kitchen Appliances', desc: 'Complete high-end appliance package installed in every villa.' },
-  { icon: Waves, title: 'Private Swimming Pool', desc: 'A private pool for each residence, the centrepiece of tropical living.' },
-  { icon: Fish, title: 'Aquarium-Style Pool Window', desc: 'A signature glass pool window bringing light and drama to the lounge.' },
-  { icon: Armchair, title: 'Sunken Lounge', desc: 'An intimate sunken lounge crafted for relaxed indoor–outdoor living.' },
-  { icon: Car, title: 'Private Parking', desc: 'Dedicated on-site parking for owners and guests.' },
-  { icon: ShieldCheck, title: 'Full Villa Management', desc: 'End-to-end management and rental operations handled for you.' },
+const FALLBACK_QUALITIES = [
+  { icono: 'sparkles', titulo: 'Modern Tropical Design', texto: 'Architect-designed villas blending clean lines with Bali’s natural warmth.' },
+  { icono: 'sofa', titulo: 'Fully Furnished', texto: 'Turn-key interiors curated down to the last detail — ready to live or rent.' },
+  { icono: 'utensils', titulo: 'Kitchen Appliances', texto: 'Complete high-end appliance package installed in every villa.' },
+  { icono: 'waves', titulo: 'Private Swimming Pool', texto: 'A private pool for each residence, the centrepiece of tropical living.' },
+  { icono: 'fish', titulo: 'Aquarium-Style Pool Window', texto: 'A signature glass pool window bringing light and drama to the lounge.' },
+  { icono: 'armchair', titulo: 'Sunken Lounge', texto: 'An intimate sunken lounge crafted for relaxed indoor–outdoor living.' },
+  { icono: 'car', titulo: 'Private Parking', texto: 'Dedicated on-site parking for owners and guests.' },
+  { icono: 'shield-check', titulo: 'Full Villa Management', texto: 'End-to-end management and rental operations handled for you.' },
 ];
+
+// Best-effort local file guess when a material has no Baserow image yet.
+const localFileFor = (title: string) =>
+  `material-${title.toLowerCase().split(/\s+/)[0].replace(/[^a-z0-9]/g, '')}.jpg`;
 
 type Tab = 'materials' | 'qualities';
 
 export default function MaterialsQualities() {
+  const { sections, destacados } = useBaserow();
   const [tab, setTab] = useState<Tab>('materials');
+
+  const section = sections?.materiales;
+
+  // Materials: prefer Baserow section images, else fallback list.
+  const materials = (section?.images && section.images.length > 0)
+    ? section.images.map((img) => ({
+        title: img.title || img.alt,
+        desc: img.alt,
+        sources: [img.url, localImg(localFileFor(img.title || img.alt || 'material')), PLACEHOLDER.matStone],
+      }))
+    : FALLBACK_MATERIALS.map((m) => ({
+        title: m.title,
+        desc: m.desc,
+        sources: [localImg(m.file), m.ph],
+      }));
+
+  // Qualities: prefer Baserow DESTACADOS (grupo "qualities"), else fallback.
+  const qualities = (destacados?.qualities && destacados.qualities.length > 0)
+    ? destacados.qualities
+    : FALLBACK_QUALITIES;
+
+  const tagline = section?.tagline || 'Quality';
+  const title = section?.title || 'Materials & Qualities';
 
   return (
     <section id="materiales" className="py-20 md:py-28 bg-light scroll-mt-20">
@@ -52,10 +68,10 @@ export default function MaterialsQualities() {
         {/* Header */}
         <div className="mb-10 md:mb-14">
           <h3 className="text-gold font-heading text-lg md:text-xl font-light tracking-widest uppercase mb-2">
-            Quality
+            {tagline}
           </h3>
           <h2 className="text-dark font-heading text-4xl md:text-5xl font-bold uppercase tracking-tight leading-none">
-            Materials &amp; Qualities
+            {title}
           </h2>
           <div className="w-24 h-1 bg-gold mt-6" />
         </div>
@@ -82,17 +98,17 @@ export default function MaterialsQualities() {
         {/* Materials tab */}
         {tab === 'materials' && (
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-5 md:gap-8">
-            {MATERIALS.map((m) => (
-              <div key={m.name} className="group flex flex-col">
+            {materials.map((m) => (
+              <div key={m.title} className="group flex flex-col">
                 <div className="relative w-full aspect-square overflow-hidden rounded-sm shadow-md mb-4">
                   <SmartImage
-                    sources={[localImg(m.file), m.ph]}
-                    alt={m.name}
+                    sources={m.sources}
+                    alt={m.title}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                   />
                 </div>
                 <h4 className="text-dark font-heading font-bold text-base md:text-lg uppercase tracking-wide leading-tight">
-                  {m.name}
+                  {m.title}
                 </h4>
                 <p className="text-gray-500 font-light text-sm mt-2 leading-relaxed">{m.desc}</p>
               </div>
@@ -103,20 +119,20 @@ export default function MaterialsQualities() {
         {/* Qualities tab */}
         {tab === 'qualities' && (
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 md:gap-6">
-            {QUALITIES.map((q) => {
-              const Icon = q.icon;
+            {qualities.map((q) => {
+              const Icon = getIcon(q.icono);
               return (
                 <div
-                  key={q.title}
+                  key={q.titulo}
                   className="bg-white border border-dark/5 p-6 rounded-sm hover:shadow-xl transition-shadow duration-500 flex flex-col"
                 >
                   <div className="p-3 bg-gold/10 text-gold rounded-sm w-fit mb-4">
                     <Icon size={26} />
                   </div>
                   <h4 className="text-dark font-heading font-bold text-base uppercase tracking-wide mb-2 leading-tight">
-                    {q.title}
+                    {q.titulo}
                   </h4>
-                  <p className="text-gray-500 font-light text-sm leading-relaxed">{q.desc}</p>
+                  <p className="text-gray-500 font-light text-sm leading-relaxed">{q.texto}</p>
                 </div>
               );
             })}

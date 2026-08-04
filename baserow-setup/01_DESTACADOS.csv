@@ -1,0 +1,17 @@
+Grupo,Título,Texto,Icono,Orden,Activo
+qualities,Modern Tropical Design,Architect-designed villas blending clean lines with Bali’s natural warmth.,sparkles,1,true
+qualities,Fully Furnished,Turn-key interiors curated down to the last detail — ready to live or rent.,sofa,2,true
+qualities,Kitchen Appliances,Complete high-end appliance package installed in every villa.,utensils,3,true
+qualities,Private Swimming Pool,"A private pool for each residence, the centrepiece of tropical living.",waves,4,true
+qualities,Aquarium-Style Pool Window,A signature glass pool window bringing light and drama to the lounge.,fish,5,true
+qualities,Sunken Lounge,An intimate sunken lounge crafted for relaxed indoor–outdoor living.,armchair,6,true
+qualities,Private Parking,Dedicated on-site parking for owners and guests.,car,7,true
+qualities,Full Villa Management,End-to-end management and rental operations handled for you.,shield-check,8,true
+bali_stats,15M+,Tourists in 2024,users,1,true
+bali_stats,FitchRatings,"Stable and resilient economic environment, favorable to foreign investment",trending-up,2,true
+bali_stats,#2,TripAdvisor's most popular destination in the world,award,3,true
+bali_stats,#3,Airbnb's largest market in the world,home,4,true
+location,7 minutes,to pristine white-sand beaches,,1,true
+location,5 minutes,"to iconic beach clubs, resorts and spas",,2,true
+location,5 minutes,"to supermarkets, fitness centers and yoga studios",,3,true
+location,45 minutes,to Ngurah Rai International Airport,,4,true
